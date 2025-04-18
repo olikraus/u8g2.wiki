@@ -1855,6 +1855,15 @@
 | u8x8_Setup(u8x8, u8x8_d_st7567_erc13232, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7567_erc13232, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 
+## ST7567 ERC12864
+| Controller "st7567", Display "erc12864" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_st7567_erc12864, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_erc12864, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_erc12864, u8x8_cad_001, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_erc12864, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7567_erc12864, u8x8_cad_001, u8x8_byte_8bit_8080mode, uC specific) |
+
 ## ST7567 96X65
 | Controller "st7567", Display "96x65" |
 |---|
