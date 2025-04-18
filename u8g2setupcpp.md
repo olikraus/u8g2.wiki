@@ -521,7 +521,7 @@ This means:
 # Constructor Reference
 
 ## SSD1305 128X32_NONAME
-Controller "ssd1305", Display "128x32_noname"  [Description]
+Controller "ssd1305", Display "128x32_noname"  
  * U8G2_SSD1305_128X32_NONAME_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1305_128X32_NONAME_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1305_128X32_NONAME_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -539,7 +539,7 @@ Controller "ssd1305", Display "128x32_noname"  [Description]
  * U8G2_SSD1305_128X32_NONAME_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1305 128X32_ADAFRUIT
-Controller "ssd1305", Display "128x32_adafruit"  [Description]
+Controller "ssd1305", Display "128x32_adafruit"  
  * U8G2_SSD1305_128X32_ADAFRUIT_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1305_128X32_ADAFRUIT_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1305_128X32_ADAFRUIT_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -557,7 +557,7 @@ Controller "ssd1305", Display "128x32_adafruit"  [Description]
  * U8G2_SSD1305_128X32_ADAFRUIT_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1305 128X32_NONAME
-Controller "ssd1305", Display "128x32_noname"  [Description]
+Controller "ssd1305", Display "128x32_noname"  
  * U8G2_SSD1305_128X32_NONAME_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1305_128X32_NONAME_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1305_128X32_NONAME_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -569,7 +569,7 @@ Controller "ssd1305", Display "128x32_noname"  [Description]
  * U8G2_SSD1305_128X32_NONAME_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1305 128X32_ADAFRUIT
-Controller "ssd1305", Display "128x32_adafruit"  [Description]
+Controller "ssd1305", Display "128x32_adafruit"  
  * U8G2_SSD1305_128X32_ADAFRUIT_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1305_128X32_ADAFRUIT_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1305_128X32_ADAFRUIT_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -581,7 +581,7 @@ Controller "ssd1305", Display "128x32_adafruit"  [Description]
  * U8G2_SSD1305_128X32_ADAFRUIT_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1305 128X64_ADAFRUIT
-Controller "ssd1305", Display "128x64_adafruit"  [Description]
+Controller "ssd1305", Display "128x64_adafruit"  
  * U8G2_SSD1305_128X64_ADAFRUIT_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1305_128X64_ADAFRUIT_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1305_128X64_ADAFRUIT_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -599,7 +599,7 @@ Controller "ssd1305", Display "128x64_adafruit"  [Description]
  * U8G2_SSD1305_128X64_ADAFRUIT_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1305 128X64_RAYSTAR
-Controller "ssd1305", Display "128x64_raystar"  [Description]
+Controller "ssd1305", Display "128x64_raystar"  
  * U8G2_SSD1305_128X64_RAYSTAR_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1305_128X64_RAYSTAR_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1305_128X64_RAYSTAR_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -617,7 +617,7 @@ Controller "ssd1305", Display "128x64_raystar"  [Description]
  * U8G2_SSD1305_128X64_RAYSTAR_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1305 128X64_ADAFRUIT
-Controller "ssd1305", Display "128x64_adafruit"  [Description]
+Controller "ssd1305", Display "128x64_adafruit"  
  * U8G2_SSD1305_128X64_ADAFRUIT_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1305_128X64_ADAFRUIT_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1305_128X64_ADAFRUIT_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -629,7 +629,7 @@ Controller "ssd1305", Display "128x64_adafruit"  [Description]
  * U8G2_SSD1305_128X64_ADAFRUIT_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1305 128X64_RAYSTAR
-Controller "ssd1305", Display "128x64_raystar"  [Description]
+Controller "ssd1305", Display "128x64_raystar"  
  * U8G2_SSD1305_128X64_RAYSTAR_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1305_128X64_RAYSTAR_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1305_128X64_RAYSTAR_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -641,7 +641,7 @@ Controller "ssd1305", Display "128x64_raystar"  [Description]
  * U8G2_SSD1305_128X64_RAYSTAR_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1306 2040X16
-Controller "ssd1306", Display "2040x16"  [Description]
+Controller "ssd1306", Display "2040x16"  
  * U8G2_SSD1306_2040X16_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_2040X16_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_2040X16_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -665,7 +665,7 @@ Controller "ssd1306", Display "2040x16"  [Description]
  * U8G2_SSD1306_2040X16_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1306 128X64_NONAME
-Controller "ssd1306", Display "128x64_noname"  [Description]
+Controller "ssd1306", Display "128x64_noname"  
  * U8G2_SSD1306_128X64_NONAME_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_128X64_NONAME_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_128X64_NONAME_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -689,7 +689,7 @@ Controller "ssd1306", Display "128x64_noname"  [Description]
  * U8G2_SSD1306_128X64_NONAME_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1306 128X64_VCOMH0
-Controller "ssd1306", Display "128x64_vcomh0"  [Description]
+Controller "ssd1306", Display "128x64_vcomh0"  
  * U8G2_SSD1306_128X64_VCOMH0_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_128X64_VCOMH0_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_128X64_VCOMH0_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -713,7 +713,7 @@ Controller "ssd1306", Display "128x64_vcomh0"  [Description]
  * U8G2_SSD1306_128X64_VCOMH0_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1306 128X64_ALT0
-Controller "ssd1306", Display "128x64_alt0"  [Description]
+Controller "ssd1306", Display "128x64_alt0"  
  * U8G2_SSD1306_128X64_ALT0_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_128X64_ALT0_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_128X64_ALT0_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -737,7 +737,7 @@ Controller "ssd1306", Display "128x64_alt0"  [Description]
  * U8G2_SSD1306_128X64_ALT0_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1306 128X64_NONAME
-Controller "ssd1306", Display "128x64_noname"  [Description]
+Controller "ssd1306", Display "128x64_noname"  
  * U8G2_SSD1306_128X64_NONAME_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_128X64_NONAME_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_128X64_NONAME_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -749,7 +749,7 @@ Controller "ssd1306", Display "128x64_noname"  [Description]
  * U8G2_SSD1306_128X64_NONAME_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1306 128X64_VCOMH0
-Controller "ssd1306", Display "128x64_vcomh0"  [Description]
+Controller "ssd1306", Display "128x64_vcomh0"  
  * U8G2_SSD1306_128X64_VCOMH0_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_128X64_VCOMH0_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_128X64_VCOMH0_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -761,7 +761,7 @@ Controller "ssd1306", Display "128x64_vcomh0"  [Description]
  * U8G2_SSD1306_128X64_VCOMH0_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1306 128X64_ALT0
-Controller "ssd1306", Display "128x64_alt0"  [Description]
+Controller "ssd1306", Display "128x64_alt0"  
  * U8G2_SSD1306_128X64_ALT0_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_128X64_ALT0_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_128X64_ALT0_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -773,7 +773,7 @@ Controller "ssd1306", Display "128x64_alt0"  [Description]
  * U8G2_SSD1306_128X64_ALT0_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1312 128X64_NONAME
-Controller "ssd1312", Display "128x64_noname"  [Description]
+Controller "ssd1312", Display "128x64_noname"  
  * U8G2_SSD1312_128X64_NONAME_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1312_128X64_NONAME_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1312_128X64_NONAME_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -797,7 +797,7 @@ Controller "ssd1312", Display "128x64_noname"  [Description]
  * U8G2_SSD1312_128X64_NONAME_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1312 128X64_NONAME
-Controller "ssd1312", Display "128x64_noname"  [Description]
+Controller "ssd1312", Display "128x64_noname"  
  * U8G2_SSD1312_128X64_NONAME_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1312_128X64_NONAME_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1312_128X64_NONAME_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -809,7 +809,7 @@ Controller "ssd1312", Display "128x64_noname"  [Description]
  * U8G2_SSD1312_128X64_NONAME_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1306 72X40_ER
-Controller "ssd1306", Display "72x40_er"  [Description]
+Controller "ssd1306", Display "72x40_er"  
  * U8G2_SSD1306_72X40_ER_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_72X40_ER_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_72X40_ER_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -833,7 +833,7 @@ Controller "ssd1306", Display "72x40_er"  [Description]
  * U8G2_SSD1306_72X40_ER_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1306 72X40_ER
-Controller "ssd1306", Display "72x40_er"  [Description]
+Controller "ssd1306", Display "72x40_er"  
  * U8G2_SSD1306_72X40_ER_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_72X40_ER_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_72X40_ER_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -845,7 +845,7 @@ Controller "ssd1306", Display "72x40_er"  [Description]
  * U8G2_SSD1306_72X40_ER_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1306 96X40
-Controller "ssd1306", Display "96x40"  [Description]
+Controller "ssd1306", Display "96x40"  
  * U8G2_SSD1306_96X40_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_96X40_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_96X40_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -869,7 +869,7 @@ Controller "ssd1306", Display "96x40"  [Description]
  * U8G2_SSD1306_96X40_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1306 96X39
-Controller "ssd1306", Display "96x39"  [Description]
+Controller "ssd1306", Display "96x39"  
  * U8G2_SSD1306_96X39_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_96X39_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_96X39_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -893,7 +893,7 @@ Controller "ssd1306", Display "96x39"  [Description]
  * U8G2_SSD1306_96X39_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1306 96X40
-Controller "ssd1306", Display "96x40"  [Description]
+Controller "ssd1306", Display "96x40"  
  * U8G2_SSD1306_96X40_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_96X40_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_96X40_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -905,7 +905,7 @@ Controller "ssd1306", Display "96x40"  [Description]
  * U8G2_SSD1306_96X40_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1306 96X39
-Controller "ssd1306", Display "96x39"  [Description]
+Controller "ssd1306", Display "96x39"  
  * U8G2_SSD1306_96X39_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_96X39_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_96X39_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -917,7 +917,7 @@ Controller "ssd1306", Display "96x39"  [Description]
  * U8G2_SSD1306_96X39_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1106 128X64_NONAME
-Controller "sh1106", Display "128x64_noname"  [Description]
+Controller "sh1106", Display "128x64_noname"  
  * U8G2_SH1106_128X64_NONAME_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1106_128X64_NONAME_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1106_128X64_NONAME_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -941,7 +941,7 @@ Controller "sh1106", Display "128x64_noname"  [Description]
  * U8G2_SH1106_128X64_NONAME_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1106 128X64_VCOMH0
-Controller "sh1106", Display "128x64_vcomh0"  [Description]
+Controller "sh1106", Display "128x64_vcomh0"  
  * U8G2_SH1106_128X64_VCOMH0_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1106_128X64_VCOMH0_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1106_128X64_VCOMH0_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -965,7 +965,7 @@ Controller "sh1106", Display "128x64_vcomh0"  [Description]
  * U8G2_SH1106_128X64_VCOMH0_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1106 128X64_WINSTAR
-Controller "sh1106", Display "128x64_winstar"  [Description]
+Controller "sh1106", Display "128x64_winstar"  
  * U8G2_SH1106_128X64_WINSTAR_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1106_128X64_WINSTAR_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1106_128X64_WINSTAR_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -989,7 +989,7 @@ Controller "sh1106", Display "128x64_winstar"  [Description]
  * U8G2_SH1106_128X64_WINSTAR_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1106 128X64_NONAME
-Controller "sh1106", Display "128x64_noname"  [Description]
+Controller "sh1106", Display "128x64_noname"  
  * U8G2_SH1106_128X64_NONAME_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1106_128X64_NONAME_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1106_128X64_NONAME_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1001,7 +1001,7 @@ Controller "sh1106", Display "128x64_noname"  [Description]
  * U8G2_SH1106_128X64_NONAME_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1106 128X64_VCOMH0
-Controller "sh1106", Display "128x64_vcomh0"  [Description]
+Controller "sh1106", Display "128x64_vcomh0"  
  * U8G2_SH1106_128X64_VCOMH0_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1106_128X64_VCOMH0_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1106_128X64_VCOMH0_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1013,7 +1013,7 @@ Controller "sh1106", Display "128x64_vcomh0"  [Description]
  * U8G2_SH1106_128X64_VCOMH0_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1106 128X64_WINSTAR
-Controller "sh1106", Display "128x64_winstar"  [Description]
+Controller "sh1106", Display "128x64_winstar"  
  * U8G2_SH1106_128X64_WINSTAR_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1106_128X64_WINSTAR_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1106_128X64_WINSTAR_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1025,7 +1025,7 @@ Controller "sh1106", Display "128x64_winstar"  [Description]
  * U8G2_SH1106_128X64_WINSTAR_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1106 72X40_WISE
-Controller "sh1106", Display "72x40_wise"  [Description]
+Controller "sh1106", Display "72x40_wise"  
  * U8G2_SH1106_72X40_WISE_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1106_72X40_WISE_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1106_72X40_WISE_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1049,7 +1049,7 @@ Controller "sh1106", Display "72x40_wise"  [Description]
  * U8G2_SH1106_72X40_WISE_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1106 72X40_WISE
-Controller "sh1106", Display "72x40_wise"  [Description]
+Controller "sh1106", Display "72x40_wise"  
  * U8G2_SH1106_72X40_WISE_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1106_72X40_WISE_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1106_72X40_WISE_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1061,7 +1061,7 @@ Controller "sh1106", Display "72x40_wise"  [Description]
  * U8G2_SH1106_72X40_WISE_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1106 64X32
-Controller "sh1106", Display "64x32"  [Description]
+Controller "sh1106", Display "64x32"  
  * U8G2_SH1106_64X32_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1106_64X32_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1106_64X32_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1085,7 +1085,7 @@ Controller "sh1106", Display "64x32"  [Description]
  * U8G2_SH1106_64X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1106 64X32
-Controller "sh1106", Display "64x32"  [Description]
+Controller "sh1106", Display "64x32"  
  * U8G2_SH1106_64X32_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1106_64X32_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1106_64X32_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1097,7 +1097,7 @@ Controller "sh1106", Display "64x32"  [Description]
  * U8G2_SH1106_64X32_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1107 64X128
-Controller "sh1107", Display "64x128"  [Description]
+Controller "sh1107", Display "64x128"  
  * U8G2_SH1107_64X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1107_64X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1107_64X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1121,7 +1121,7 @@ Controller "sh1107", Display "64x128"  [Description]
  * U8G2_SH1107_64X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1107 64X128
-Controller "sh1107", Display "64x128"  [Description]
+Controller "sh1107", Display "64x128"  
  * U8G2_SH1107_64X128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1107_64X128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1107_64X128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1133,7 +1133,7 @@ Controller "sh1107", Display "64x128"  [Description]
  * U8G2_SH1107_64X128_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1107 SEEED_96X96
-Controller "sh1107", Display "seeed_96x96"  [Description]
+Controller "sh1107", Display "seeed_96x96"  
  * U8G2_SH1107_SEEED_96X96_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1107_SEEED_96X96_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1107_SEEED_96X96_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1157,7 +1157,7 @@ Controller "sh1107", Display "seeed_96x96"  [Description]
  * U8G2_SH1107_SEEED_96X96_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1107 HJR_OEL1M0201_96X96
-Controller "sh1107", Display "hjr_oel1m0201_96x96"  [Description]
+Controller "sh1107", Display "hjr_oel1m0201_96x96"  
  * U8G2_SH1107_HJR_OEL1M0201_96X96_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1107_HJR_OEL1M0201_96X96_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1107_HJR_OEL1M0201_96X96_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1181,7 +1181,7 @@ Controller "sh1107", Display "hjr_oel1m0201_96x96"  [Description]
  * U8G2_SH1107_HJR_OEL1M0201_96X96_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1107 SEEED_96X96
-Controller "sh1107", Display "seeed_96x96"  [Description]
+Controller "sh1107", Display "seeed_96x96"  
  * U8G2_SH1107_SEEED_96X96_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1107_SEEED_96X96_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1107_SEEED_96X96_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1193,7 +1193,7 @@ Controller "sh1107", Display "seeed_96x96"  [Description]
  * U8G2_SH1107_SEEED_96X96_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1107 HJR_OEL1M0201_96X96
-Controller "sh1107", Display "hjr_oel1m0201_96x96"  [Description]
+Controller "sh1107", Display "hjr_oel1m0201_96x96"  
  * U8G2_SH1107_HJR_OEL1M0201_96X96_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1107_HJR_OEL1M0201_96X96_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1107_HJR_OEL1M0201_96X96_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1205,7 +1205,7 @@ Controller "sh1107", Display "hjr_oel1m0201_96x96"  [Description]
  * U8G2_SH1107_HJR_OEL1M0201_96X96_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1107 128X80
-Controller "sh1107", Display "128x80"  [Description]
+Controller "sh1107", Display "128x80"  
  * U8G2_SH1107_128X80_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1107_128X80_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1107_128X80_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1229,7 +1229,7 @@ Controller "sh1107", Display "128x80"  [Description]
  * U8G2_SH1107_128X80_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1107 TK078F288_80X128
-Controller "sh1107", Display "tk078f288_80x128"  [Description]
+Controller "sh1107", Display "tk078f288_80x128"  
  * U8G2_SH1107_TK078F288_80X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1107_TK078F288_80X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1107_TK078F288_80X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1253,7 +1253,7 @@ Controller "sh1107", Display "tk078f288_80x128"  [Description]
  * U8G2_SH1107_TK078F288_80X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1107 128X80
-Controller "sh1107", Display "128x80"  [Description]
+Controller "sh1107", Display "128x80"  
  * U8G2_SH1107_128X80_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1107_128X80_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1107_128X80_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1265,7 +1265,7 @@ Controller "sh1107", Display "128x80"  [Description]
  * U8G2_SH1107_128X80_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1107 TK078F288_80X128
-Controller "sh1107", Display "tk078f288_80x128"  [Description]
+Controller "sh1107", Display "tk078f288_80x128"  
  * U8G2_SH1107_TK078F288_80X128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1107_TK078F288_80X128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1107_TK078F288_80X128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1277,7 +1277,7 @@ Controller "sh1107", Display "tk078f288_80x128"  [Description]
  * U8G2_SH1107_TK078F288_80X128_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1107 128X128
-Controller "sh1107", Display "128x128"  [Description]
+Controller "sh1107", Display "128x128"  
  * U8G2_SH1107_128X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1107_128X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1107_128X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1301,7 +1301,7 @@ Controller "sh1107", Display "128x128"  [Description]
  * U8G2_SH1107_128X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1107 PIMORONI_128X128
-Controller "sh1107", Display "pimoroni_128x128"  [Description]
+Controller "sh1107", Display "pimoroni_128x128"  
  * U8G2_SH1107_PIMORONI_128X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1107_PIMORONI_128X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1107_PIMORONI_128X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1325,7 +1325,7 @@ Controller "sh1107", Display "pimoroni_128x128"  [Description]
  * U8G2_SH1107_PIMORONI_128X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1107 SEEED_128X128
-Controller "sh1107", Display "seeed_128x128"  [Description]
+Controller "sh1107", Display "seeed_128x128"  
  * U8G2_SH1107_SEEED_128X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1107_SEEED_128X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1107_SEEED_128X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1349,7 +1349,7 @@ Controller "sh1107", Display "seeed_128x128"  [Description]
  * U8G2_SH1107_SEEED_128X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1107 128X128
-Controller "sh1107", Display "128x128"  [Description]
+Controller "sh1107", Display "128x128"  
  * U8G2_SH1107_128X128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1107_128X128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1107_128X128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1361,7 +1361,7 @@ Controller "sh1107", Display "128x128"  [Description]
  * U8G2_SH1107_128X128_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1107 PIMORONI_128X128
-Controller "sh1107", Display "pimoroni_128x128"  [Description]
+Controller "sh1107", Display "pimoroni_128x128"  
  * U8G2_SH1107_PIMORONI_128X128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1107_PIMORONI_128X128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1107_PIMORONI_128X128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1373,7 +1373,7 @@ Controller "sh1107", Display "pimoroni_128x128"  [Description]
  * U8G2_SH1107_PIMORONI_128X128_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1107 SEEED_128X128
-Controller "sh1107", Display "seeed_128x128"  [Description]
+Controller "sh1107", Display "seeed_128x128"  
  * U8G2_SH1107_SEEED_128X128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1107_SEEED_128X128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1107_SEEED_128X128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1385,7 +1385,7 @@ Controller "sh1107", Display "seeed_128x128"  [Description]
  * U8G2_SH1107_SEEED_128X128_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1108 128X160
-Controller "sh1108", Display "128x160"  [Description]
+Controller "sh1108", Display "128x160"  
  * U8G2_SH1108_128X160_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1108_128X160_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1108_128X160_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1409,7 +1409,7 @@ Controller "sh1108", Display "128x160"  [Description]
  * U8G2_SH1108_128X160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1108 128X160
-Controller "sh1108", Display "128x160"  [Description]
+Controller "sh1108", Display "128x160"  
  * U8G2_SH1108_128X160_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1108_128X160_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1108_128X160_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1421,7 +1421,7 @@ Controller "sh1108", Display "128x160"  [Description]
  * U8G2_SH1108_128X160_F_2ND_HW_I2C(rotation, [rst])
 
 ## CH1120 128X160
-Controller "ch1120", Display "128x160"  [Description]
+Controller "ch1120", Display "128x160"  
  * U8G2_CH1120_128X160_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_CH1120_128X160_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_CH1120_128X160_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1445,7 +1445,7 @@ Controller "ch1120", Display "128x160"  [Description]
  * U8G2_CH1120_128X160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## CH1120 128X160
-Controller "ch1120", Display "128x160"  [Description]
+Controller "ch1120", Display "128x160"  
  * U8G2_CH1120_128X160_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_CH1120_128X160_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_CH1120_128X160_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1457,7 +1457,7 @@ Controller "ch1120", Display "128x160"  [Description]
  * U8G2_CH1120_128X160_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1108 160X160
-Controller "sh1108", Display "160x160"  [Description]
+Controller "sh1108", Display "160x160"  
  * U8G2_SH1108_160X160_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1108_160X160_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1108_160X160_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1481,7 +1481,7 @@ Controller "sh1108", Display "160x160"  [Description]
  * U8G2_SH1108_160X160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1108 160X160
-Controller "sh1108", Display "160x160"  [Description]
+Controller "sh1108", Display "160x160"  
  * U8G2_SH1108_160X160_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1108_160X160_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1108_160X160_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1493,7 +1493,7 @@ Controller "sh1108", Display "160x160"  [Description]
  * U8G2_SH1108_160X160_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1122 256X64
-Controller "sh1122", Display "256x64"  [Description]
+Controller "sh1122", Display "256x64"  
  * U8G2_SH1122_256X64_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1122_256X64_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1122_256X64_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1517,7 +1517,7 @@ Controller "sh1122", Display "256x64"  [Description]
  * U8G2_SH1122_256X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1122 256X64
-Controller "sh1122", Display "256x64"  [Description]
+Controller "sh1122", Display "256x64"  
  * U8G2_SH1122_256X64_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1122_256X64_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1122_256X64_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1529,7 +1529,7 @@ Controller "sh1122", Display "256x64"  [Description]
  * U8G2_SH1122_256X64_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1306 128X32_UNIVISION
-Controller "ssd1306", Display "128x32_univision"  [Description]
+Controller "ssd1306", Display "128x32_univision"  
  * U8G2_SSD1306_128X32_UNIVISION_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_128X32_UNIVISION_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_128X32_UNIVISION_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1553,7 +1553,7 @@ Controller "ssd1306", Display "128x32_univision"  [Description]
  * U8G2_SSD1306_128X32_UNIVISION_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1306 128X32_WINSTAR
-Controller "ssd1306", Display "128x32_winstar"  [Description]
+Controller "ssd1306", Display "128x32_winstar"  
  * U8G2_SSD1306_128X32_WINSTAR_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_128X32_WINSTAR_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_128X32_WINSTAR_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1577,7 +1577,7 @@ Controller "ssd1306", Display "128x32_winstar"  [Description]
  * U8G2_SSD1306_128X32_WINSTAR_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1306 128X32_UNIVISION
-Controller "ssd1306", Display "128x32_univision"  [Description]
+Controller "ssd1306", Display "128x32_univision"  
  * U8G2_SSD1306_128X32_UNIVISION_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_128X32_UNIVISION_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_128X32_UNIVISION_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1589,7 +1589,7 @@ Controller "ssd1306", Display "128x32_univision"  [Description]
  * U8G2_SSD1306_128X32_UNIVISION_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1306 128X32_WINSTAR
-Controller "ssd1306", Display "128x32_winstar"  [Description]
+Controller "ssd1306", Display "128x32_winstar"  
  * U8G2_SSD1306_128X32_WINSTAR_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_128X32_WINSTAR_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_128X32_WINSTAR_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1601,7 +1601,7 @@ Controller "ssd1306", Display "128x32_winstar"  [Description]
  * U8G2_SSD1306_128X32_WINSTAR_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1306 102X64_EA_OLEDS102
-Controller "ssd1306", Display "102x64_ea_oleds102"  [Description]
+Controller "ssd1306", Display "102x64_ea_oleds102"  
  * U8G2_SSD1306_102X64_EA_OLEDS102_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_102X64_EA_OLEDS102_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_102X64_EA_OLEDS102_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1625,7 +1625,7 @@ Controller "ssd1306", Display "102x64_ea_oleds102"  [Description]
  * U8G2_SSD1306_102X64_EA_OLEDS102_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1306 102X64_EA_OLEDS102
-Controller "ssd1306", Display "102x64_ea_oleds102"  [Description]
+Controller "ssd1306", Display "102x64_ea_oleds102"  
  * U8G2_SSD1306_102X64_EA_OLEDS102_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_102X64_EA_OLEDS102_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_102X64_EA_OLEDS102_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1637,7 +1637,7 @@ Controller "ssd1306", Display "102x64_ea_oleds102"  [Description]
  * U8G2_SSD1306_102X64_EA_OLEDS102_F_2ND_HW_I2C(rotation, [rst])
 
 ## SH1106 128X32_VISIONOX
-Controller "sh1106", Display "128x32_visionox"  [Description]
+Controller "sh1106", Display "128x32_visionox"  
  * U8G2_SH1106_128X32_VISIONOX_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1106_128X32_VISIONOX_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SH1106_128X32_VISIONOX_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1661,7 +1661,7 @@ Controller "sh1106", Display "128x32_visionox"  [Description]
  * U8G2_SH1106_128X32_VISIONOX_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SH1106 128X32_VISIONOX
-Controller "sh1106", Display "128x32_visionox"  [Description]
+Controller "sh1106", Display "128x32_visionox"  
  * U8G2_SH1106_128X32_VISIONOX_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1106_128X32_VISIONOX_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SH1106_128X32_VISIONOX_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1673,7 +1673,7 @@ Controller "sh1106", Display "128x32_visionox"  [Description]
  * U8G2_SH1106_128X32_VISIONOX_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1306 64X48_ER
-Controller "ssd1306", Display "64x48_er"  [Description]
+Controller "ssd1306", Display "64x48_er"  
  * U8G2_SSD1306_64X48_ER_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_64X48_ER_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_64X48_ER_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1697,7 +1697,7 @@ Controller "ssd1306", Display "64x48_er"  [Description]
  * U8G2_SSD1306_64X48_ER_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1306 64X48_ER
-Controller "ssd1306", Display "64x48_er"  [Description]
+Controller "ssd1306", Display "64x48_er"  
  * U8G2_SSD1306_64X48_ER_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_64X48_ER_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_64X48_ER_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1709,7 +1709,7 @@ Controller "ssd1306", Display "64x48_er"  [Description]
  * U8G2_SSD1306_64X48_ER_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1306 48X64_WINSTAR
-Controller "ssd1306", Display "48x64_winstar"  [Description]
+Controller "ssd1306", Display "48x64_winstar"  
  * U8G2_SSD1306_48X64_WINSTAR_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_48X64_WINSTAR_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_48X64_WINSTAR_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1733,7 +1733,7 @@ Controller "ssd1306", Display "48x64_winstar"  [Description]
  * U8G2_SSD1306_48X64_WINSTAR_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1306 48X64_WINSTAR
-Controller "ssd1306", Display "48x64_winstar"  [Description]
+Controller "ssd1306", Display "48x64_winstar"  
  * U8G2_SSD1306_48X64_WINSTAR_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_48X64_WINSTAR_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_48X64_WINSTAR_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1745,7 +1745,7 @@ Controller "ssd1306", Display "48x64_winstar"  [Description]
  * U8G2_SSD1306_48X64_WINSTAR_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1306 64X32_NONAME
-Controller "ssd1306", Display "64x32_noname"  [Description]
+Controller "ssd1306", Display "64x32_noname"  
  * U8G2_SSD1306_64X32_NONAME_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_64X32_NONAME_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_64X32_NONAME_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1769,7 +1769,7 @@ Controller "ssd1306", Display "64x32_noname"  [Description]
  * U8G2_SSD1306_64X32_NONAME_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1306 64X32_1F
-Controller "ssd1306", Display "64x32_1f"  [Description]
+Controller "ssd1306", Display "64x32_1f"  
  * U8G2_SSD1306_64X32_1F_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_64X32_1F_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_64X32_1F_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1793,7 +1793,7 @@ Controller "ssd1306", Display "64x32_1f"  [Description]
  * U8G2_SSD1306_64X32_1F_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1306 64X32_NONAME
-Controller "ssd1306", Display "64x32_noname"  [Description]
+Controller "ssd1306", Display "64x32_noname"  
  * U8G2_SSD1306_64X32_NONAME_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_64X32_NONAME_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_64X32_NONAME_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1805,7 +1805,7 @@ Controller "ssd1306", Display "64x32_noname"  [Description]
  * U8G2_SSD1306_64X32_NONAME_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1306 64X32_1F
-Controller "ssd1306", Display "64x32_1f"  [Description]
+Controller "ssd1306", Display "64x32_1f"  
  * U8G2_SSD1306_64X32_1F_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_64X32_1F_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_64X32_1F_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1817,7 +1817,7 @@ Controller "ssd1306", Display "64x32_1f"  [Description]
  * U8G2_SSD1306_64X32_1F_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1306 96X16_ER
-Controller "ssd1306", Display "96x16_er"  [Description]
+Controller "ssd1306", Display "96x16_er"  
  * U8G2_SSD1306_96X16_ER_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_96X16_ER_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1306_96X16_ER_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1841,7 +1841,7 @@ Controller "ssd1306", Display "96x16_er"  [Description]
  * U8G2_SSD1306_96X16_ER_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1306 96X16_ER
-Controller "ssd1306", Display "96x16_er"  [Description]
+Controller "ssd1306", Display "96x16_er"  
  * U8G2_SSD1306_96X16_ER_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_96X16_ER_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1306_96X16_ER_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1853,7 +1853,7 @@ Controller "ssd1306", Display "96x16_er"  [Description]
  * U8G2_SSD1306_96X16_ER_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1309 128X64_NONAME2
-Controller "ssd1309", Display "128x64_noname2"  [Description]
+Controller "ssd1309", Display "128x64_noname2"  
  * U8G2_SSD1309_128X64_NONAME2_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1309_128X64_NONAME2_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1309_128X64_NONAME2_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1871,7 +1871,7 @@ Controller "ssd1309", Display "128x64_noname2"  [Description]
  * U8G2_SSD1309_128X64_NONAME2_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1309 128X64_NONAME2
-Controller "ssd1309", Display "128x64_noname2"  [Description]
+Controller "ssd1309", Display "128x64_noname2"  
  * U8G2_SSD1309_128X64_NONAME2_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1309_128X64_NONAME2_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1309_128X64_NONAME2_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1883,7 +1883,7 @@ Controller "ssd1309", Display "128x64_noname2"  [Description]
  * U8G2_SSD1309_128X64_NONAME2_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1309 128X64_NONAME0
-Controller "ssd1309", Display "128x64_noname0"  [Description]
+Controller "ssd1309", Display "128x64_noname0"  
  * U8G2_SSD1309_128X64_NONAME0_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1309_128X64_NONAME0_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1309_128X64_NONAME0_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1901,7 +1901,7 @@ Controller "ssd1309", Display "128x64_noname0"  [Description]
  * U8G2_SSD1309_128X64_NONAME0_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1309 128X64_NONAME0
-Controller "ssd1309", Display "128x64_noname0"  [Description]
+Controller "ssd1309", Display "128x64_noname0"  
  * U8G2_SSD1309_128X64_NONAME0_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1309_128X64_NONAME0_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1309_128X64_NONAME0_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1913,7 +1913,7 @@ Controller "ssd1309", Display "128x64_noname0"  [Description]
  * U8G2_SSD1309_128X64_NONAME0_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1309 128X128_NONAME0
-Controller "ssd1309", Display "128x128_noname0"  [Description]
+Controller "ssd1309", Display "128x128_noname0"  
  * U8G2_SSD1309_128X128_NONAME0_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1309_128X128_NONAME0_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1309_128X128_NONAME0_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1931,7 +1931,7 @@ Controller "ssd1309", Display "128x128_noname0"  [Description]
  * U8G2_SSD1309_128X128_NONAME0_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1309 128X128_NONAME0
-Controller "ssd1309", Display "128x128_noname0"  [Description]
+Controller "ssd1309", Display "128x128_noname0"  
  * U8G2_SSD1309_128X128_NONAME0_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1309_128X128_NONAME0_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1309_128X128_NONAME0_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1943,7 +1943,7 @@ Controller "ssd1309", Display "128x128_noname0"  [Description]
  * U8G2_SSD1309_128X128_NONAME0_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1312 128X32
-Controller "ssd1312", Display "128x32"  [Description]
+Controller "ssd1312", Display "128x32"  
  * U8G2_SSD1312_128X32_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1312_128X32_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1312_128X32_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -1967,7 +1967,7 @@ Controller "ssd1312", Display "128x32"  [Description]
  * U8G2_SSD1312_128X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1312 128X32
-Controller "ssd1312", Display "128x32"  [Description]
+Controller "ssd1312", Display "128x32"  
  * U8G2_SSD1312_128X32_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1312_128X32_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1312_128X32_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -1979,7 +1979,7 @@ Controller "ssd1312", Display "128x32"  [Description]
  * U8G2_SSD1312_128X32_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1312 120X32
-Controller "ssd1312", Display "120x32"  [Description]
+Controller "ssd1312", Display "120x32"  
  * U8G2_SSD1312_120X32_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1312_120X32_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1312_120X32_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2003,7 +2003,7 @@ Controller "ssd1312", Display "120x32"  [Description]
  * U8G2_SSD1312_120X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1312 120X28
-Controller "ssd1312", Display "120x28"  [Description]
+Controller "ssd1312", Display "120x28"  
  * U8G2_SSD1312_120X28_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1312_120X28_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1312_120X28_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2027,7 +2027,7 @@ Controller "ssd1312", Display "120x28"  [Description]
  * U8G2_SSD1312_120X28_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1312 120X32
-Controller "ssd1312", Display "120x32"  [Description]
+Controller "ssd1312", Display "120x32"  
  * U8G2_SSD1312_120X32_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1312_120X32_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1312_120X32_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2039,7 +2039,7 @@ Controller "ssd1312", Display "120x32"  [Description]
  * U8G2_SSD1312_120X32_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1312 120X28
-Controller "ssd1312", Display "120x28"  [Description]
+Controller "ssd1312", Display "120x28"  
  * U8G2_SSD1312_120X28_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1312_120X28_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1312_120X28_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2051,7 +2051,7 @@ Controller "ssd1312", Display "120x28"  [Description]
  * U8G2_SSD1312_120X28_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1316 128X32
-Controller "ssd1316", Display "128x32"  [Description]
+Controller "ssd1316", Display "128x32"  
  * U8G2_SSD1316_128X32_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1316_128X32_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1316_128X32_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2069,7 +2069,7 @@ Controller "ssd1316", Display "128x32"  [Description]
  * U8G2_SSD1316_128X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1316 128X32
-Controller "ssd1316", Display "128x32"  [Description]
+Controller "ssd1316", Display "128x32"  
  * U8G2_SSD1316_128X32_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1316_128X32_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1316_128X32_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2081,7 +2081,7 @@ Controller "ssd1316", Display "128x32"  [Description]
  * U8G2_SSD1316_128X32_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1316 96X32
-Controller "ssd1316", Display "96x32"  [Description]
+Controller "ssd1316", Display "96x32"  
  * U8G2_SSD1316_96X32_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1316_96X32_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1316_96X32_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2099,7 +2099,7 @@ Controller "ssd1316", Display "96x32"  [Description]
  * U8G2_SSD1316_96X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1316 96X32
-Controller "ssd1316", Display "96x32"  [Description]
+Controller "ssd1316", Display "96x32"  
  * U8G2_SSD1316_96X32_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1316_96X32_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1316_96X32_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2111,7 +2111,7 @@ Controller "ssd1316", Display "96x32"  [Description]
  * U8G2_SSD1316_96X32_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1317 96X96
-Controller "ssd1317", Display "96x96"  [Description]
+Controller "ssd1317", Display "96x96"  
  * U8G2_SSD1317_96X96_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1317_96X96_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1317_96X96_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2129,7 +2129,7 @@ Controller "ssd1317", Display "96x96"  [Description]
  * U8G2_SSD1317_96X96_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1317 96X96
-Controller "ssd1317", Display "96x96"  [Description]
+Controller "ssd1317", Display "96x96"  
  * U8G2_SSD1317_96X96_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1317_96X96_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1317_96X96_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2141,7 +2141,7 @@ Controller "ssd1317", Display "96x96"  [Description]
  * U8G2_SSD1317_96X96_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1318 128X96
-Controller "ssd1318", Display "128x96"  [Description]
+Controller "ssd1318", Display "128x96"  
  * U8G2_SSD1318_128X96_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1318_128X96_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1318_128X96_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2165,7 +2165,7 @@ Controller "ssd1318", Display "128x96"  [Description]
  * U8G2_SSD1318_128X96_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1318 128X96_XCP
-Controller "ssd1318", Display "128x96_xcp"  [Description]
+Controller "ssd1318", Display "128x96_xcp"  
  * U8G2_SSD1318_128X96_XCP_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1318_128X96_XCP_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1318_128X96_XCP_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2189,7 +2189,7 @@ Controller "ssd1318", Display "128x96_xcp"  [Description]
  * U8G2_SSD1318_128X96_XCP_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1318 128X96
-Controller "ssd1318", Display "128x96"  [Description]
+Controller "ssd1318", Display "128x96"  
  * U8G2_SSD1318_128X96_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1318_128X96_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1318_128X96_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2201,7 +2201,7 @@ Controller "ssd1318", Display "128x96"  [Description]
  * U8G2_SSD1318_128X96_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1318 128X96_XCP
-Controller "ssd1318", Display "128x96_xcp"  [Description]
+Controller "ssd1318", Display "128x96_xcp"  
  * U8G2_SSD1318_128X96_XCP_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1318_128X96_XCP_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1318_128X96_XCP_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2213,7 +2213,7 @@ Controller "ssd1318", Display "128x96_xcp"  [Description]
  * U8G2_SSD1318_128X96_XCP_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1325 NHD_128X64
-Controller "ssd1325", Display "nhd_128x64"  [Description]
+Controller "ssd1325", Display "nhd_128x64"  
  * U8G2_SSD1325_NHD_128X64_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1325_NHD_128X64_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1325_NHD_128X64_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2237,7 +2237,7 @@ Controller "ssd1325", Display "nhd_128x64"  [Description]
  * U8G2_SSD1325_NHD_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1325 NHD_128X64
-Controller "ssd1325", Display "nhd_128x64"  [Description]
+Controller "ssd1325", Display "nhd_128x64"  
  * U8G2_SSD1325_NHD_128X64_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1325_NHD_128X64_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1325_NHD_128X64_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2249,7 +2249,7 @@ Controller "ssd1325", Display "nhd_128x64"  [Description]
  * U8G2_SSD1325_NHD_128X64_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD0323 OS128064
-Controller "ssd0323", Display "os128064"  [Description]
+Controller "ssd0323", Display "os128064"  
  * U8G2_SSD0323_OS128064_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD0323_OS128064_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD0323_OS128064_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2273,7 +2273,7 @@ Controller "ssd0323", Display "os128064"  [Description]
  * U8G2_SSD0323_OS128064_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD0323 OS128064
-Controller "ssd0323", Display "os128064"  [Description]
+Controller "ssd0323", Display "os128064"  
  * U8G2_SSD0323_OS128064_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD0323_OS128064_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD0323_OS128064_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2285,7 +2285,7 @@ Controller "ssd0323", Display "os128064"  [Description]
  * U8G2_SSD0323_OS128064_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1326 ER_256X32
-Controller "ssd1326", Display "er_256x32"  [Description]
+Controller "ssd1326", Display "er_256x32"  
  * U8G2_SSD1326_ER_256X32_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1326_ER_256X32_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1326_ER_256X32_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2309,7 +2309,7 @@ Controller "ssd1326", Display "er_256x32"  [Description]
  * U8G2_SSD1326_ER_256X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1326 ER_256X32
-Controller "ssd1326", Display "er_256x32"  [Description]
+Controller "ssd1326", Display "er_256x32"  
  * U8G2_SSD1326_ER_256X32_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1326_ER_256X32_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1326_ER_256X32_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2321,7 +2321,7 @@ Controller "ssd1326", Display "er_256x32"  [Description]
  * U8G2_SSD1326_ER_256X32_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1327 WS_96X64
-Controller "ssd1327", Display "ws_96x64"  [Description]
+Controller "ssd1327", Display "ws_96x64"  
  * U8G2_SSD1327_WS_96X64_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1327_WS_96X64_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1327_WS_96X64_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2345,7 +2345,7 @@ Controller "ssd1327", Display "ws_96x64"  [Description]
  * U8G2_SSD1327_WS_96X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1327 WS_96X64
-Controller "ssd1327", Display "ws_96x64"  [Description]
+Controller "ssd1327", Display "ws_96x64"  
  * U8G2_SSD1327_WS_96X64_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1327_WS_96X64_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1327_WS_96X64_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2357,7 +2357,7 @@ Controller "ssd1327", Display "ws_96x64"  [Description]
  * U8G2_SSD1327_WS_96X64_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1327 SEEED_96X96
-Controller "ssd1327", Display "seeed_96x96"  [Description]
+Controller "ssd1327", Display "seeed_96x96"  
  * U8G2_SSD1327_SEEED_96X96_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1327_SEEED_96X96_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1327_SEEED_96X96_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2381,7 +2381,7 @@ Controller "ssd1327", Display "seeed_96x96"  [Description]
  * U8G2_SSD1327_SEEED_96X96_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1327 SEEED_96X96
-Controller "ssd1327", Display "seeed_96x96"  [Description]
+Controller "ssd1327", Display "seeed_96x96"  
  * U8G2_SSD1327_SEEED_96X96_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1327_SEEED_96X96_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1327_SEEED_96X96_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2393,7 +2393,7 @@ Controller "ssd1327", Display "seeed_96x96"  [Description]
  * U8G2_SSD1327_SEEED_96X96_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1327 EA_W128128
-Controller "ssd1327", Display "ea_w128128"  [Description]
+Controller "ssd1327", Display "ea_w128128"  
  * U8G2_SSD1327_EA_W128128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1327_EA_W128128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1327_EA_W128128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2417,7 +2417,7 @@ Controller "ssd1327", Display "ea_w128128"  [Description]
  * U8G2_SSD1327_EA_W128128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1327 MIDAS_128X128
-Controller "ssd1327", Display "midas_128x128"  [Description]
+Controller "ssd1327", Display "midas_128x128"  
  * U8G2_SSD1327_MIDAS_128X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1327_MIDAS_128X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1327_MIDAS_128X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2441,7 +2441,7 @@ Controller "ssd1327", Display "midas_128x128"  [Description]
  * U8G2_SSD1327_MIDAS_128X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1327 ZJY_128X128
-Controller "ssd1327", Display "zjy_128x128"  [Description]
+Controller "ssd1327", Display "zjy_128x128"  
  * U8G2_SSD1327_ZJY_128X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1327_ZJY_128X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1327_ZJY_128X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2465,7 +2465,7 @@ Controller "ssd1327", Display "zjy_128x128"  [Description]
  * U8G2_SSD1327_ZJY_128X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1327 WS_128X128
-Controller "ssd1327", Display "ws_128x128"  [Description]
+Controller "ssd1327", Display "ws_128x128"  
  * U8G2_SSD1327_WS_128X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1327_WS_128X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1327_WS_128X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2489,7 +2489,7 @@ Controller "ssd1327", Display "ws_128x128"  [Description]
  * U8G2_SSD1327_WS_128X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1327 EA_W128128
-Controller "ssd1327", Display "ea_w128128"  [Description]
+Controller "ssd1327", Display "ea_w128128"  
  * U8G2_SSD1327_EA_W128128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1327_EA_W128128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1327_EA_W128128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2501,7 +2501,7 @@ Controller "ssd1327", Display "ea_w128128"  [Description]
  * U8G2_SSD1327_EA_W128128_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1327 MIDAS_128X128
-Controller "ssd1327", Display "midas_128x128"  [Description]
+Controller "ssd1327", Display "midas_128x128"  
  * U8G2_SSD1327_MIDAS_128X128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1327_MIDAS_128X128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1327_MIDAS_128X128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2513,7 +2513,7 @@ Controller "ssd1327", Display "midas_128x128"  [Description]
  * U8G2_SSD1327_MIDAS_128X128_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1327 ZJY_128X128
-Controller "ssd1327", Display "zjy_128x128"  [Description]
+Controller "ssd1327", Display "zjy_128x128"  
  * U8G2_SSD1327_ZJY_128X128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1327_ZJY_128X128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1327_ZJY_128X128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2525,7 +2525,7 @@ Controller "ssd1327", Display "zjy_128x128"  [Description]
  * U8G2_SSD1327_ZJY_128X128_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1327 WS_128X128
-Controller "ssd1327", Display "ws_128x128"  [Description]
+Controller "ssd1327", Display "ws_128x128"  
  * U8G2_SSD1327_WS_128X128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1327_WS_128X128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1327_WS_128X128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2537,7 +2537,7 @@ Controller "ssd1327", Display "ws_128x128"  [Description]
  * U8G2_SSD1327_WS_128X128_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1327 VISIONOX_128X96
-Controller "ssd1327", Display "visionox_128x96"  [Description]
+Controller "ssd1327", Display "visionox_128x96"  
  * U8G2_SSD1327_VISIONOX_128X96_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1327_VISIONOX_128X96_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1327_VISIONOX_128X96_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2561,7 +2561,7 @@ Controller "ssd1327", Display "visionox_128x96"  [Description]
  * U8G2_SSD1327_VISIONOX_128X96_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1327 VISIONOX_128X96
-Controller "ssd1327", Display "visionox_128x96"  [Description]
+Controller "ssd1327", Display "visionox_128x96"  
  * U8G2_SSD1327_VISIONOX_128X96_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1327_VISIONOX_128X96_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1327_VISIONOX_128X96_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2573,7 +2573,7 @@ Controller "ssd1327", Display "visionox_128x96"  [Description]
  * U8G2_SSD1327_VISIONOX_128X96_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1329 128X96_NONAME
-Controller "ssd1329", Display "128x96_noname"  [Description]
+Controller "ssd1329", Display "128x96_noname"  
  * U8G2_SSD1329_128X96_NONAME_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1329_128X96_NONAME_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1329_128X96_NONAME_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2591,7 +2591,7 @@ Controller "ssd1329", Display "128x96_noname"  [Description]
  * U8G2_SSD1329_128X96_NONAME_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1329 96X96_NONAME
-Controller "ssd1329", Display "96x96_noname"  [Description]
+Controller "ssd1329", Display "96x96_noname"  
  * U8G2_SSD1329_96X96_NONAME_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1329_96X96_NONAME_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1329_96X96_NONAME_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2609,7 +2609,7 @@ Controller "ssd1329", Display "96x96_noname"  [Description]
  * U8G2_SSD1329_96X96_NONAME_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## LD7032 60X32
-Controller "ld7032", Display "60x32"  [Description]
+Controller "ld7032", Display "60x32"  
  * U8G2_LD7032_60X32_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_LD7032_60X32_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_LD7032_60X32_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2621,7 +2621,7 @@ Controller "ld7032", Display "60x32"  [Description]
  * U8G2_LD7032_60X32_F_2ND_4W_HW_SPI(rotation, cs, dc [, rst])
 
 ## LD7032 60X32_ALT
-Controller "ld7032", Display "60x32_alt"  [Description]
+Controller "ld7032", Display "60x32_alt"  
  * U8G2_LD7032_60X32_ALT_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_LD7032_60X32_ALT_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_LD7032_60X32_ALT_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2633,7 +2633,7 @@ Controller "ld7032", Display "60x32_alt"  [Description]
  * U8G2_LD7032_60X32_ALT_F_2ND_4W_HW_SPI(rotation, cs, dc [, rst])
 
 ## LD7032 60X32
-Controller "ld7032", Display "60x32"  [Description]
+Controller "ld7032", Display "60x32"  
  * U8G2_LD7032_60X32_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_LD7032_60X32_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_LD7032_60X32_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2645,7 +2645,7 @@ Controller "ld7032", Display "60x32"  [Description]
  * U8G2_LD7032_60X32_F_2ND_HW_I2C(rotation, [rst])
 
 ## LD7032 60X32_ALT
-Controller "ld7032", Display "60x32_alt"  [Description]
+Controller "ld7032", Display "60x32_alt"  
  * U8G2_LD7032_60X32_ALT_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_LD7032_60X32_ALT_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_LD7032_60X32_ALT_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2657,7 +2657,7 @@ Controller "ld7032", Display "60x32_alt"  [Description]
  * U8G2_LD7032_60X32_ALT_F_2ND_HW_I2C(rotation, [rst])
 
 ## LD7032 128X36
-Controller "ld7032", Display "128x36"  [Description]
+Controller "ld7032", Display "128x36"  
  * U8G2_LD7032_128X36_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_LD7032_128X36_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_LD7032_128X36_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2669,7 +2669,7 @@ Controller "ld7032", Display "128x36"  [Description]
  * U8G2_LD7032_128X36_F_2ND_4W_HW_SPI(rotation, cs, dc [, rst])
 
 ## LD7032 128X36
-Controller "ld7032", Display "128x36"  [Description]
+Controller "ld7032", Display "128x36"  
  * U8G2_LD7032_128X36_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_LD7032_128X36_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_LD7032_128X36_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -2681,19 +2681,19 @@ Controller "ld7032", Display "128x36"  [Description]
  * U8G2_LD7032_128X36_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7920 256X32
-Controller "st7920", Display "256x32"  [Description]
+Controller "st7920", Display "256x32"  
  * U8G2_ST7920_256X32_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_256X32_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_256X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7920 256X32
-Controller "st7920", Display "256x32"  [Description]
+Controller "st7920", Display "256x32"  
  * U8G2_ST7920_256X32_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_256X32_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_256X32_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7920 256X32
-Controller "st7920", Display "256x32"  [Description]
+Controller "st7920", Display "256x32"  
  * U8G2_ST7920_256X32_1_SW_SPI(rotation, clk, data, cs [, rst])
  * U8G2_ST7920_256X32_2_SW_SPI(rotation, clk, data, cs [, rst])
  * U8G2_ST7920_256X32_F_SW_SPI(rotation, clk, data, cs [, rst])
@@ -2705,19 +2705,19 @@ Controller "st7920", Display "256x32"  [Description]
  * U8G2_ST7920_256X32_F_2ND_HW_SPI(rotation, cs [, rst])
 
 ## ST7920 144X32
-Controller "st7920", Display "144x32"  [Description]
+Controller "st7920", Display "144x32"  
  * U8G2_ST7920_144X32_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_144X32_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_144X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7920 144X32
-Controller "st7920", Display "144x32"  [Description]
+Controller "st7920", Display "144x32"  
  * U8G2_ST7920_144X32_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_144X32_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_144X32_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7920 144X32
-Controller "st7920", Display "144x32"  [Description]
+Controller "st7920", Display "144x32"  
  * U8G2_ST7920_144X32_1_SW_SPI(rotation, clk, data, cs [, rst])
  * U8G2_ST7920_144X32_2_SW_SPI(rotation, clk, data, cs [, rst])
  * U8G2_ST7920_144X32_F_SW_SPI(rotation, clk, data, cs [, rst])
@@ -2729,19 +2729,19 @@ Controller "st7920", Display "144x32"  [Description]
  * U8G2_ST7920_144X32_F_2ND_HW_SPI(rotation, cs [, rst])
 
 ## ST7920 128X32
-Controller "st7920", Display "128x32"  [Description]
+Controller "st7920", Display "128x32"  
  * U8G2_ST7920_128X32_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_128X32_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_128X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7920 128X32
-Controller "st7920", Display "128x32"  [Description]
+Controller "st7920", Display "128x32"  
  * U8G2_ST7920_128X32_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_128X32_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_128X32_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7920 128X32
-Controller "st7920", Display "128x32"  [Description]
+Controller "st7920", Display "128x32"  
  * U8G2_ST7920_128X32_1_SW_SPI(rotation, clk, data, cs [, rst])
  * U8G2_ST7920_128X32_2_SW_SPI(rotation, clk, data, cs [, rst])
  * U8G2_ST7920_128X32_F_SW_SPI(rotation, clk, data, cs [, rst])
@@ -2753,19 +2753,19 @@ Controller "st7920", Display "128x32"  [Description]
  * U8G2_ST7920_128X32_F_2ND_HW_SPI(rotation, cs [, rst])
 
 ## ST7920 160X32
-Controller "st7920", Display "160x32"  [Description]
+Controller "st7920", Display "160x32"  
  * U8G2_ST7920_160X32_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_160X32_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_160X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7920 160X32
-Controller "st7920", Display "160x32"  [Description]
+Controller "st7920", Display "160x32"  
  * U8G2_ST7920_160X32_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_160X32_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_160X32_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7920 160X32
-Controller "st7920", Display "160x32"  [Description]
+Controller "st7920", Display "160x32"  
  * U8G2_ST7920_160X32_1_SW_SPI(rotation, clk, data, cs [, rst])
  * U8G2_ST7920_160X32_2_SW_SPI(rotation, clk, data, cs [, rst])
  * U8G2_ST7920_160X32_F_SW_SPI(rotation, clk, data, cs [, rst])
@@ -2777,19 +2777,19 @@ Controller "st7920", Display "160x32"  [Description]
  * U8G2_ST7920_160X32_F_2ND_HW_SPI(rotation, cs [, rst])
 
 ## ST7920 192X32
-Controller "st7920", Display "192x32"  [Description]
+Controller "st7920", Display "192x32"  
  * U8G2_ST7920_192X32_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_192X32_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_192X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7920 192X32
-Controller "st7920", Display "192x32"  [Description]
+Controller "st7920", Display "192x32"  
  * U8G2_ST7920_192X32_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_192X32_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_192X32_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7920 192X32
-Controller "st7920", Display "192x32"  [Description]
+Controller "st7920", Display "192x32"  
  * U8G2_ST7920_192X32_1_SW_SPI(rotation, clk, data, cs [, rst])
  * U8G2_ST7920_192X32_2_SW_SPI(rotation, clk, data, cs [, rst])
  * U8G2_ST7920_192X32_F_SW_SPI(rotation, clk, data, cs [, rst])
@@ -2801,19 +2801,19 @@ Controller "st7920", Display "192x32"  [Description]
  * U8G2_ST7920_192X32_F_2ND_HW_SPI(rotation, cs [, rst])
 
 ## ST7920 128X64
-Controller "st7920", Display "128x64"  [Description]
+Controller "st7920", Display "128x64"  
  * U8G2_ST7920_128X64_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_128X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7920 128X64
-Controller "st7920", Display "128x64"  [Description]
+Controller "st7920", Display "128x64"  
  * U8G2_ST7920_128X64_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_128X64_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_ST7920_128X64_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7920 128X64
-Controller "st7920", Display "128x64"  [Description]
+Controller "st7920", Display "128x64"  
  * U8G2_ST7920_128X64_1_SW_SPI(rotation, clk, data, cs [, rst])
  * U8G2_ST7920_128X64_2_SW_SPI(rotation, clk, data, cs [, rst])
  * U8G2_ST7920_128X64_F_SW_SPI(rotation, clk, data, cs [, rst])
@@ -2825,7 +2825,7 @@ Controller "st7920", Display "128x64"  [Description]
  * U8G2_ST7920_128X64_F_2ND_HW_SPI(rotation, cs [, rst])
 
 ## LS013B7DH03 128X128
-Controller "ls013b7dh03", Display "128x128"  [Description]
+Controller "ls013b7dh03", Display "128x128"  
  * U8G2_LS013B7DH03_128X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_LS013B7DH03_128X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_LS013B7DH03_128X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2837,7 +2837,7 @@ Controller "ls013b7dh03", Display "128x128"  [Description]
  * U8G2_LS013B7DH03_128X128_F_2ND_4W_HW_SPI(rotation, cs, dc [, rst])
 
 ## LS027B7DH01 400X240
-Controller "ls027b7dh01", Display "400x240"  [Description]
+Controller "ls027b7dh01", Display "400x240"  
  * U8G2_LS027B7DH01_400X240_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_LS027B7DH01_400X240_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_LS027B7DH01_400X240_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2849,7 +2849,7 @@ Controller "ls027b7dh01", Display "400x240"  [Description]
  * U8G2_LS027B7DH01_400X240_F_2ND_4W_HW_SPI(rotation, cs, dc [, rst])
 
 ## LS027B7DH01 M0_400X240
-Controller "ls027b7dh01", Display "m0_400x240"  [Description]
+Controller "ls027b7dh01", Display "m0_400x240"  
  * U8G2_LS027B7DH01_M0_400X240_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_LS027B7DH01_M0_400X240_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_LS027B7DH01_M0_400X240_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2861,7 +2861,7 @@ Controller "ls027b7dh01", Display "m0_400x240"  [Description]
  * U8G2_LS027B7DH01_M0_400X240_F_2ND_4W_HW_SPI(rotation, cs, dc [, rst])
 
 ## LS013B7DH05 144X168
-Controller "ls013b7dh05", Display "144x168"  [Description]
+Controller "ls013b7dh05", Display "144x168"  
  * U8G2_LS013B7DH05_144X168_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_LS013B7DH05_144X168_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_LS013B7DH05_144X168_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2873,7 +2873,7 @@ Controller "ls013b7dh05", Display "144x168"  [Description]
  * U8G2_LS013B7DH05_144X168_F_2ND_4W_HW_SPI(rotation, cs, dc [, rst])
 
 ## LS011B7DH03 160X68
-Controller "ls011b7dh03", Display "160x68"  [Description]
+Controller "ls011b7dh03", Display "160x68"  
  * U8G2_LS011B7DH03_160X68_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_LS011B7DH03_160X68_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_LS011B7DH03_160X68_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2885,7 +2885,7 @@ Controller "ls011b7dh03", Display "160x68"  [Description]
  * U8G2_LS011B7DH03_160X68_F_2ND_4W_HW_SPI(rotation, cs, dc [, rst])
 
 ## UC1701 EA_DOGS102
-Controller "uc1701", Display "ea_dogs102"  [Description]
+Controller "uc1701", Display "ea_dogs102"  
  * U8G2_UC1701_EA_DOGS102_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1701_EA_DOGS102_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1701_EA_DOGS102_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2909,7 +2909,7 @@ Controller "uc1701", Display "ea_dogs102"  [Description]
  * U8G2_UC1701_EA_DOGS102_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1701 MINI12864
-Controller "uc1701", Display "mini12864"  [Description]
+Controller "uc1701", Display "mini12864"  
  * U8G2_UC1701_MINI12864_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1701_MINI12864_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1701_MINI12864_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2933,7 +2933,7 @@ Controller "uc1701", Display "mini12864"  [Description]
  * U8G2_UC1701_MINI12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## PCD8544 84X48
-Controller "pcd8544", Display "84x48"  [Description]
+Controller "pcd8544", Display "84x48"  
  * U8G2_PCD8544_84X48_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_PCD8544_84X48_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_PCD8544_84X48_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2951,7 +2951,7 @@ Controller "pcd8544", Display "84x48"  [Description]
  * U8G2_PCD8544_84X48_F_3W_HW_SPI(rotation, cs [, rst])
 
 ## PCF8812 96X65
-Controller "pcf8812", Display "96x65"  [Description]
+Controller "pcf8812", Display "96x65"  
  * U8G2_PCF8812_96X65_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_PCF8812_96X65_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_PCF8812_96X65_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2969,7 +2969,7 @@ Controller "pcf8812", Display "96x65"  [Description]
  * U8G2_PCF8812_96X65_F_3W_HW_SPI(rotation, cs [, rst])
 
 ## PCF8812 101X64
-Controller "pcf8812", Display "101x64"  [Description]
+Controller "pcf8812", Display "101x64"  
  * U8G2_PCF8812_101X64_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_PCF8812_101X64_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_PCF8812_101X64_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -2987,7 +2987,7 @@ Controller "pcf8812", Display "101x64"  [Description]
  * U8G2_PCF8812_101X64_F_3W_HW_SPI(rotation, cs [, rst])
 
 ## HX1230 96X68
-Controller "hx1230", Display "96x68"  [Description]
+Controller "hx1230", Display "96x68"  
  * U8G2_HX1230_96X68_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_HX1230_96X68_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_HX1230_96X68_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3005,7 +3005,7 @@ Controller "hx1230", Display "96x68"  [Description]
  * U8G2_HX1230_96X68_F_3W_HW_SPI(rotation, cs [, rst])
 
 ## UC1604 JLX19264
-Controller "uc1604", Display "jlx19264"  [Description]
+Controller "uc1604", Display "jlx19264"  
  * U8G2_UC1604_JLX19264_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1604_JLX19264_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1604_JLX19264_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3029,7 +3029,7 @@ Controller "uc1604", Display "jlx19264"  [Description]
  * U8G2_UC1604_JLX19264_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1604 JLX19264
-Controller "uc1604", Display "jlx19264"  [Description]
+Controller "uc1604", Display "jlx19264"  
  * U8G2_UC1604_JLX19264_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1604_JLX19264_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1604_JLX19264_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3041,7 +3041,7 @@ Controller "uc1604", Display "jlx19264"  [Description]
  * U8G2_UC1604_JLX19264_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1604 JLX12864
-Controller "uc1604", Display "jlx12864"  [Description]
+Controller "uc1604", Display "jlx12864"  
  * U8G2_UC1604_JLX12864_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1604_JLX12864_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1604_JLX12864_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3065,7 +3065,7 @@ Controller "uc1604", Display "jlx12864"  [Description]
  * U8G2_UC1604_JLX12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1604 JLX12864
-Controller "uc1604", Display "jlx12864"  [Description]
+Controller "uc1604", Display "jlx12864"  
  * U8G2_UC1604_JLX12864_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1604_JLX12864_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1604_JLX12864_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3077,7 +3077,7 @@ Controller "uc1604", Display "jlx12864"  [Description]
  * U8G2_UC1604_JLX12864_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1608 ERC24064
-Controller "uc1608", Display "erc24064"  [Description]
+Controller "uc1608", Display "erc24064"  
  * U8G2_UC1608_ERC24064_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1608_ERC24064_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1608_ERC24064_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3101,7 +3101,7 @@ Controller "uc1608", Display "erc24064"  [Description]
  * U8G2_UC1608_ERC24064_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1608 DEM240064
-Controller "uc1608", Display "dem240064"  [Description]
+Controller "uc1608", Display "dem240064"  
  * U8G2_UC1608_DEM240064_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1608_DEM240064_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1608_DEM240064_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3125,7 +3125,7 @@ Controller "uc1608", Display "dem240064"  [Description]
  * U8G2_UC1608_DEM240064_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1608 ERC24064
-Controller "uc1608", Display "erc24064"  [Description]
+Controller "uc1608", Display "erc24064"  
  * U8G2_UC1608_ERC24064_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1608_ERC24064_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1608_ERC24064_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3137,7 +3137,7 @@ Controller "uc1608", Display "erc24064"  [Description]
  * U8G2_UC1608_ERC24064_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1608 DEM240064
-Controller "uc1608", Display "dem240064"  [Description]
+Controller "uc1608", Display "dem240064"  
  * U8G2_UC1608_DEM240064_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1608_DEM240064_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1608_DEM240064_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3149,7 +3149,7 @@ Controller "uc1608", Display "dem240064"  [Description]
  * U8G2_UC1608_DEM240064_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1608 ERC240120
-Controller "uc1608", Display "erc240120"  [Description]
+Controller "uc1608", Display "erc240120"  
  * U8G2_UC1608_ERC240120_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1608_ERC240120_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1608_ERC240120_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3173,7 +3173,7 @@ Controller "uc1608", Display "erc240120"  [Description]
  * U8G2_UC1608_ERC240120_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1608 ERC240120
-Controller "uc1608", Display "erc240120"  [Description]
+Controller "uc1608", Display "erc240120"  
  * U8G2_UC1608_ERC240120_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1608_ERC240120_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1608_ERC240120_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3185,7 +3185,7 @@ Controller "uc1608", Display "erc240120"  [Description]
  * U8G2_UC1608_ERC240120_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1608 240X128
-Controller "uc1608", Display "240x128"  [Description]
+Controller "uc1608", Display "240x128"  
  * U8G2_UC1608_240X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1608_240X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1608_240X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3209,7 +3209,7 @@ Controller "uc1608", Display "240x128"  [Description]
  * U8G2_UC1608_240X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1608 240X128
-Controller "uc1608", Display "240x128"  [Description]
+Controller "uc1608", Display "240x128"  
  * U8G2_UC1608_240X128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1608_240X128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1608_240X128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3221,7 +3221,7 @@ Controller "uc1608", Display "240x128"  [Description]
  * U8G2_UC1608_240X128_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1609 SLG19264
-Controller "uc1609", Display "slg19264"  [Description]
+Controller "uc1609", Display "slg19264"  
  * U8G2_UC1609_SLG19264_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1609_SLG19264_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1609_SLG19264_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3245,7 +3245,7 @@ Controller "uc1609", Display "slg19264"  [Description]
  * U8G2_UC1609_SLG19264_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1609 SLG19264
-Controller "uc1609", Display "slg19264"  [Description]
+Controller "uc1609", Display "slg19264"  
  * U8G2_UC1609_SLG19264_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1609_SLG19264_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1609_SLG19264_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3257,7 +3257,7 @@ Controller "uc1609", Display "slg19264"  [Description]
  * U8G2_UC1609_SLG19264_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1628 128X64
-Controller "uc1628", Display "128x64"  [Description]
+Controller "uc1628", Display "128x64"  
  * U8G2_UC1628_128X64_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1628_128X64_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1628_128X64_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3275,7 +3275,7 @@ Controller "uc1628", Display "128x64"  [Description]
  * U8G2_UC1628_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1628 128X64
-Controller "uc1628", Display "128x64"  [Description]
+Controller "uc1628", Display "128x64"  
  * U8G2_UC1628_128X64_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1628_128X64_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1628_128X64_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3287,7 +3287,7 @@ Controller "uc1628", Display "128x64"  [Description]
  * U8G2_UC1628_128X64_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1628 256X128
-Controller "uc1628", Display "256x128"  [Description]
+Controller "uc1628", Display "256x128"  
  * U8G2_UC1628_256X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1628_256X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1628_256X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3305,7 +3305,7 @@ Controller "uc1628", Display "256x128"  [Description]
  * U8G2_UC1628_256X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1628 256X128
-Controller "uc1628", Display "256x128"  [Description]
+Controller "uc1628", Display "256x128"  
  * U8G2_UC1628_256X128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1628_256X128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1628_256X128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3317,7 +3317,7 @@ Controller "uc1628", Display "256x128"  [Description]
  * U8G2_UC1628_256X128_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1628 256X32
-Controller "uc1628", Display "256x32"  [Description]
+Controller "uc1628", Display "256x32"  
  * U8G2_UC1628_256X32_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1628_256X32_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1628_256X32_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3335,7 +3335,7 @@ Controller "uc1628", Display "256x32"  [Description]
  * U8G2_UC1628_256X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1628 256X32
-Controller "uc1628", Display "256x32"  [Description]
+Controller "uc1628", Display "256x32"  
  * U8G2_UC1628_256X32_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1628_256X32_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1628_256X32_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3347,7 +3347,7 @@ Controller "uc1628", Display "256x32"  [Description]
  * U8G2_UC1628_256X32_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1638 160X128
-Controller "uc1638", Display "160x128"  [Description]
+Controller "uc1638", Display "160x128"  
  * U8G2_UC1638_160X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1638_160X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1638_160X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3371,7 +3371,7 @@ Controller "uc1638", Display "160x128"  [Description]
  * U8G2_UC1638_160X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1638 192X96
-Controller "uc1638", Display "192x96"  [Description]
+Controller "uc1638", Display "192x96"  
  * U8G2_UC1638_192X96_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1638_192X96_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1638_192X96_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3395,7 +3395,7 @@ Controller "uc1638", Display "192x96"  [Description]
  * U8G2_UC1638_192X96_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1638 192X96
-Controller "uc1638", Display "192x96"  [Description]
+Controller "uc1638", Display "192x96"  
  * U8G2_UC1638_192X96_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1638_192X96_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1638_192X96_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3407,7 +3407,7 @@ Controller "uc1638", Display "192x96"  [Description]
  * U8G2_UC1638_192X96_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1638 240X128
-Controller "uc1638", Display "240x128"  [Description]
+Controller "uc1638", Display "240x128"  
  * U8G2_UC1638_240X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1638_240X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1638_240X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3431,7 +3431,7 @@ Controller "uc1638", Display "240x128"  [Description]
  * U8G2_UC1638_240X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1638 240X128
-Controller "uc1638", Display "240x128"  [Description]
+Controller "uc1638", Display "240x128"  
  * U8G2_UC1638_240X128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1638_240X128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1638_240X128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3443,7 +3443,7 @@ Controller "uc1638", Display "240x128"  [Description]
  * U8G2_UC1638_240X128_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1610 EA_DOGXL160
-Controller "uc1610", Display "ea_dogxl160"  [Description]
+Controller "uc1610", Display "ea_dogxl160"  
  * U8G2_UC1610_EA_DOGXL160_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1610_EA_DOGXL160_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1610_EA_DOGXL160_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3467,7 +3467,7 @@ Controller "uc1610", Display "ea_dogxl160"  [Description]
  * U8G2_UC1610_EA_DOGXL160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1610 EA_DOGXL160
-Controller "uc1610", Display "ea_dogxl160"  [Description]
+Controller "uc1610", Display "ea_dogxl160"  
  * U8G2_UC1610_EA_DOGXL160_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1610_EA_DOGXL160_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1610_EA_DOGXL160_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3479,7 +3479,7 @@ Controller "uc1610", Display "ea_dogxl160"  [Description]
  * U8G2_UC1610_EA_DOGXL160_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1611 EA_DOGM240
-Controller "uc1611", Display "ea_dogm240"  [Description]
+Controller "uc1611", Display "ea_dogm240"  
  * U8G2_UC1611_EA_DOGM240_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1611_EA_DOGM240_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1611_EA_DOGM240_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3503,7 +3503,7 @@ Controller "uc1611", Display "ea_dogm240"  [Description]
  * U8G2_UC1611_EA_DOGM240_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1611 EA_DOGM240
-Controller "uc1611", Display "ea_dogm240"  [Description]
+Controller "uc1611", Display "ea_dogm240"  
  * U8G2_UC1611_EA_DOGM240_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1611_EA_DOGM240_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1611_EA_DOGM240_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3515,7 +3515,7 @@ Controller "uc1611", Display "ea_dogm240"  [Description]
  * U8G2_UC1611_EA_DOGM240_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1611 EA_DOGXL240
-Controller "uc1611", Display "ea_dogxl240"  [Description]
+Controller "uc1611", Display "ea_dogxl240"  
  * U8G2_UC1611_EA_DOGXL240_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1611_EA_DOGXL240_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1611_EA_DOGXL240_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3539,7 +3539,7 @@ Controller "uc1611", Display "ea_dogxl240"  [Description]
  * U8G2_UC1611_EA_DOGXL240_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1611 EA_DOGXL240
-Controller "uc1611", Display "ea_dogxl240"  [Description]
+Controller "uc1611", Display "ea_dogxl240"  
  * U8G2_UC1611_EA_DOGXL240_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1611_EA_DOGXL240_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1611_EA_DOGXL240_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3551,7 +3551,7 @@ Controller "uc1611", Display "ea_dogxl240"  [Description]
  * U8G2_UC1611_EA_DOGXL240_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1611 EW50850
-Controller "uc1611", Display "ew50850"  [Description]
+Controller "uc1611", Display "ew50850"  
  * U8G2_UC1611_EW50850_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1611_EW50850_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1611_EW50850_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3575,7 +3575,7 @@ Controller "uc1611", Display "ew50850"  [Description]
  * U8G2_UC1611_EW50850_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1611 EW50850
-Controller "uc1611", Display "ew50850"  [Description]
+Controller "uc1611", Display "ew50850"  
  * U8G2_UC1611_EW50850_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1611_EW50850_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1611_EW50850_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3587,7 +3587,7 @@ Controller "uc1611", Display "ew50850"  [Description]
  * U8G2_UC1611_EW50850_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1611 CG160160
-Controller "uc1611", Display "cg160160"  [Description]
+Controller "uc1611", Display "cg160160"  
  * U8G2_UC1611_CG160160_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1611_CG160160_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1611_CG160160_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3611,7 +3611,7 @@ Controller "uc1611", Display "cg160160"  [Description]
  * U8G2_UC1611_CG160160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1611 CG160160
-Controller "uc1611", Display "cg160160"  [Description]
+Controller "uc1611", Display "cg160160"  
  * U8G2_UC1611_CG160160_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1611_CG160160_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1611_CG160160_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3623,7 +3623,7 @@ Controller "uc1611", Display "cg160160"  [Description]
  * U8G2_UC1611_CG160160_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1611 IDS4073
-Controller "uc1611", Display "ids4073"  [Description]
+Controller "uc1611", Display "ids4073"  
  * U8G2_UC1611_IDS4073_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1611_IDS4073_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1611_IDS4073_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3647,7 +3647,7 @@ Controller "uc1611", Display "ids4073"  [Description]
  * U8G2_UC1611_IDS4073_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1611 IDS4073
-Controller "uc1611", Display "ids4073"  [Description]
+Controller "uc1611", Display "ids4073"  
  * U8G2_UC1611_IDS4073_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1611_IDS4073_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1611_IDS4073_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3659,7 +3659,7 @@ Controller "uc1611", Display "ids4073"  [Description]
  * U8G2_UC1611_IDS4073_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7511 AVD_320X240
-Controller "st7511", Display "avd_320x240"  [Description]
+Controller "st7511", Display "avd_320x240"  
  * U8G2_ST7511_AVD_320X240_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7511_AVD_320X240_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7511_AVD_320X240_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3683,7 +3683,7 @@ Controller "st7511", Display "avd_320x240"  [Description]
  * U8G2_ST7511_AVD_320X240_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7528 NHD_C160100
-Controller "st7528", Display "nhd_c160100"  [Description]
+Controller "st7528", Display "nhd_c160100"  
  * U8G2_ST7528_NHD_C160100_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7528_NHD_C160100_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7528_NHD_C160100_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3701,7 +3701,7 @@ Controller "st7528", Display "nhd_c160100"  [Description]
  * U8G2_ST7528_NHD_C160100_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7528 NHD_C160100
-Controller "st7528", Display "nhd_c160100"  [Description]
+Controller "st7528", Display "nhd_c160100"  
  * U8G2_ST7528_NHD_C160100_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7528_NHD_C160100_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7528_NHD_C160100_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3713,7 +3713,7 @@ Controller "st7528", Display "nhd_c160100"  [Description]
  * U8G2_ST7528_NHD_C160100_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7528 ERC16064
-Controller "st7528", Display "erc16064"  [Description]
+Controller "st7528", Display "erc16064"  
  * U8G2_ST7528_ERC16064_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7528_ERC16064_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7528_ERC16064_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3731,7 +3731,7 @@ Controller "st7528", Display "erc16064"  [Description]
  * U8G2_ST7528_ERC16064_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7528 ERC16064
-Controller "st7528", Display "erc16064"  [Description]
+Controller "st7528", Display "erc16064"  
  * U8G2_ST7528_ERC16064_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7528_ERC16064_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7528_ERC16064_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3743,7 +3743,7 @@ Controller "st7528", Display "erc16064"  [Description]
  * U8G2_ST7528_ERC16064_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1617 JLX128128
-Controller "uc1617", Display "jlx128128"  [Description]
+Controller "uc1617", Display "jlx128128"  
  * U8G2_UC1617_JLX128128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1617_JLX128128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1617_JLX128128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3761,7 +3761,7 @@ Controller "uc1617", Display "jlx128128"  [Description]
  * U8G2_UC1617_JLX128128_F_3W_HW_SPI(rotation, cs [, rst])
 
 ## UC1617 JLX128128
-Controller "uc1617", Display "jlx128128"  [Description]
+Controller "uc1617", Display "jlx128128"  
  * U8G2_UC1617_JLX128128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1617_JLX128128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1617_JLX128128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -3773,7 +3773,7 @@ Controller "uc1617", Display "jlx128128"  [Description]
  * U8G2_UC1617_JLX128128_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7565 EA_DOGM128
-Controller "st7565", Display "ea_dogm128"  [Description]
+Controller "st7565", Display "ea_dogm128"  
  * U8G2_ST7565_EA_DOGM128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_EA_DOGM128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_EA_DOGM128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3797,7 +3797,7 @@ Controller "st7565", Display "ea_dogm128"  [Description]
  * U8G2_ST7565_EA_DOGM128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7565 LM6063
-Controller "st7565", Display "lm6063"  [Description]
+Controller "st7565", Display "lm6063"  
  * U8G2_ST7565_LM6063_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_LM6063_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_LM6063_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3821,7 +3821,7 @@ Controller "st7565", Display "lm6063"  [Description]
  * U8G2_ST7565_LM6063_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7565 64128N
-Controller "st7565", Display "64128n"  [Description]
+Controller "st7565", Display "64128n"  
  * U8G2_ST7565_64128N_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_64128N_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_64128N_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3845,7 +3845,7 @@ Controller "st7565", Display "64128n"  [Description]
  * U8G2_ST7565_64128N_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7565 ZOLEN_128X64
-Controller "st7565", Display "zolen_128x64"  [Description]
+Controller "st7565", Display "zolen_128x64"  
  * U8G2_ST7565_ZOLEN_128X64_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_ZOLEN_128X64_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_ZOLEN_128X64_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3869,7 +3869,7 @@ Controller "st7565", Display "zolen_128x64"  [Description]
  * U8G2_ST7565_ZOLEN_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7565 LM6059
-Controller "st7565", Display "lm6059"  [Description]
+Controller "st7565", Display "lm6059"  
  * U8G2_ST7565_LM6059_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_LM6059_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_LM6059_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3893,7 +3893,7 @@ Controller "st7565", Display "lm6059"  [Description]
  * U8G2_ST7565_LM6059_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7565 KS0713
-Controller "st7565", Display "ks0713"  [Description]
+Controller "st7565", Display "ks0713"  
  * U8G2_ST7565_KS0713_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_KS0713_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_KS0713_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3917,7 +3917,7 @@ Controller "st7565", Display "ks0713"  [Description]
  * U8G2_ST7565_KS0713_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7565 LX12864
-Controller "st7565", Display "lx12864"  [Description]
+Controller "st7565", Display "lx12864"  
  * U8G2_ST7565_LX12864_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_LX12864_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_LX12864_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3941,7 +3941,7 @@ Controller "st7565", Display "lx12864"  [Description]
  * U8G2_ST7565_LX12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7565 ERC12864
-Controller "st7565", Display "erc12864"  [Description]
+Controller "st7565", Display "erc12864"  
  * U8G2_ST7565_ERC12864_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_ERC12864_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_ERC12864_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3965,7 +3965,7 @@ Controller "st7565", Display "erc12864"  [Description]
  * U8G2_ST7565_ERC12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7565 ERC12864_ALT
-Controller "st7565", Display "erc12864_alt"  [Description]
+Controller "st7565", Display "erc12864_alt"  
  * U8G2_ST7565_ERC12864_ALT_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_ERC12864_ALT_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_ERC12864_ALT_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -3989,7 +3989,7 @@ Controller "st7565", Display "erc12864_alt"  [Description]
  * U8G2_ST7565_ERC12864_ALT_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7565 NHD_C12864
-Controller "st7565", Display "nhd_c12864"  [Description]
+Controller "st7565", Display "nhd_c12864"  
  * U8G2_ST7565_NHD_C12864_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_NHD_C12864_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_NHD_C12864_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4013,7 +4013,7 @@ Controller "st7565", Display "nhd_c12864"  [Description]
  * U8G2_ST7565_NHD_C12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7565 JLX12864
-Controller "st7565", Display "jlx12864"  [Description]
+Controller "st7565", Display "jlx12864"  
  * U8G2_ST7565_JLX12864_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_JLX12864_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_JLX12864_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4037,7 +4037,7 @@ Controller "st7565", Display "jlx12864"  [Description]
  * U8G2_ST7565_JLX12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7565 NHD_C12832
-Controller "st7565", Display "nhd_c12832"  [Description]
+Controller "st7565", Display "nhd_c12832"  
  * U8G2_ST7565_NHD_C12832_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_NHD_C12832_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_NHD_C12832_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4061,7 +4061,7 @@ Controller "st7565", Display "nhd_c12832"  [Description]
  * U8G2_ST7565_NHD_C12832_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7539 192X64
-Controller "st7539", Display "192x64"  [Description]
+Controller "st7539", Display "192x64"  
  * U8G2_ST7539_192X64_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7539_192X64_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7539_192X64_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4085,7 +4085,7 @@ Controller "st7539", Display "192x64"  [Description]
  * U8G2_ST7539_192X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7539 192X64
-Controller "st7539", Display "192x64"  [Description]
+Controller "st7539", Display "192x64"  
  * U8G2_ST7539_192X64_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7539_192X64_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7539_192X64_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4097,7 +4097,7 @@ Controller "st7539", Display "192x64"  [Description]
  * U8G2_ST7539_192X64_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1601 128X32
-Controller "uc1601", Display "128x32"  [Description]
+Controller "uc1601", Display "128x32"  
  * U8G2_UC1601_128X32_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1601_128X32_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1601_128X32_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4121,7 +4121,7 @@ Controller "uc1601", Display "128x32"  [Description]
  * U8G2_UC1601_128X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1601 128X32
-Controller "uc1601", Display "128x32"  [Description]
+Controller "uc1601", Display "128x32"  
  * U8G2_UC1601_128X32_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1601_128X32_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1601_128X32_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4133,7 +4133,7 @@ Controller "uc1601", Display "128x32"  [Description]
  * U8G2_UC1601_128X32_F_2ND_HW_I2C(rotation, [rst])
 
 ## UC1601 128X64
-Controller "uc1601", Display "128x64"  [Description]
+Controller "uc1601", Display "128x64"  
  * U8G2_UC1601_128X64_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1601_128X64_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_UC1601_128X64_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4157,7 +4157,7 @@ Controller "uc1601", Display "128x64"  [Description]
  * U8G2_UC1601_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## UC1601 128X64
-Controller "uc1601", Display "128x64"  [Description]
+Controller "uc1601", Display "128x64"  
  * U8G2_UC1601_128X64_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1601_128X64_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_UC1601_128X64_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4169,7 +4169,7 @@ Controller "uc1601", Display "128x64"  [Description]
  * U8G2_UC1601_128X64_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7565 EA_DOGM132
-Controller "st7565", Display "ea_dogm132"  [Description]
+Controller "st7565", Display "ea_dogm132"  
  * U8G2_ST7565_EA_DOGM132_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_EA_DOGM132_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7565_EA_DOGM132_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4193,7 +4193,7 @@ Controller "st7565", Display "ea_dogm132"  [Description]
  * U8G2_ST7565_EA_DOGM132_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7567 PI_132X64
-Controller "st7567", Display "pi_132x64"  [Description]
+Controller "st7567", Display "pi_132x64"  
  * U8G2_ST7567_PI_132X64_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_PI_132X64_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_PI_132X64_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4217,7 +4217,7 @@ Controller "st7567", Display "pi_132x64"  [Description]
  * U8G2_ST7567_PI_132X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7567 PI_132X64
-Controller "st7567", Display "pi_132x64"  [Description]
+Controller "st7567", Display "pi_132x64"  
  * U8G2_ST7567_PI_132X64_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_PI_132X64_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_PI_132X64_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4229,7 +4229,7 @@ Controller "st7567", Display "pi_132x64"  [Description]
  * U8G2_ST7567_PI_132X64_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7567 JLX12864
-Controller "st7567", Display "jlx12864"  [Description]
+Controller "st7567", Display "jlx12864"  
  * U8G2_ST7567_JLX12864_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_JLX12864_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_JLX12864_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4253,7 +4253,7 @@ Controller "st7567", Display "jlx12864"  [Description]
  * U8G2_ST7567_JLX12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7567 ENH_DG128064
-Controller "st7567", Display "enh_dg128064"  [Description]
+Controller "st7567", Display "enh_dg128064"  
  * U8G2_ST7567_ENH_DG128064_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_ENH_DG128064_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_ENH_DG128064_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4277,7 +4277,7 @@ Controller "st7567", Display "enh_dg128064"  [Description]
  * U8G2_ST7567_ENH_DG128064_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7567 ENH_DG128064I
-Controller "st7567", Display "enh_dg128064i"  [Description]
+Controller "st7567", Display "enh_dg128064i"  
  * U8G2_ST7567_ENH_DG128064I_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_ENH_DG128064I_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_ENH_DG128064I_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4301,7 +4301,7 @@ Controller "st7567", Display "enh_dg128064i"  [Description]
  * U8G2_ST7567_ENH_DG128064I_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7567 OS12864
-Controller "st7567", Display "os12864"  [Description]
+Controller "st7567", Display "os12864"  
  * U8G2_ST7567_OS12864_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_OS12864_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_OS12864_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4325,7 +4325,7 @@ Controller "st7567", Display "os12864"  [Description]
  * U8G2_ST7567_OS12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7567 JLX12864
-Controller "st7567", Display "jlx12864"  [Description]
+Controller "st7567", Display "jlx12864"  
  * U8G2_ST7567_JLX12864_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_JLX12864_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_JLX12864_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4337,7 +4337,7 @@ Controller "st7567", Display "jlx12864"  [Description]
  * U8G2_ST7567_JLX12864_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7567 ENH_DG128064
-Controller "st7567", Display "enh_dg128064"  [Description]
+Controller "st7567", Display "enh_dg128064"  
  * U8G2_ST7567_ENH_DG128064_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_ENH_DG128064_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_ENH_DG128064_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4349,7 +4349,7 @@ Controller "st7567", Display "enh_dg128064"  [Description]
  * U8G2_ST7567_ENH_DG128064_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7567 ENH_DG128064I
-Controller "st7567", Display "enh_dg128064i"  [Description]
+Controller "st7567", Display "enh_dg128064i"  
  * U8G2_ST7567_ENH_DG128064I_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_ENH_DG128064I_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_ENH_DG128064I_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4361,7 +4361,7 @@ Controller "st7567", Display "enh_dg128064i"  [Description]
  * U8G2_ST7567_ENH_DG128064I_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7567 OS12864
-Controller "st7567", Display "os12864"  [Description]
+Controller "st7567", Display "os12864"  
  * U8G2_ST7567_OS12864_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_OS12864_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_OS12864_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4373,7 +4373,7 @@ Controller "st7567", Display "os12864"  [Description]
  * U8G2_ST7567_OS12864_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7567 ERC13232
-Controller "st7567", Display "erc13232"  [Description]
+Controller "st7567", Display "erc13232"  
  * U8G2_ST7567_ERC13232_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_ERC13232_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_ERC13232_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4397,7 +4397,7 @@ Controller "st7567", Display "erc13232"  [Description]
  * U8G2_ST7567_ERC13232_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7567 ERC13232
-Controller "st7567", Display "erc13232"  [Description]
+Controller "st7567", Display "erc13232"  
  * U8G2_ST7567_ERC13232_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_ERC13232_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_ERC13232_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4409,7 +4409,7 @@ Controller "st7567", Display "erc13232"  [Description]
  * U8G2_ST7567_ERC13232_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7567 ERC12864
-Controller "st7567", Display "erc12864"  [Description]
+Controller "st7567", Display "erc12864"  
  * U8G2_ST7567_ERC12864_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_ERC12864_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_ERC12864_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4433,7 +4433,7 @@ Controller "st7567", Display "erc12864"  [Description]
  * U8G2_ST7567_ERC12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7567 96X65
-Controller "st7567", Display "96x65"  [Description]
+Controller "st7567", Display "96x65"  
  * U8G2_ST7567_96X65_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_96X65_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_96X65_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4457,7 +4457,7 @@ Controller "st7567", Display "96x65"  [Description]
  * U8G2_ST7567_96X65_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7567 96X65
-Controller "st7567", Display "96x65"  [Description]
+Controller "st7567", Display "96x65"  
  * U8G2_ST7567_96X65_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_96X65_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_96X65_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4469,7 +4469,7 @@ Controller "st7567", Display "96x65"  [Description]
  * U8G2_ST7567_96X65_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7567 122X32
-Controller "st7567", Display "122x32"  [Description]
+Controller "st7567", Display "122x32"  
  * U8G2_ST7567_122X32_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_122X32_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_122X32_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4493,7 +4493,7 @@ Controller "st7567", Display "122x32"  [Description]
  * U8G2_ST7567_122X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7567 122X32
-Controller "st7567", Display "122x32"  [Description]
+Controller "st7567", Display "122x32"  
  * U8G2_ST7567_122X32_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_122X32_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_122X32_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4505,7 +4505,7 @@ Controller "st7567", Display "122x32"  [Description]
  * U8G2_ST7567_122X32_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7567 64X32
-Controller "st7567", Display "64x32"  [Description]
+Controller "st7567", Display "64x32"  
  * U8G2_ST7567_64X32_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_64X32_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_64X32_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4529,7 +4529,7 @@ Controller "st7567", Display "64x32"  [Description]
  * U8G2_ST7567_64X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7567 HEM6432
-Controller "st7567", Display "hem6432"  [Description]
+Controller "st7567", Display "hem6432"  
  * U8G2_ST7567_HEM6432_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_HEM6432_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_HEM6432_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4553,7 +4553,7 @@ Controller "st7567", Display "hem6432"  [Description]
  * U8G2_ST7567_HEM6432_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7567 64X32
-Controller "st7567", Display "64x32"  [Description]
+Controller "st7567", Display "64x32"  
  * U8G2_ST7567_64X32_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_64X32_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_64X32_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4565,7 +4565,7 @@ Controller "st7567", Display "64x32"  [Description]
  * U8G2_ST7567_64X32_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7567 HEM6432
-Controller "st7567", Display "hem6432"  [Description]
+Controller "st7567", Display "hem6432"  
  * U8G2_ST7567_HEM6432_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_HEM6432_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_HEM6432_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4577,7 +4577,7 @@ Controller "st7567", Display "hem6432"  [Description]
  * U8G2_ST7567_HEM6432_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7567 LW12832
-Controller "st7567", Display "lw12832"  [Description]
+Controller "st7567", Display "lw12832"  
  * U8G2_ST7567_LW12832_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_LW12832_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_LW12832_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4601,7 +4601,7 @@ Controller "st7567", Display "lw12832"  [Description]
  * U8G2_ST7567_LW12832_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7567 YXD12832
-Controller "st7567", Display "yxd12832"  [Description]
+Controller "st7567", Display "yxd12832"  
  * U8G2_ST7567_YXD12832_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_YXD12832_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7567_YXD12832_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4625,7 +4625,7 @@ Controller "st7567", Display "yxd12832"  [Description]
  * U8G2_ST7567_YXD12832_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7567 LW12832
-Controller "st7567", Display "lw12832"  [Description]
+Controller "st7567", Display "lw12832"  
  * U8G2_ST7567_LW12832_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_LW12832_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7567_LW12832_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4637,7 +4637,7 @@ Controller "st7567", Display "lw12832"  [Description]
  * U8G2_ST7567_LW12832_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7571 128X128
-Controller "st7571", Display "128x128"  [Description]
+Controller "st7571", Display "128x128"  
  * U8G2_ST7571_128X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7571_128X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7571_128X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4655,7 +4655,7 @@ Controller "st7571", Display "128x128"  [Description]
  * U8G2_ST7571_128X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7571 128X128
-Controller "st7571", Display "128x128"  [Description]
+Controller "st7571", Display "128x128"  
  * U8G2_ST7571_128X128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7571_128X128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7571_128X128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4667,7 +4667,7 @@ Controller "st7571", Display "128x128"  [Description]
  * U8G2_ST7571_128X128_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7571 128X96
-Controller "st7571", Display "128x96"  [Description]
+Controller "st7571", Display "128x96"  
  * U8G2_ST7571_128X96_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7571_128X96_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7571_128X96_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4685,7 +4685,7 @@ Controller "st7571", Display "128x96"  [Description]
  * U8G2_ST7571_128X96_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7571 G12896
-Controller "st7571", Display "g12896"  [Description]
+Controller "st7571", Display "g12896"  
  * U8G2_ST7571_G12896_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7571_G12896_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7571_G12896_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4703,7 +4703,7 @@ Controller "st7571", Display "g12896"  [Description]
  * U8G2_ST7571_G12896_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7571 128X96
-Controller "st7571", Display "128x96"  [Description]
+Controller "st7571", Display "128x96"  
  * U8G2_ST7571_128X96_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7571_128X96_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7571_128X96_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4715,7 +4715,7 @@ Controller "st7571", Display "128x96"  [Description]
  * U8G2_ST7571_128X96_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7571 G12896
-Controller "st7571", Display "g12896"  [Description]
+Controller "st7571", Display "g12896"  
  * U8G2_ST7571_G12896_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7571_G12896_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7571_G12896_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4727,7 +4727,7 @@ Controller "st7571", Display "g12896"  [Description]
  * U8G2_ST7571_G12896_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST7302 122X250
-Controller "st7302", Display "122X250"  [Description]
+Controller "st7302", Display "122X250"  
  * U8G2_ST7302_122X250_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7302_122X250_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7302_122X250_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4751,7 +4751,7 @@ Controller "st7302", Display "122X250"  [Description]
  * U8G2_ST7302_122X250_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7586S S028HN118A
-Controller "st7586s", Display "s028hn118a"  [Description]
+Controller "st7586s", Display "s028hn118a"  
  * U8G2_ST7586S_S028HN118A_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7586S_S028HN118A_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7586S_S028HN118A_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4763,7 +4763,7 @@ Controller "st7586s", Display "s028hn118a"  [Description]
  * U8G2_ST7586S_S028HN118A_F_2ND_4W_HW_SPI(rotation, cs, dc [, rst])
 
 ## ST7586S JLX384160
-Controller "st7586s", Display "jlx384160"  [Description]
+Controller "st7586s", Display "jlx384160"  
  * U8G2_ST7586S_JLX384160_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7586S_JLX384160_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7586S_JLX384160_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4775,7 +4775,7 @@ Controller "st7586s", Display "jlx384160"  [Description]
  * U8G2_ST7586S_JLX384160_F_2ND_4W_HW_SPI(rotation, cs, dc [, rst])
 
 ## ST7586S ERC240160
-Controller "st7586s", Display "erc240160"  [Description]
+Controller "st7586s", Display "erc240160"  
  * U8G2_ST7586S_ERC240160_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7586S_ERC240160_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7586S_ERC240160_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4799,7 +4799,7 @@ Controller "st7586s", Display "erc240160"  [Description]
  * U8G2_ST7586S_ERC240160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7586S YMC240160
-Controller "st7586s", Display "ymc240160"  [Description]
+Controller "st7586s", Display "ymc240160"  
  * U8G2_ST7586S_YMC240160_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7586S_YMC240160_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7586S_YMC240160_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4823,7 +4823,7 @@ Controller "st7586s", Display "ymc240160"  [Description]
  * U8G2_ST7586S_YMC240160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7586S JLX320160
-Controller "st7586s", Display "jlx320160"  [Description]
+Controller "st7586s", Display "jlx320160"  
  * U8G2_ST7586S_JLX320160_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7586S_JLX320160_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7586S_JLX320160_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4847,7 +4847,7 @@ Controller "st7586s", Display "jlx320160"  [Description]
  * U8G2_ST7586S_JLX320160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7586S MD240128
-Controller "st7586s", Display "md240128"  [Description]
+Controller "st7586s", Display "md240128"  
  * U8G2_ST7586S_MD240128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7586S_MD240128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7586S_MD240128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4871,7 +4871,7 @@ Controller "st7586s", Display "md240128"  [Description]
  * U8G2_ST7586S_MD240128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7588 JLX12864
-Controller "st7588", Display "jlx12864"  [Description]
+Controller "st7588", Display "jlx12864"  
  * U8G2_ST7588_JLX12864_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7588_JLX12864_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST7588_JLX12864_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4895,7 +4895,7 @@ Controller "st7588", Display "jlx12864"  [Description]
  * U8G2_ST7588_JLX12864_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST7588 JLX12864
-Controller "st7588", Display "jlx12864"  [Description]
+Controller "st7588", Display "jlx12864"  
  * U8G2_ST7588_JLX12864_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7588_JLX12864_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST7588_JLX12864_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4907,7 +4907,7 @@ Controller "st7588", Display "jlx12864"  [Description]
  * U8G2_ST7588_JLX12864_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST75160 JM16096
-Controller "st75160", Display "jm16096"  [Description]
+Controller "st75160", Display "jm16096"  
  * U8G2_ST75160_JM16096_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75160_JM16096_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75160_JM16096_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4931,7 +4931,7 @@ Controller "st75160", Display "jm16096"  [Description]
  * U8G2_ST75160_JM16096_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST75160 JM16096
-Controller "st75160", Display "jm16096"  [Description]
+Controller "st75160", Display "jm16096"  
  * U8G2_ST75160_JM16096_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75160_JM16096_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75160_JM16096_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4943,7 +4943,7 @@ Controller "st75160", Display "jm16096"  [Description]
  * U8G2_ST75160_JM16096_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST75161 JLX160160
-Controller "st75161", Display "jlx160160"  [Description]
+Controller "st75161", Display "jlx160160"  
  * U8G2_ST75161_JLX160160_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75161_JLX160160_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75161_JLX160160_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -4967,7 +4967,7 @@ Controller "st75161", Display "jlx160160"  [Description]
  * U8G2_ST75161_JLX160160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST75161 JLX160160
-Controller "st75161", Display "jlx160160"  [Description]
+Controller "st75161", Display "jlx160160"  
  * U8G2_ST75161_JLX160160_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75161_JLX160160_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75161_JLX160160_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -4979,7 +4979,7 @@ Controller "st75161", Display "jlx160160"  [Description]
  * U8G2_ST75161_JLX160160_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST75256 JLX256128
-Controller "st75256", Display "jlx256128"  [Description]
+Controller "st75256", Display "jlx256128"  
  * U8G2_ST75256_JLX256128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX256128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX256128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5003,7 +5003,7 @@ Controller "st75256", Display "jlx256128"  [Description]
  * U8G2_ST75256_JLX256128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST75256 WO256X128
-Controller "st75256", Display "wo256x128"  [Description]
+Controller "st75256", Display "wo256x128"  
  * U8G2_ST75256_WO256X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_WO256X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_WO256X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5027,7 +5027,7 @@ Controller "st75256", Display "wo256x128"  [Description]
  * U8G2_ST75256_WO256X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST75256 JLX256128
-Controller "st75256", Display "jlx256128"  [Description]
+Controller "st75256", Display "jlx256128"  
  * U8G2_ST75256_JLX256128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX256128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX256128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -5039,7 +5039,7 @@ Controller "st75256", Display "jlx256128"  [Description]
  * U8G2_ST75256_JLX256128_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST75256 WO256X128
-Controller "st75256", Display "wo256x128"  [Description]
+Controller "st75256", Display "wo256x128"  
  * U8G2_ST75256_WO256X128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_WO256X128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_WO256X128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -5051,7 +5051,7 @@ Controller "st75256", Display "wo256x128"  [Description]
  * U8G2_ST75256_WO256X128_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST75256 JLX256160
-Controller "st75256", Display "jlx256160"  [Description]
+Controller "st75256", Display "jlx256160"  
  * U8G2_ST75256_JLX256160_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX256160_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX256160_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5075,7 +5075,7 @@ Controller "st75256", Display "jlx256160"  [Description]
  * U8G2_ST75256_JLX256160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST75256 JLX256160M
-Controller "st75256", Display "jlx256160m"  [Description]
+Controller "st75256", Display "jlx256160m"  
  * U8G2_ST75256_JLX256160M_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX256160M_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX256160M_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5099,7 +5099,7 @@ Controller "st75256", Display "jlx256160m"  [Description]
  * U8G2_ST75256_JLX256160M_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST75256 JLX256160_ALT
-Controller "st75256", Display "jlx256160_alt"  [Description]
+Controller "st75256", Display "jlx256160_alt"  
  * U8G2_ST75256_JLX256160_ALT_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX256160_ALT_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX256160_ALT_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5123,7 +5123,7 @@ Controller "st75256", Display "jlx256160_alt"  [Description]
  * U8G2_ST75256_JLX256160_ALT_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST75256 JLX256160
-Controller "st75256", Display "jlx256160"  [Description]
+Controller "st75256", Display "jlx256160"  
  * U8G2_ST75256_JLX256160_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX256160_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX256160_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -5135,7 +5135,7 @@ Controller "st75256", Display "jlx256160"  [Description]
  * U8G2_ST75256_JLX256160_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST75256 JLX256160M
-Controller "st75256", Display "jlx256160m"  [Description]
+Controller "st75256", Display "jlx256160m"  
  * U8G2_ST75256_JLX256160M_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX256160M_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX256160M_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -5147,7 +5147,7 @@ Controller "st75256", Display "jlx256160m"  [Description]
  * U8G2_ST75256_JLX256160M_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST75256 JLX256160_ALT
-Controller "st75256", Display "jlx256160_alt"  [Description]
+Controller "st75256", Display "jlx256160_alt"  
  * U8G2_ST75256_JLX256160_ALT_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX256160_ALT_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX256160_ALT_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -5159,7 +5159,7 @@ Controller "st75256", Display "jlx256160_alt"  [Description]
  * U8G2_ST75256_JLX256160_ALT_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST75256 JLX240160
-Controller "st75256", Display "jlx240160"  [Description]
+Controller "st75256", Display "jlx240160"  
  * U8G2_ST75256_JLX240160_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX240160_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX240160_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5183,7 +5183,7 @@ Controller "st75256", Display "jlx240160"  [Description]
  * U8G2_ST75256_JLX240160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST75256 JLX240160
-Controller "st75256", Display "jlx240160"  [Description]
+Controller "st75256", Display "jlx240160"  
  * U8G2_ST75256_JLX240160_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX240160_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX240160_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -5195,7 +5195,7 @@ Controller "st75256", Display "jlx240160"  [Description]
  * U8G2_ST75256_JLX240160_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST75256 JLX25664
-Controller "st75256", Display "jlx25664"  [Description]
+Controller "st75256", Display "jlx25664"  
  * U8G2_ST75256_JLX25664_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX25664_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX25664_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5219,7 +5219,7 @@ Controller "st75256", Display "jlx25664"  [Description]
  * U8G2_ST75256_JLX25664_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST75256 JLX25664
-Controller "st75256", Display "jlx25664"  [Description]
+Controller "st75256", Display "jlx25664"  
  * U8G2_ST75256_JLX25664_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX25664_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX25664_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -5231,7 +5231,7 @@ Controller "st75256", Display "jlx25664"  [Description]
  * U8G2_ST75256_JLX25664_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST75256 JLX172104
-Controller "st75256", Display "jlx172104"  [Description]
+Controller "st75256", Display "jlx172104"  
  * U8G2_ST75256_JLX172104_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX172104_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX172104_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5255,7 +5255,7 @@ Controller "st75256", Display "jlx172104"  [Description]
  * U8G2_ST75256_JLX172104_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST75256 JLX172104
-Controller "st75256", Display "jlx172104"  [Description]
+Controller "st75256", Display "jlx172104"  
  * U8G2_ST75256_JLX172104_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX172104_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX172104_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -5267,7 +5267,7 @@ Controller "st75256", Display "jlx172104"  [Description]
  * U8G2_ST75256_JLX172104_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST75256 JLX19296
-Controller "st75256", Display "jlx19296"  [Description]
+Controller "st75256", Display "jlx19296"  
  * U8G2_ST75256_JLX19296_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX19296_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX19296_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5291,7 +5291,7 @@ Controller "st75256", Display "jlx19296"  [Description]
  * U8G2_ST75256_JLX19296_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST75256 JLX19296
-Controller "st75256", Display "jlx19296"  [Description]
+Controller "st75256", Display "jlx19296"  
  * U8G2_ST75256_JLX19296_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX19296_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX19296_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -5303,7 +5303,7 @@ Controller "st75256", Display "jlx19296"  [Description]
  * U8G2_ST75256_JLX19296_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST75256 JLX16080
-Controller "st75256", Display "jlx16080"  [Description]
+Controller "st75256", Display "jlx16080"  
  * U8G2_ST75256_JLX16080_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX16080_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75256_JLX16080_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5327,7 +5327,7 @@ Controller "st75256", Display "jlx16080"  [Description]
  * U8G2_ST75256_JLX16080_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST75256 JLX16080
-Controller "st75256", Display "jlx16080"  [Description]
+Controller "st75256", Display "jlx16080"  
  * U8G2_ST75256_JLX16080_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX16080_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75256_JLX16080_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -5339,7 +5339,7 @@ Controller "st75256", Display "jlx16080"  [Description]
  * U8G2_ST75256_JLX16080_F_2ND_HW_I2C(rotation, [rst])
 
 ## ST75320 JLX320240
-Controller "st75320", Display "jlx320240"  [Description]
+Controller "st75320", Display "jlx320240"  
  * U8G2_ST75320_JLX320240_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75320_JLX320240_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_ST75320_JLX320240_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5363,7 +5363,7 @@ Controller "st75320", Display "jlx320240"  [Description]
  * U8G2_ST75320_JLX320240_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## ST75320 JLX320240
-Controller "st75320", Display "jlx320240"  [Description]
+Controller "st75320", Display "jlx320240"  
  * U8G2_ST75320_JLX320240_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75320_JLX320240_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_ST75320_JLX320240_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -5375,7 +5375,7 @@ Controller "st75320", Display "jlx320240"  [Description]
  * U8G2_ST75320_JLX320240_F_2ND_HW_I2C(rotation, [rst])
 
 ## NT7534 TG12864R
-Controller "nt7534", Display "tg12864r"  [Description]
+Controller "nt7534", Display "tg12864r"  
  * U8G2_NT7534_TG12864R_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_NT7534_TG12864R_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_NT7534_TG12864R_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5393,7 +5393,7 @@ Controller "nt7534", Display "tg12864r"  [Description]
  * U8G2_NT7534_TG12864R_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## IST3020 ERC19264
-Controller "ist3020", Display "erc19264"  [Description]
+Controller "ist3020", Display "erc19264"  
  * U8G2_IST3020_ERC19264_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_IST3020_ERC19264_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_IST3020_ERC19264_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5411,7 +5411,7 @@ Controller "ist3020", Display "erc19264"  [Description]
  * U8G2_IST3020_ERC19264_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## IST3088 320X240
-Controller "ist3088", Display "320x240"  [Description]
+Controller "ist3088", Display "320x240"  
  * U8G2_IST3088_320X240_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_IST3088_320X240_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_IST3088_320X240_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5429,7 +5429,7 @@ Controller "ist3088", Display "320x240"  [Description]
  * U8G2_IST3088_320X240_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## IST7920 128X128
-Controller "ist7920", Display "128x128"  [Description]
+Controller "ist7920", Display "128x128"  
  * U8G2_IST7920_128X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_IST7920_128X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_IST7920_128X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5447,115 +5447,115 @@ Controller "ist7920", Display "128x128"  [Description]
  * U8G2_IST7920_128X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SBN1661 122X32
-Controller "sbn1661", Display "122x32"  [Description]
+Controller "sbn1661", Display "122x32"  
  * U8G2_SBN1661_122X32_1(rotation, d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, rst)
  * U8G2_SBN1661_122X32_2(rotation, d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, rst)
  * U8G2_SBN1661_122X32_F(rotation, d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, rst)
 
 ## SED1520 122X32
-Controller "sed1520", Display "122x32"  [Description]
+Controller "sed1520", Display "122x32"  
  * U8G2_SED1520_122X32_1(rotation, d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, rst)
  * U8G2_SED1520_122X32_2(rotation, d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, rst)
  * U8G2_SED1520_122X32_F(rotation, d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, rst)
 
 ## KS0108 128X64
-Controller "ks0108", Display "128x64"  [Description]
+Controller "ks0108", Display "128x64"  
  * U8G2_KS0108_128X64_1(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, rst])
  * U8G2_KS0108_128X64_2(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, rst])
  * U8G2_KS0108_128X64_F(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, rst])
 
 ## KS0108 ERM19264
-Controller "ks0108", Display "erm19264"  [Description]
+Controller "ks0108", Display "erm19264"  
  * U8G2_KS0108_ERM19264_1(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, rst])
  * U8G2_KS0108_ERM19264_2(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, rst])
  * U8G2_KS0108_ERM19264_F(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, rst])
 
 ## T7932 150X32
-Controller "t7932", Display "150x32"  [Description]
+Controller "t7932", Display "150x32"  
  * U8G2_T7932_150X32_1(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, rst])
  * U8G2_T7932_150X32_2(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, rst])
  * U8G2_T7932_150X32_F(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, rst])
 
 ## HD44102 100X64
-Controller "hd44102", Display "100x64"  [Description]
+Controller "hd44102", Display "100x64"  
  * U8G2_HD44102_100X64_1(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, rst])
  * U8G2_HD44102_100X64_2(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, rst])
  * U8G2_HD44102_100X64_F(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, dc, cs0, cs1, cs2 [, rst])
 
 ## LC7981 160X80
-Controller "lc7981", Display "160x80"  [Description]
+Controller "lc7981", Display "160x80"  
  * U8G2_LC7981_160X80_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_LC7981_160X80_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_LC7981_160X80_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## LC7981 160X160
-Controller "lc7981", Display "160x160"  [Description]
+Controller "lc7981", Display "160x160"  
  * U8G2_LC7981_160X160_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_LC7981_160X160_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_LC7981_160X160_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## LC7981 240X128
-Controller "lc7981", Display "240x128"  [Description]
+Controller "lc7981", Display "240x128"  
  * U8G2_LC7981_240X128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_LC7981_240X128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_LC7981_240X128_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## LC7981 240X64
-Controller "lc7981", Display "240x64"  [Description]
+Controller "lc7981", Display "240x64"  
  * U8G2_LC7981_240X64_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_LC7981_240X64_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_LC7981_240X64_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## LC7981 128X128
-Controller "lc7981", Display "128x128"  [Description]
+Controller "lc7981", Display "128x128"  
  * U8G2_LC7981_128X128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_LC7981_128X128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_LC7981_128X128_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## T6963 240X128
-Controller "t6963", Display "240x128"  [Description]
+Controller "t6963", Display "240x128"  
  * U8G2_T6963_240X128_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_T6963_240X128_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_T6963_240X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## T6963 240X64
-Controller "t6963", Display "240x64"  [Description]
+Controller "t6963", Display "240x64"  
  * U8G2_T6963_240X64_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_T6963_240X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_T6963_240X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## T6963 256X64
-Controller "t6963", Display "256x64"  [Description]
+Controller "t6963", Display "256x64"  
  * U8G2_T6963_256X64_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_T6963_256X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_T6963_256X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## T6963 128X64
-Controller "t6963", Display "128x64"  [Description]
+Controller "t6963", Display "128x64"  
  * U8G2_T6963_128X64_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_T6963_128X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_T6963_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## T6963 128X64_ALT
-Controller "t6963", Display "128x64_alt"  [Description]
+Controller "t6963", Display "128x64_alt"  
  * U8G2_T6963_128X64_ALT_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_T6963_128X64_ALT_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_T6963_128X64_ALT_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## T6963 160X80
-Controller "t6963", Display "160x80"  [Description]
+Controller "t6963", Display "160x80"  
  * U8G2_T6963_160X80_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_T6963_160X80_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_T6963_160X80_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## T6963 128X128
-Controller "t6963", Display "128x128"  [Description]
+Controller "t6963", Display "128x128"  
  * U8G2_T6963_128X128_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_T6963_128X128_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_T6963_128X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1320 160X32
-Controller "ssd1320", Display "160x32"  [Description]
+Controller "ssd1320", Display "160x32"  
  * U8G2_SSD1320_160X32_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1320_160X32_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1320_160X32_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5579,7 +5579,7 @@ Controller "ssd1320", Display "160x32"  [Description]
  * U8G2_SSD1320_160X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1320 128X72
-Controller "ssd1320", Display "128x72"  [Description]
+Controller "ssd1320", Display "128x72"  
  * U8G2_SSD1320_128X72_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1320_128X72_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1320_128X72_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5603,7 +5603,7 @@ Controller "ssd1320", Display "128x72"  [Description]
  * U8G2_SSD1320_128X72_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1320 160X132
-Controller "ssd1320", Display "160x132"  [Description]
+Controller "ssd1320", Display "160x132"  
  * U8G2_SSD1320_160X132_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1320_160X132_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1320_160X132_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5627,7 +5627,7 @@ Controller "ssd1320", Display "160x132"  [Description]
  * U8G2_SSD1320_160X132_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1320 160X80
-Controller "ssd1320", Display "160x80"  [Description]
+Controller "ssd1320", Display "160x80"  
  * U8G2_SSD1320_160X80_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1320_160X80_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1320_160X80_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5651,7 +5651,7 @@ Controller "ssd1320", Display "160x80"  [Description]
  * U8G2_SSD1320_160X80_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1320 160X80
-Controller "ssd1320", Display "160x80"  [Description]
+Controller "ssd1320", Display "160x80"  
  * U8G2_SSD1320_160X80_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1320_160X80_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1320_160X80_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -5663,7 +5663,7 @@ Controller "ssd1320", Display "160x80"  [Description]
  * U8G2_SSD1320_160X80_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1322 240X128
-Controller "ssd1322", Display "240x128"  [Description]
+Controller "ssd1322", Display "240x128"  
  * U8G2_SSD1322_240X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1322_240X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1322_240X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5687,7 +5687,7 @@ Controller "ssd1322", Display "240x128"  [Description]
  * U8G2_SSD1322_240X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1322 TOPWIN_240X128
-Controller "ssd1322", Display "topwin_240x128"  [Description]
+Controller "ssd1322", Display "topwin_240x128"  
  * U8G2_SSD1322_TOPWIN_240X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1322_TOPWIN_240X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1322_TOPWIN_240X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5711,7 +5711,7 @@ Controller "ssd1322", Display "topwin_240x128"  [Description]
  * U8G2_SSD1322_TOPWIN_240X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1322 NHD_256X64
-Controller "ssd1322", Display "nhd_256x64"  [Description]
+Controller "ssd1322", Display "nhd_256x64"  
  * U8G2_SSD1322_NHD_256X64_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1322_NHD_256X64_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1322_NHD_256X64_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5735,7 +5735,7 @@ Controller "ssd1322", Display "nhd_256x64"  [Description]
  * U8G2_SSD1322_NHD_256X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1322 ZJY_256X64
-Controller "ssd1322", Display "zjy_256x64"  [Description]
+Controller "ssd1322", Display "zjy_256x64"  
  * U8G2_SSD1322_ZJY_256X64_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1322_ZJY_256X64_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1322_ZJY_256X64_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5759,7 +5759,7 @@ Controller "ssd1322", Display "zjy_256x64"  [Description]
  * U8G2_SSD1322_ZJY_256X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1322 NHD_128X64
-Controller "ssd1322", Display "nhd_128x64"  [Description]
+Controller "ssd1322", Display "nhd_128x64"  
  * U8G2_SSD1322_NHD_128X64_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1322_NHD_128X64_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1322_NHD_128X64_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5783,7 +5783,7 @@ Controller "ssd1322", Display "nhd_128x64"  [Description]
  * U8G2_SSD1322_NHD_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1362 256X64
-Controller "ssd1362", Display "256x64"  [Description]
+Controller "ssd1362", Display "256x64"  
  * U8G2_SSD1362_256X64_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1362_256X64_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1362_256X64_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5807,7 +5807,7 @@ Controller "ssd1362", Display "256x64"  [Description]
  * U8G2_SSD1362_256X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1362 256X64
-Controller "ssd1362", Display "256x64"  [Description]
+Controller "ssd1362", Display "256x64"  
  * U8G2_SSD1362_256X64_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1362_256X64_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1362_256X64_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -5819,7 +5819,7 @@ Controller "ssd1362", Display "256x64"  [Description]
  * U8G2_SSD1362_256X64_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1362 206X36
-Controller "ssd1362", Display "206x36"  [Description]
+Controller "ssd1362", Display "206x36"  
  * U8G2_SSD1362_206X36_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1362_206X36_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1362_206X36_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5843,7 +5843,7 @@ Controller "ssd1362", Display "206x36"  [Description]
  * U8G2_SSD1362_206X36_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1362 206X36
-Controller "ssd1362", Display "206x36"  [Description]
+Controller "ssd1362", Display "206x36"  
  * U8G2_SSD1362_206X36_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1362_206X36_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1362_206X36_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -5855,7 +5855,7 @@ Controller "ssd1362", Display "206x36"  [Description]
  * U8G2_SSD1362_206X36_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1363 256X128
-Controller "ssd1363", Display "256x128"  [Description]
+Controller "ssd1363", Display "256x128"  
  * U8G2_SSD1363_256X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1363_256X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1363_256X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5879,7 +5879,7 @@ Controller "ssd1363", Display "256x128"  [Description]
  * U8G2_SSD1363_256X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SSD1363 256X128
-Controller "ssd1363", Display "256x128"  [Description]
+Controller "ssd1363", Display "256x128"  
  * U8G2_SSD1363_256X128_1_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1363_256X128_2_SW_I2C(rotation, clk,  data [,  rst])
  * U8G2_SSD1363_256X128_F_SW_I2C(rotation, clk,  data [,  rst])
@@ -5891,7 +5891,7 @@ Controller "ssd1363", Display "256x128"  [Description]
  * U8G2_SSD1363_256X128_F_2ND_HW_I2C(rotation, [rst])
 
 ## SSD1606 172X72
-Controller "ssd1606", Display "172x72"  [Description]
+Controller "ssd1606", Display "172x72"  
  * U8G2_SSD1606_172X72_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1606_172X72_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1606_172X72_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5909,7 +5909,7 @@ Controller "ssd1606", Display "172x72"  [Description]
  * U8G2_SSD1606_172X72_F_3W_HW_SPI(rotation, cs [, rst])
 
 ## SSD1607 200X200
-Controller "ssd1607", Display "200x200"  [Description]
+Controller "ssd1607", Display "200x200"  
  * U8G2_SSD1607_200X200_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1607_200X200_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1607_200X200_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5927,7 +5927,7 @@ Controller "ssd1607", Display "200x200"  [Description]
  * U8G2_SSD1607_200X200_F_3W_HW_SPI(rotation, cs [, rst])
 
 ## SSD1607 GD_200X200
-Controller "ssd1607", Display "gd_200x200"  [Description]
+Controller "ssd1607", Display "gd_200x200"  
  * U8G2_SSD1607_GD_200X200_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1607_GD_200X200_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1607_GD_200X200_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5945,7 +5945,7 @@ Controller "ssd1607", Display "gd_200x200"  [Description]
  * U8G2_SSD1607_GD_200X200_F_3W_HW_SPI(rotation, cs [, rst])
 
 ## SSD1607 WS_200X200
-Controller "ssd1607", Display "ws_200x200"  [Description]
+Controller "ssd1607", Display "ws_200x200"  
  * U8G2_SSD1607_WS_200X200_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1607_WS_200X200_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_SSD1607_WS_200X200_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5963,7 +5963,7 @@ Controller "ssd1607", Display "ws_200x200"  [Description]
  * U8G2_SSD1607_WS_200X200_F_3W_HW_SPI(rotation, cs [, rst])
 
 ## IL3820 296X128
-Controller "il3820", Display "296x128"  [Description]
+Controller "il3820", Display "296x128"  
  * U8G2_IL3820_296X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_IL3820_296X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_IL3820_296X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5981,7 +5981,7 @@ Controller "il3820", Display "296x128"  [Description]
  * U8G2_IL3820_296X128_F_3W_HW_SPI(rotation, cs [, rst])
 
 ## IL3820 V2_296X128
-Controller "il3820", Display "v2_296x128"  [Description]
+Controller "il3820", Display "v2_296x128"  
  * U8G2_IL3820_V2_296X128_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_IL3820_V2_296X128_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_IL3820_V2_296X128_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -5999,7 +5999,7 @@ Controller "il3820", Display "v2_296x128"  [Description]
  * U8G2_IL3820_V2_296X128_F_3W_HW_SPI(rotation, cs [, rst])
 
 ## SED1330 240X128
-Controller "sed1330", Display "240x128"  [Description]
+Controller "sed1330", Display "240x128"  
  * U8G2_SED1330_240X128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_SED1330_240X128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_SED1330_240X128_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
@@ -6008,7 +6008,7 @@ Controller "sed1330", Display "240x128"  [Description]
  * U8G2_SED1330_240X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SED1330 240X64
-Controller "sed1330", Display "240x64"  [Description]
+Controller "sed1330", Display "240x64"  
  * U8G2_SED1330_240X64_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_SED1330_240X64_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_SED1330_240X64_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
@@ -6017,7 +6017,7 @@ Controller "sed1330", Display "240x64"  [Description]
  * U8G2_SED1330_240X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SED1330 256X128
-Controller "sed1330", Display "256x128"  [Description]
+Controller "sed1330", Display "256x128"  
  * U8G2_SED1330_256X128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_SED1330_256X128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_SED1330_256X128_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
@@ -6026,7 +6026,7 @@ Controller "sed1330", Display "256x128"  [Description]
  * U8G2_SED1330_256X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## RA8835 NHD_240X128
-Controller "ra8835", Display "nhd_240x128"  [Description]
+Controller "ra8835", Display "nhd_240x128"  
  * U8G2_RA8835_NHD_240X128_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_RA8835_NHD_240X128_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_RA8835_NHD_240X128_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
@@ -6035,7 +6035,7 @@ Controller "ra8835", Display "nhd_240x128"  [Description]
  * U8G2_RA8835_NHD_240X128_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## RA8835 320X240
-Controller "ra8835", Display "320x240"  [Description]
+Controller "ra8835", Display "320x240"  
  * U8G2_RA8835_320X240_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_RA8835_320X240_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_RA8835_320X240_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
@@ -6044,7 +6044,7 @@ Controller "ra8835", Display "320x240"  [Description]
  * U8G2_RA8835_320X240_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## SED1330 320X200
-Controller "sed1330", Display "320x200"  [Description]
+Controller "sed1330", Display "320x200"  
  * U8G2_SED1330_320X200_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_SED1330_320X200_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
  * U8G2_SED1330_320X200_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
@@ -6053,7 +6053,7 @@ Controller "sed1330", Display "320x200"  [Description]
  * U8G2_SED1330_320X200_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## MAX7219 64X8
-Controller "max7219", Display "64x8"  [Description]
+Controller "max7219", Display "64x8"  
  * U8G2_MAX7219_64X8_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_MAX7219_64X8_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_MAX7219_64X8_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -6065,7 +6065,7 @@ Controller "max7219", Display "64x8"  [Description]
  * U8G2_MAX7219_64X8_F_2ND_4W_HW_SPI(rotation, cs, dc [, rst])
 
 ## MAX7219 32X8
-Controller "max7219", Display "32x8"  [Description]
+Controller "max7219", Display "32x8"  
  * U8G2_MAX7219_32X8_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_MAX7219_32X8_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_MAX7219_32X8_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -6077,7 +6077,7 @@ Controller "max7219", Display "32x8"  [Description]
  * U8G2_MAX7219_32X8_F_2ND_4W_HW_SPI(rotation, cs, dc [, rst])
 
 ## MAX7219 8X8
-Controller "max7219", Display "8x8"  [Description]
+Controller "max7219", Display "8x8"  
  * U8G2_MAX7219_8X8_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_MAX7219_8X8_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_MAX7219_8X8_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -6089,7 +6089,7 @@ Controller "max7219", Display "8x8"  [Description]
  * U8G2_MAX7219_8X8_F_2ND_4W_HW_SPI(rotation, cs, dc [, rst])
 
 ## S1D15300 LM6023
-Controller "s1d15300", Display "lm6023"  [Description]
+Controller "s1d15300", Display "lm6023"  
  * U8G2_S1D15300_LM6023_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_S1D15300_LM6023_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_S1D15300_LM6023_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -6107,7 +6107,7 @@ Controller "s1d15300", Display "lm6023"  [Description]
  * U8G2_S1D15300_LM6023_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## S1D15300 97X32
-Controller "s1d15300", Display "97x32"  [Description]
+Controller "s1d15300", Display "97x32"  
  * U8G2_S1D15300_97X32_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_S1D15300_97X32_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_S1D15300_97X32_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -6125,7 +6125,7 @@ Controller "s1d15300", Display "97x32"  [Description]
  * U8G2_S1D15300_97X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## S1D15300 100X32
-Controller "s1d15300", Display "100x32"  [Description]
+Controller "s1d15300", Display "100x32"  
  * U8G2_S1D15300_100X32_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_S1D15300_100X32_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_S1D15300_100X32_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -6143,7 +6143,7 @@ Controller "s1d15300", Display "100x32"  [Description]
  * U8G2_S1D15300_100X32_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## S1D15300 100X32I
-Controller "s1d15300", Display "100x32i"  [Description]
+Controller "s1d15300", Display "100x32i"  
  * U8G2_S1D15300_100X32I_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_S1D15300_100X32I_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_S1D15300_100X32I_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -6161,7 +6161,7 @@ Controller "s1d15300", Display "100x32i"  [Description]
  * U8G2_S1D15300_100X32I_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## S1D15E06 160100
-Controller "s1d15e06", Display "160100"  [Description]
+Controller "s1d15e06", Display "160100"  
  * U8G2_S1D15E06_160100_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_S1D15E06_160100_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_S1D15E06_160100_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -6179,7 +6179,7 @@ Controller "s1d15e06", Display "160100"  [Description]
  * U8G2_S1D15E06_160100_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## S1D15721 240X64
-Controller "s1d15721", Display "240x64"  [Description]
+Controller "s1d15721", Display "240x64"  
  * U8G2_S1D15721_240X64_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_S1D15721_240X64_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_S1D15721_240X64_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -6197,7 +6197,7 @@ Controller "s1d15721", Display "240x64"  [Description]
  * U8G2_S1D15721_240X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## GU800 128X64
-Controller "gu800", Display "128x64"  [Description]
+Controller "gu800", Display "128x64"  
  * U8G2_GU800_128X64_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_GU800_128X64_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_GU800_128X64_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -6215,7 +6215,7 @@ Controller "gu800", Display "128x64"  [Description]
  * U8G2_GU800_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## GU800 160X16
-Controller "gu800", Display "160x16"  [Description]
+Controller "gu800", Display "160x16"  
  * U8G2_GU800_160X16_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_GU800_160X16_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_GU800_160X16_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -6233,7 +6233,7 @@ Controller "gu800", Display "160x16"  [Description]
  * U8G2_GU800_160X16_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, rst])
 
 ## GP1287AI 256X50
-Controller "gp1287ai", Display "256x50"  [Description]
+Controller "gp1287ai", Display "256x50"  
  * U8G2_GP1287AI_256X50_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_GP1287AI_256X50_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_GP1287AI_256X50_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -6245,7 +6245,7 @@ Controller "gp1287ai", Display "256x50"  [Description]
  * U8G2_GP1287AI_256X50_F_2ND_4W_HW_SPI(rotation, cs, dc [, rst])
 
 ## GP1247AI 253X63
-Controller "gp1247ai", Display "253x63"  [Description]
+Controller "gp1247ai", Display "253x63"  
  * U8G2_GP1247AI_253X63_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_GP1247AI_253X63_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_GP1247AI_253X63_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -6257,7 +6257,7 @@ Controller "gp1247ai", Display "253x63"  [Description]
  * U8G2_GP1247AI_253X63_F_2ND_4W_HW_SPI(rotation, cs, dc [, rst])
 
 ## GP1294AI 256X48
-Controller "gp1294ai", Display "256x48"  [Description]
+Controller "gp1294ai", Display "256x48"  
  * U8G2_GP1294AI_256X48_1_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_GP1294AI_256X48_2_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
  * U8G2_GP1294AI_256X48_F_4W_SW_SPI(rotation, clk, data, cs, dc [, rst])
@@ -6269,7 +6269,7 @@ Controller "gp1294ai", Display "256x48"  [Description]
  * U8G2_GP1294AI_256X48_F_2ND_4W_HW_SPI(rotation, cs, dc [, rst])
 
 ## A2PRINTER 384X240
-Controller "a2printer", Display "384x240"  [Description]
+Controller "a2printer", Display "384x240"  
 
 # Links
  * [U8g2 C Setup](u8g2setupc)
