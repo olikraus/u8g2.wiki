@@ -258,6 +258,7 @@
     * [ST7571 128X96](#st7571-128x96)
     * [ST7571 G12896](#st7571-g12896)
     * [ST7302 122X250](#st7302-122x250)
+    * [ST7305 122X250](#st7305-122x250)
     * [ST7586S S028HN118A](#st7586s-s028hn118a)
     * [ST7586S JLX384160](#st7586s-jlx384160)
     * [ST7586S ERC240160](#st7586s-erc240160)
@@ -357,6 +358,8 @@
     * [GP1247AI 253X63](#gp1247ai-253x63)
     * [GP1294AI 256X48](#gp1294ai-256x48)
     * [A2PRINTER 384X240](#a2printer-384x240)
+    * [SSD1315 128X64_NONAME](#ssd1315-128x64_noname)
+    * [SSD1315 128X64_NONAME](#ssd1315-128x64_noname)
   * [Links](#links)
 
 [tocend]: # (toc end)
@@ -4759,6 +4762,30 @@ Controller "st7302", Display "122X250"
  * U8G2_ST7302_122X250_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
  * U8G2_ST7302_122X250_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
 
+## ST7305 122X250
+Controller "st7305", Display "122X250"  
+ * U8G2_ST7305_122X250_1_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_ST7305_122X250_2_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_ST7305_122X250_F_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_ST7305_122X250_1_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_122X250_2_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_122X250_F_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_122X250_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_122X250_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_122X250_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_122X250_1_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_ST7305_122X250_2_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_ST7305_122X250_F_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_ST7305_122X250_1_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_ST7305_122X250_2_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_ST7305_122X250_F_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_ST7305_122X250_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7305_122X250_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7305_122X250_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7305_122X250_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7305_122X250_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7305_122X250_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+
 ## ST7586S S028HN118A
 Controller "st7586s", Display "s028hn118a"  
  * U8G2_ST7586S_S028HN118A_1_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
@@ -6279,6 +6306,36 @@ Controller "gp1294ai", Display "256x48"
 
 ## A2PRINTER 384X240
 Controller "a2printer", Display "384x240"  
+
+## SSD1315 128X64_NONAME
+Controller "ssd1315", Display "128x64_noname"  
+ * U8G2_SSD1315_128X64_NONAME_1_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_SSD1315_128X64_NONAME_2_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_SSD1315_128X64_NONAME_F_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_SSD1315_128X64_NONAME_1_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_SSD1315_128X64_NONAME_2_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_SSD1315_128X64_NONAME_F_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_SSD1315_128X64_NONAME_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_SSD1315_128X64_NONAME_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_SSD1315_128X64_NONAME_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_SSD1315_128X64_NONAME_1_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_SSD1315_128X64_NONAME_2_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_SSD1315_128X64_NONAME_F_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_SSD1315_128X64_NONAME_1_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_SSD1315_128X64_NONAME_2_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_SSD1315_128X64_NONAME_F_3W_HW_SPI(rotation, cs [, reset])
+
+## SSD1315 128X64_NONAME
+Controller "ssd1315", Display "128x64_noname"  
+ * U8G2_SSD1315_128X64_NONAME_1_SW_I2C(rotation, clk,  data [,  reset])
+ * U8G2_SSD1315_128X64_NONAME_2_SW_I2C(rotation, clk,  data [,  reset])
+ * U8G2_SSD1315_128X64_NONAME_F_SW_I2C(rotation, clk,  data [,  reset])
+ * U8G2_SSD1315_128X64_NONAME_1_HW_I2C(rotation, [reset [, clk, data]])
+ * U8G2_SSD1315_128X64_NONAME_2_HW_I2C(rotation, [reset [, clk, data]])
+ * U8G2_SSD1315_128X64_NONAME_F_HW_I2C(rotation, [reset [, clk, data]])
+ * U8G2_SSD1315_128X64_NONAME_1_2ND_HW_I2C(rotation, [reset])
+ * U8G2_SSD1315_128X64_NONAME_2_2ND_HW_I2C(rotation, [reset])
+ * U8G2_SSD1315_128X64_NONAME_F_2ND_HW_I2C(rotation, [reset])
 
 # Links
  * [U8g2 C Setup](u8g2setupc)

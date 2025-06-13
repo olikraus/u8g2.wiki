@@ -255,6 +255,7 @@
     * [ST7571 128X96](#st7571-128x96)
     * [ST7571 G12896](#st7571-g12896)
     * [ST7302 122X250](#st7302-122x250)
+    * [ST7305 122X250](#st7305-122x250)
     * [ST7586S S028HN118A](#st7586s-s028hn118a)
     * [ST7586S JLX384160](#st7586s-jlx384160)
     * [ST7586S ERC240160](#st7586s-erc240160)
@@ -354,6 +355,8 @@
     * [GP1247AI 253X63](#gp1247ai-253x63)
     * [GP1294AI 256X48](#gp1294ai-256x48)
     * [A2PRINTER 384X240](#a2printer-384x240)
+    * [SSD1315 128X64_NONAME](#ssd1315-128x64_noname)
+    * [SSD1315 128X64_NONAME](#ssd1315-128x64_noname)
   * [Links](#links)
 
 [tocend]: # (toc end)
@@ -3917,6 +3920,24 @@ Controller "st7302", Display "122X250"
  * u8g2_Setup_st7302_122x250_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
  * u8g2_Setup_st7302_122x250_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
 
+## ST7305 122X250
+Controller "st7305", Display "122X250"  
+ * u8g2_Setup_st7305_122x250_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_122x250_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_122x250_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_122x250_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_122x250_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_122x250_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_122x250_1(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st7305_122x250_2(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st7305_122x250_f(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st7305_122x250_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st7305_122x250_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st7305_122x250_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st7305_122x250_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_st7305_122x250_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_st7305_122x250_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+
 ## ST7586S S028HN118A
 Controller "st7586s", Display "s028hn118a"  
  * u8g2_Setup_st7586s_s028hn118a_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
@@ -5101,6 +5122,30 @@ Controller "gp1294ai", Display "256x48"
 
 ## A2PRINTER 384X240
 Controller "a2printer", Display "384x240"  
+
+## SSD1315 128X64_NONAME
+Controller "ssd1315", Display "128x64_noname"  
+ * u8g2_Setup_ssd1315_128x64_noname_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_ssd1315_128x64_noname_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_ssd1315_128x64_noname_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_ssd1315_128x64_noname_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_ssd1315_128x64_noname_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_ssd1315_128x64_noname_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_ssd1315_128x64_noname_1(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_ssd1315_128x64_noname_2(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_ssd1315_128x64_noname_f(u8g2, rotation, uC specific, uC specific)
+
+## SSD1315 128X64_NONAME
+Controller "ssd1315", Display "128x64_noname"  
+ * u8g2_Setup_ssd1315_i2c_128x64_noname_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific)
+ * u8g2_Setup_ssd1315_i2c_128x64_noname_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific)
+ * u8g2_Setup_ssd1315_i2c_128x64_noname_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific)
+ * u8g2_Setup_ssd1315_i2c_128x64_noname_1(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_ssd1315_i2c_128x64_noname_2(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_ssd1315_i2c_128x64_noname_f(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_ssd1315_i2c_128x64_noname_1(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_ssd1315_i2c_128x64_noname_2(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_ssd1315_i2c_128x64_noname_f(u8g2, rotation, uC specific, uC specific)
 
 # Links
  * [U8g2 C Setup](u8g2setupc)

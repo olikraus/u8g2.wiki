@@ -289,6 +289,8 @@
     * [GP1287AI 256X50](#gp1287ai-256x50)
     * [GP1247AI 253X63](#gp1247ai-253x63)
     * [GP1294AI 256X48](#gp1294ai-256x48)
+    * [SSD1315 128X64_NONAME](#ssd1315-128x64_noname)
+    * [SSD1315 128X64_NONAME](#ssd1315-128x64_noname)
   * [Links](#links)
 
 [tocend]: # (toc end)
@@ -2524,6 +2526,20 @@
 | Controller "gp1294ai", Display "256x48" |
 |---|
 | u8x8_Setup(u8x8, u8x8_d_gp1294ai_256x48, u8x8_cad_empty, u8x8_byte_4wire_sw_spi, uC specific) |
+
+## SSD1315 128X64_NONAME
+| Controller "ssd1315", Display "128x64_noname" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_ssd1315_128x64_noname, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1315_128x64_noname, u8x8_cad_001, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1315_128x64_noname, u8x8_cad_001, uc specific, uC specific) |
+
+## SSD1315 128X64_NONAME
+| Controller "ssd1315", Display "128x64_noname" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_ssd1315_128x64_noname, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1315_128x64_noname, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1315_128x64_noname, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 
 # Links
  * [U8g2 C Setup](u8g2setupc)

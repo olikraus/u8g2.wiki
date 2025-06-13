@@ -292,6 +292,8 @@
     * [GP1287AI 256X50](#gp1287ai-256x50)
     * [GP1247AI 253X63](#gp1247ai-253x63)
     * [GP1294AI 256X48](#gp1294ai-256x48)
+    * [SSD1315 128X64_NONAME](#ssd1315-128x64_noname)
+    * [SSD1315 128X64_NONAME](#ssd1315-128x64_noname)
   * [Links ](#links-)
 
 [tocend]: # (toc end)
@@ -2958,6 +2960,22 @@ depending on your display).
 | U8X8_GP1294AI_256X48_4W_SW_SPI(clk, data, cs, dc [, reset]) |
 | U8X8_GP1294AI_256X48_4W_HW_SPI(cs, dc [, reset]) |
 | U8X8_GP1294AI_256X48_2ND_4W_HW_SPI(cs, dc [, reset]) |
+
+## SSD1315 128X64_NONAME
+| Controller "ssd1315", Display "128x64_noname" |
+|---|
+| U8X8_SSD1315_128X64_NONAME_4W_SW_SPI(clk, data, cs, dc [, reset]) |
+| U8X8_SSD1315_128X64_NONAME_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1315_128X64_NONAME_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1315_128X64_NONAME_3W_SW_SPI(clk, data, cs [, reset]) |
+| U8X8_SSD1315_128X64_NONAME_3W_HW_SPI(cs [, reset]) |
+
+## SSD1315 128X64_NONAME
+| Controller "ssd1315", Display "128x64_noname" |
+|---|
+| U8X8_SSD1315_128X64_NONAME_SW_I2C(clk,  data [,  reset]) |
+| U8X8_SSD1315_128X64_NONAME_HW_I2C([reset [, clk, data]]) |
+| U8X8_SSD1315_128X64_NONAME_2ND_HW_I2C([reset]) |
 
 # Links 
  * [U8g2 C Setup](u8g2setupc)
