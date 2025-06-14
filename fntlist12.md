@@ -842,6 +842,8 @@
 
 ![fntpic/u8g2_font_unifont_t_devanagari_short.png](fntpic/u8g2_font_unifont_t_devanagari_short.png) u8g2_font_unifont_t_devanagari  [Unifont](fntgrpunifont)
 
+![fntpic/u8g2_font_unifont_t_malayalam_short.png](fntpic/u8g2_font_unifont_t_malayalam_short.png) u8g2_font_unifont_t_malayalam  [Unifont](fntgrpunifont)
+
 ![fntpic/u8g2_font_unifont_t_arabic_short.png](fntpic/u8g2_font_unifont_t_arabic_short.png) u8g2_font_unifont_t_arabic  [Unifont](fntgrpunifont)
 
 ![fntpic/u8g2_font_unifont_t_symbols_short.png](fntpic/u8g2_font_unifont_t_symbols_short.png) u8g2_font_unifont_t_symbols  [Unifont](fntgrpunifont)
@@ -979,6 +981,10 @@
 ![fntpic/u8g2_font_luRS10_tn_short.png](fntpic/u8g2_font_luRS10_tn_short.png) u8g2_font_luRS10_tn  [lucida](fntgrplucida)
 
 ![fntpic/u8g2_font_luRS10_te_short.png](fntpic/u8g2_font_luRS10_te_short.png) u8g2_font_luRS10_te  [lucida](fntgrplucida)
+
+![fntpic/u8g2_font_gulim12_t_korean1_short.png](fntpic/u8g2_font_gulim12_t_korean1_short.png) u8g2_font_gulim12_t_korean1  [Gulim](fntgrpgulim)
+
+![fntpic/u8g2_font_gulim12_t_korean2_short.png](fntpic/u8g2_font_gulim12_t_korean2_short.png) u8g2_font_gulim12_t_korean2  [Gulim](fntgrpgulim)
 
 ![fntpic/u8g2_font_pxplusibmvga9_tf_short.png](fntpic/u8g2_font_pxplusibmvga9_tf_short.png) u8g2_font_pxplusibmvga9_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
 
@@ -1369,6 +1375,10 @@
 
 ![fntpic/u8g2_font_fur11_t_symbol_short.png](fntpic/u8g2_font_fur11_t_symbol_short.png) u8g2_font_fur11_t_symbol  [Free Universal](fntgrpfreeuniversal)
 
+![fntpic/u8g2_font_gulim14_t_korean1_short.png](fntpic/u8g2_font_gulim14_t_korean1_short.png) u8g2_font_gulim14_t_korean1  [Gulim](fntgrpgulim)
+
+![fntpic/u8g2_font_gulim14_t_korean2_short.png](fntpic/u8g2_font_gulim14_t_korean2_short.png) u8g2_font_gulim14_t_korean2  [Gulim](fntgrpgulim)
+
 ![fntpic/u8g2_font_px437wyse700a_tf_short.png](fntpic/u8g2_font_px437wyse700a_tf_short.png) u8g2_font_px437wyse700a_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
 
 ![fntpic/u8g2_font_px437wyse700a_tr_short.png](fntpic/u8g2_font_px437wyse700a_tr_short.png) u8g2_font_px437wyse700a_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
@@ -1621,4 +1631,8 @@
 ![fntpic/u8g2_font_lucasarts_scumm_subtitle_o_tr_short.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_o_tr_short.png) u8g2_font_lucasarts_scumm_subtitle_o_tr  [Fontstruct](fntgrpfontstruct)
 
 ![fntpic/u8g2_font_lucasarts_scumm_subtitle_o_tn_short.png](fntpic/u8g2_font_lucasarts_scumm_subtitle_o_tn_short.png) u8g2_font_lucasarts_scumm_subtitle_o_tn  [Fontstruct](fntgrpfontstruct)
+
+![fntpic/u8g2_font_gulim16_t_korean1_short.png](fntpic/u8g2_font_gulim16_t_korean1_short.png) u8g2_font_gulim16_t_korean1  [Gulim](fntgrpgulim)
+
+![fntpic/u8g2_font_gulim16_t_korean2_short.png](fntpic/u8g2_font_gulim16_t_korean2_short.png) u8g2_font_gulim16_t_korean2  [Gulim](fntgrpgulim)
 

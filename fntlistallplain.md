@@ -969,6 +969,10 @@ u8g2_font_robot_de_niro_tr  [Fontstruct](fntgrpfontstruct)
 
 u8g2_font_robot_de_niro_tn  [Fontstruct](fntgrpfontstruct)
 
+u8g2_font_gulim11_t_korean1  [Gulim](fntgrpgulim)
+
+u8g2_font_gulim11_t_korean2  [Gulim](fntgrpgulim)
+
 u8g2_font_pressstart2p_8f  [Codeman38](fntgrpcodeman38)
 
 u8g2_font_pressstart2p_8r  [Codeman38](fntgrpcodeman38)
@@ -1779,6 +1783,8 @@ u8g2_font_unifont_t_polish  [Unifont](fntgrpunifont)
 
 u8g2_font_unifont_t_devanagari  [Unifont](fntgrpunifont)
 
+u8g2_font_unifont_t_malayalam  [Unifont](fntgrpunifont)
+
 u8g2_font_unifont_t_arabic  [Unifont](fntgrpunifont)
 
 u8g2_font_unifont_t_symbols  [Unifont](fntgrpunifont)
@@ -1916,6 +1922,10 @@ u8g2_font_luRS10_tr  [lucida](fntgrplucida)
 u8g2_font_luRS10_tn  [lucida](fntgrplucida)
 
 u8g2_font_luRS10_te  [lucida](fntgrplucida)
+
+u8g2_font_gulim12_t_korean1  [Gulim](fntgrpgulim)
+
+u8g2_font_gulim12_t_korean2  [Gulim](fntgrpgulim)
 
 u8g2_font_pxplusibmvga9_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
 
@@ -2306,6 +2316,10 @@ u8g2_font_fur11_tn  [Free Universal](fntgrpfreeuniversal)
 
 u8g2_font_fur11_t_symbol  [Free Universal](fntgrpfreeuniversal)
 
+u8g2_font_gulim14_t_korean1  [Gulim](fntgrpgulim)
+
+u8g2_font_gulim14_t_korean2  [Gulim](fntgrpgulim)
+
 u8g2_font_px437wyse700a_tf  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
 
 u8g2_font_px437wyse700a_tr  [Oldschool PC Fonts](fntgrpoldschoolpcfonts)
@@ -2558,6 +2572,10 @@ u8g2_font_lucasarts_scumm_subtitle_o_tf  [Fontstruct](fntgrpfontstruct)
 u8g2_font_lucasarts_scumm_subtitle_o_tr  [Fontstruct](fntgrpfontstruct)
 
 u8g2_font_lucasarts_scumm_subtitle_o_tn  [Fontstruct](fntgrpfontstruct)
+
+u8g2_font_gulim16_t_korean1  [Gulim](fntgrpgulim)
+
+u8g2_font_gulim16_t_korean2  [Gulim](fntgrpgulim)
 
 
 ## 13 Pixel Height

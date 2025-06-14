@@ -1,0 +1,24 @@
+
+[tocstart]: # (toc start)
+
+  * [Reference](#reference)
+  * [Copyright](#copyright)
+  * [Font Details](#font-details)
+
+[tocend]: # (toc end)
+
+# Reference
+
+The Gulim fonts are maintained here: https://github.com/googlefonts/gulim/
+
+
+# Copyright
+
+From https://github.com/googlefonts/gulim/ :
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+
+
+# Font Details
+
+

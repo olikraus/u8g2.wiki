@@ -38,6 +38,7 @@
     * [mui_get_U8g2](#mui_get_u8g2)
     * [mui_get_x](#mui_get_x)
     * [mui_get_y](#mui_get_y)
+    * [mui_get_arg](#mui_get_arg)
 
 [tocend]: # (toc end)
 
@@ -1271,4 +1272,17 @@ u8g2_uint_t mui_get_y(mui_t *ui)
     * `ui` : Pointer to the `mui` structure..
   * **Returns:** `y` position
   * **See also:** [Stopwatch Example](muimanual#stopwatch-example) 
+
+
+## mui_get_arg
+
+  * **Prototype:**
+```
+u8g2_uint_t mui_get_arg(mui_t *ui)
+```
+  * **Description:** 
+    Return the `arg` value of a field (usually provided by `MUI_XYA()` or `MUI_XYAT()`)
+  * **Arguments:** -
+    * `ui` : Pointer to the `mui` structure..
+  * **Returns:** Argument value (as provided by `MUI_XYA()` or `MUI_XYAT()`) or 0 (`MUI_XY()`) 
 

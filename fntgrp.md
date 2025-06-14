@@ -175,6 +175,11 @@ Click on the group name to see all details to the fonts.
 
 ![fntgrpbb_word_cloud.png](word_cloud/fntgrpbb_word_cloud.png)
 
+[Gulim fonts](fntgrpgulim): Korean fonts.
+
+![fntgrpgulim_word_cloud.png](word_cloud/fntgrpgulim_word_cloud.png)
+
+
 [X11](fntgrpx11): Monospace fonts from the X11 project.
 
 ![fntgrpx11_word_cloud.png](word_cloud/fntgrpx11_word_cloud.png)
