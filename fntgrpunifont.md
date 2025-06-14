@@ -5,10 +5,6 @@
   * [Copyright](#copyright)
   * [Font Details](#font-details)
     * [unifont](#unifont)
-    * [gulim11](#gulim11)
-    * [gulim12](#gulim12)
-    * [gulim14](#gulim14)
-    * [gulim16](#gulim16)
 
 [tocend]: # (toc end)
 
@@ -133,23 +129,3 @@ GNU Font Embedding Exception: http://www.gnu.org/licenses/gpl-faq.html#FontExcep
 ![fntpic/u8g2_font_unifont_t_vietnamese1.png](fntpic/u8g2_font_unifont_t_vietnamese1.png)
 
 ![fntpic/u8g2_font_unifont_t_vietnamese2.png](fntpic/u8g2_font_unifont_t_vietnamese2.png)
-
-## gulim11
-![fntpic/u8g2_font_gulim11_t_korean1.png](fntpic/u8g2_font_gulim11_t_korean1.png)
-
-![fntpic/u8g2_font_gulim11_t_korean2.png](fntpic/u8g2_font_gulim11_t_korean2.png)
-
-## gulim12
-![fntpic/u8g2_font_gulim12_t_korean1.png](fntpic/u8g2_font_gulim12_t_korean1.png)
-
-![fntpic/u8g2_font_gulim12_t_korean2.png](fntpic/u8g2_font_gulim12_t_korean2.png)
-
-## gulim14
-![fntpic/u8g2_font_gulim14_t_korean1.png](fntpic/u8g2_font_gulim14_t_korean1.png)
-
-![fntpic/u8g2_font_gulim14_t_korean2.png](fntpic/u8g2_font_gulim14_t_korean2.png)
-
-## gulim16
-![fntpic/u8g2_font_gulim16_t_korean1.png](fntpic/u8g2_font_gulim16_t_korean1.png)
-
-![fntpic/u8g2_font_gulim16_t_korean2.png](fntpic/u8g2_font_gulim16_t_korean2.png)
