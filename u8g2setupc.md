@@ -256,6 +256,7 @@
     * [ST7571 G12896](#st7571-g12896)
     * [ST7302 122X250](#st7302-122x250)
     * [ST7305 122X250](#st7305-122x250)
+    * [ST7305 200X200](#st7305-200x200)
     * [ST7586S S028HN118A](#st7586s-s028hn118a)
     * [ST7586S JLX384160](#st7586s-jlx384160)
     * [ST7586S ERC240160](#st7586s-erc240160)
@@ -3937,6 +3938,24 @@ Controller "st7305", Display "122X250"
  * u8g2_Setup_st7305_122x250_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
  * u8g2_Setup_st7305_122x250_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
  * u8g2_Setup_st7305_122x250_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+
+## ST7305 200X200
+Controller "st7305", Display "200X200"  
+ * u8g2_Setup_st7305_200x200_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_200x200_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_200x200_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_200x200_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_200x200_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_200x200_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_200x200_1(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st7305_200x200_2(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st7305_200x200_f(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st7305_200x200_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st7305_200x200_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st7305_200x200_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st7305_200x200_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_st7305_200x200_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_st7305_200x200_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
 
 ## ST7586S S028HN118A
 Controller "st7586s", Display "s028hn118a"  

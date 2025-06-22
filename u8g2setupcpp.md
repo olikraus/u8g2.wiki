@@ -259,6 +259,7 @@
     * [ST7571 G12896](#st7571-g12896)
     * [ST7302 122X250](#st7302-122x250)
     * [ST7305 122X250](#st7305-122x250)
+    * [ST7305 200X200](#st7305-200x200)
     * [ST7586S S028HN118A](#st7586s-s028hn118a)
     * [ST7586S JLX384160](#st7586s-jlx384160)
     * [ST7586S ERC240160](#st7586s-erc240160)
@@ -4785,6 +4786,30 @@ Controller "st7305", Display "122X250"
  * U8G2_ST7305_122X250_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
  * U8G2_ST7305_122X250_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
  * U8G2_ST7305_122X250_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+
+## ST7305 200X200
+Controller "st7305", Display "200X200"  
+ * U8G2_ST7305_200X200_1_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_ST7305_200X200_2_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_ST7305_200X200_F_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_ST7305_200X200_1_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_200X200_2_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_200X200_F_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_200X200_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_200X200_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_200X200_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_200X200_1_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_ST7305_200X200_2_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_ST7305_200X200_F_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_ST7305_200X200_1_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_ST7305_200X200_2_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_ST7305_200X200_F_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_ST7305_200X200_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7305_200X200_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7305_200X200_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7305_200X200_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7305_200X200_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7305_200X200_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
 
 ## ST7586S S028HN118A
 Controller "st7586s", Display "s028hn118a"  
