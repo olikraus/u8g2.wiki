@@ -19,11 +19,13 @@
     * [20 Pixel Height](#20-pixel-height)
     * [21 Pixel Height](#21-pixel-height)
     * [22 Pixel Height](#22-pixel-height)
+    * [23 Pixel Height](#23-pixel-height)
     * [24 Pixel Height](#24-pixel-height)
     * [25 Pixel Height](#25-pixel-height)
     * [26 Pixel Height](#26-pixel-height)
     * [27 Pixel Height](#27-pixel-height)
     * [30 Pixel Height](#30-pixel-height)
+    * [31 Pixel Height](#31-pixel-height)
     * [33 Pixel Height](#33-pixel-height)
     * [38 Pixel Height](#38-pixel-height)
     * [39 Pixel Height](#39-pixel-height)
@@ -674,6 +676,18 @@
 
 ![fntpic/u8g2_font_t0_22b_mn_short.png](fntpic/u8g2_font_t0_22b_mn_short.png) u8g2_font_t0_22b_mn  [UW ttyp0](fntgrpttyp0)
 
+![fntpic/u8g2_font_t0_30_mf_short.png](fntpic/u8g2_font_t0_30_mf_short.png) u8g2_font_t0_30_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_30_mr_short.png](fntpic/u8g2_font_t0_30_mr_short.png) u8g2_font_t0_30_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_30_me_short.png](fntpic/u8g2_font_t0_30_me_short.png) u8g2_font_t0_30_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_30b_mf_short.png](fntpic/u8g2_font_t0_30b_mf_short.png) u8g2_font_t0_30b_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_30b_mr_short.png](fntpic/u8g2_font_t0_30b_mr_short.png) u8g2_font_t0_30b_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_30b_me_short.png](fntpic/u8g2_font_t0_30b_me_short.png) u8g2_font_t0_30b_me  [UW ttyp0](fntgrpttyp0)
+
 
 ## 19 Pixel Height
 
@@ -725,6 +739,25 @@
 ![fntpic/u8g2_font_inr21_mr_short.png](fntpic/u8g2_font_inr21_mr_short.png) u8g2_font_inr21_mr  [Inconsolata](fntgrpinconsolata)
 
 ![fntpic/u8g2_font_inr21_mn_short.png](fntpic/u8g2_font_inr21_mn_short.png) u8g2_font_inr21_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 23 Pixel Height
+
+![fntpic/u8g2_font_t0_30_mn_short.png](fntpic/u8g2_font_t0_30_mn_short.png) u8g2_font_t0_30_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_30b_mn_short.png](fntpic/u8g2_font_t0_30b_mn_short.png) u8g2_font_t0_30b_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_40_mf_short.png](fntpic/u8g2_font_t0_40_mf_short.png) u8g2_font_t0_40_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_40_mr_short.png](fntpic/u8g2_font_t0_40_mr_short.png) u8g2_font_t0_40_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_40_me_short.png](fntpic/u8g2_font_t0_40_me_short.png) u8g2_font_t0_40_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_40b_mf_short.png](fntpic/u8g2_font_t0_40b_mf_short.png) u8g2_font_t0_40b_mf  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_40b_mr_short.png](fntpic/u8g2_font_t0_40b_mr_short.png) u8g2_font_t0_40b_mr  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_40b_me_short.png](fntpic/u8g2_font_t0_40b_me_short.png) u8g2_font_t0_40b_me  [UW ttyp0](fntgrpttyp0)
 
 
 ## 24 Pixel Height
@@ -780,6 +813,13 @@
 ![fntpic/u8g2_font_inb30_mr_short.png](fntpic/u8g2_font_inb30_mr_short.png) u8g2_font_inb30_mr  [Inconsolata](fntgrpinconsolata)
 
 ![fntpic/u8g2_font_inb30_mn_short.png](fntpic/u8g2_font_inb30_mn_short.png) u8g2_font_inb30_mn  [Inconsolata](fntgrpinconsolata)
+
+
+## 31 Pixel Height
+
+![fntpic/u8g2_font_t0_40_mn_short.png](fntpic/u8g2_font_t0_40_mn_short.png) u8g2_font_t0_40_mn  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_40b_mn_short.png](fntpic/u8g2_font_t0_40b_mn_short.png) u8g2_font_t0_40b_mn  [UW ttyp0](fntgrpttyp0)
 
 
 ## 33 Pixel Height

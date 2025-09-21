@@ -32,6 +32,7 @@
     * [28 Pixel Height](#28-pixel-height)
     * [29 Pixel Height](#29-pixel-height)
     * [30 Pixel Height](#30-pixel-height)
+    * [31 Pixel Height](#31-pixel-height)
     * [32 Pixel Height](#32-pixel-height)
     * [33 Pixel Height](#33-pixel-height)
     * [34 Pixel Height](#34-pixel-height)
@@ -761,6 +762,8 @@ u8g2_font_t0_11_me  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_11_t_all  [UW ttyp0](fntgrpttyp0)
 
+u8g2_font_t0_11_t_symbol  [UW ttyp0](fntgrpttyp0)
+
 u8g2_font_t0_11b_tf  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_11b_tr  [UW ttyp0](fntgrpttyp0)
@@ -784,6 +787,8 @@ u8g2_font_t0_12_mf  [UW ttyp0](fntgrpttyp0)
 u8g2_font_t0_12_mr  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_12_me  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_12_t_symbol  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_12b_tf  [UW ttyp0](fntgrpttyp0)
 
@@ -1108,6 +1113,8 @@ u8g2_font_t0_13_mr  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_13_me  [UW ttyp0](fntgrpttyp0)
 
+u8g2_font_t0_13_t_symbol  [UW ttyp0](fntgrpttyp0)
+
 u8g2_font_t0_13b_tf  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_13b_tr  [UW ttyp0](fntgrpttyp0)
@@ -1131,6 +1138,8 @@ u8g2_font_t0_14_mf  [UW ttyp0](fntgrpttyp0)
 u8g2_font_t0_14_mr  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_14_me  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_14_t_symbol  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_14b_tf  [UW ttyp0](fntgrpttyp0)
 
@@ -1523,6 +1532,8 @@ u8g2_font_t0_15_mr  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_15_me  [UW ttyp0](fntgrpttyp0)
 
+u8g2_font_t0_15_t_symbol  [UW ttyp0](fntgrpttyp0)
+
 u8g2_font_t0_15b_tf  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_15b_tr  [UW ttyp0](fntgrpttyp0)
@@ -1546,6 +1557,8 @@ u8g2_font_t0_16_mf  [UW ttyp0](fntgrpttyp0)
 u8g2_font_t0_16_mr  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_16_me  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_16_t_symbol  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_16b_tf  [UW ttyp0](fntgrpttyp0)
 
@@ -2026,6 +2039,8 @@ u8g2_font_t0_17_mr  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_17_me  [UW ttyp0](fntgrpttyp0)
 
+u8g2_font_t0_17_t_symbol  [UW ttyp0](fntgrpttyp0)
+
 u8g2_font_t0_17b_tf  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_17b_tr  [UW ttyp0](fntgrpttyp0)
@@ -2049,6 +2064,8 @@ u8g2_font_t0_18_mf  [UW ttyp0](fntgrpttyp0)
 u8g2_font_t0_18_mr  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_18_me  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_18_t_symbol  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_18b_tf  [UW ttyp0](fntgrpttyp0)
 
@@ -2610,6 +2627,8 @@ u8g2_font_t0_22_mr  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_22_me  [UW ttyp0](fntgrpttyp0)
 
+u8g2_font_t0_22_t_symbol  [UW ttyp0](fntgrpttyp0)
+
 u8g2_font_t0_22b_tf  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_22b_tr  [UW ttyp0](fntgrpttyp0)
@@ -3035,6 +3054,32 @@ u8g2_font_t0_22_mn  [UW ttyp0](fntgrpttyp0)
 u8g2_font_t0_22b_tn  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_t0_22b_mn  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_30_tf  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_30_tr  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_30_te  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_30_mf  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_30_mr  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_30_me  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_30_t_symbol  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_30b_tf  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_30b_tr  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_30b_te  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_30b_mf  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_30b_mr  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_30b_me  [UW ttyp0](fntgrpttyp0)
 
 u8g2_font_crox5hb_tf  [crox](fntgrpcrox)
 
@@ -3522,6 +3567,40 @@ u8g2_font_logisoso22_tn  [Logisoso](fntgrplogisoso)
 
 ## 23 Pixel Height
 
+u8g2_font_t0_30_tn  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_30_mn  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_30b_tn  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_30b_mn  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_40_tf  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_40_tr  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_40_te  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_40_mf  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_40_mr  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_40_me  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_40_t_symbol  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_40b_tf  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_40b_tr  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_40b_te  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_40b_mf  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_40b_mr  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_40b_me  [UW ttyp0](fntgrpttyp0)
+
 u8g2_font_crox5hb_tn  [crox](fntgrpcrox)
 
 u8g2_font_crox5h_tn  [crox](fntgrpcrox)
@@ -3812,6 +3891,17 @@ u8g2_font_logisoso30_tf  [Logisoso](fntgrplogisoso)
 u8g2_font_logisoso30_tr  [Logisoso](fntgrplogisoso)
 
 u8g2_font_logisoso30_tn  [Logisoso](fntgrplogisoso)
+
+
+## 31 Pixel Height
+
+u8g2_font_t0_40_tn  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_40_mn  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_40b_tn  [UW ttyp0](fntgrpttyp0)
+
+u8g2_font_t0_40b_mn  [UW ttyp0](fntgrpttyp0)
 
 
 ## 32 Pixel Height

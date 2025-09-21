@@ -704,6 +704,8 @@
 
 ![fntpic/u8g2_font_t0_11_t_all_short.png](fntpic/u8g2_font_t0_11_t_all_short.png) u8g2_font_t0_11_t_all  [UW ttyp0](fntgrpttyp0)
 
+![fntpic/u8g2_font_t0_11_t_symbol_short.png](fntpic/u8g2_font_t0_11_t_symbol_short.png) u8g2_font_t0_11_t_symbol  [UW ttyp0](fntgrpttyp0)
+
 ![fntpic/u8g2_font_t0_11b_tf_short.png](fntpic/u8g2_font_t0_11b_tf_short.png) u8g2_font_t0_11b_tf  [UW ttyp0](fntgrpttyp0)
 
 ![fntpic/u8g2_font_t0_11b_tr_short.png](fntpic/u8g2_font_t0_11b_tr_short.png) u8g2_font_t0_11b_tr  [UW ttyp0](fntgrpttyp0)
@@ -727,6 +729,8 @@
 ![fntpic/u8g2_font_t0_12_mr_short.png](fntpic/u8g2_font_t0_12_mr_short.png) u8g2_font_t0_12_mr  [UW ttyp0](fntgrpttyp0)
 
 ![fntpic/u8g2_font_t0_12_me_short.png](fntpic/u8g2_font_t0_12_me_short.png) u8g2_font_t0_12_me  [UW ttyp0](fntgrpttyp0)
+
+![fntpic/u8g2_font_t0_12_t_symbol_short.png](fntpic/u8g2_font_t0_12_t_symbol_short.png) u8g2_font_t0_12_t_symbol  [UW ttyp0](fntgrpttyp0)
 
 ![fntpic/u8g2_font_t0_12b_tf_short.png](fntpic/u8g2_font_t0_12b_tf_short.png) u8g2_font_t0_12b_tf  [UW ttyp0](fntgrpttyp0)
 
