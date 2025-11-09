@@ -728,7 +728,8 @@ The `X2` variant will double the size of the sting but will ignore the font dire
   * **Note 1:** This drawing function depends on the current [font mode](u8g2reference#setfontmode) and [drawing color](u8g2reference#setdrawcolor).
   * **Note 2:** Use the [print](u8g2reference#print) function to print the value of a numeric variable.
   * **Note 3:** The reference `x`/`y` position of the string can be modified and defaults to the lower left corner, see [setFontPosBaseline](u8g2reference#setfontposbaseline).
-  * **See also:** [setFont](u8g2reference#setfont) [drawUTF8](u8g2reference#drawutf8) [drawGlyph](u8g2reference#drawglyph) [print](u8g2reference#print)
+  * **Note 4:** There might be a horizontal offset (-1 or +1 pixel), which is defined as part of the glyphs. See [getXOffsetGlyph/(](u8g2reference#getxoffsetglyph) for more details.
+  * **See also:** [setFont](u8g2reference#setfont) [drawUTF8](u8g2reference#drawutf8) [drawGlyph](u8g2reference#drawglyph) [print](u8g2reference#print) [getXOffsetGlyph](u8g2reference#getxoffsetglyph)
   * **Example:**
 ```
     u8g2.setFont(u8g2_font_ncenB14_tr);
@@ -1165,7 +1166,7 @@ int8_t u8g2_GetXOffsetUTF8(u8g2_t *u8g2, const char *utf8);
     * `encoding`: Unicode value.
     * `utf8`:  UTF-8 encoded text.
   * **Returns:** The horizontal offset for a glyph or the first char of an UTF8 string. 
-  * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawutf8) [getStrWidth](u8g2reference#getstrwidth)
+  * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawutf8) [getStrWidth](u8g2reference#getstrwidth) [Issue 2398](https://github.com/olikraus/u8g2/issues/2398)
   * **Hint:** This function can be used to remove the x-offset: `u8g2.drawUTF8(x-u8g2.getXOffsetUTF8(string), y, string)`
   * **Note:** Available with v2.35
   * **Example:** The offset of the glyph "A" of the `helvR08` font is zero, however the offset of character "C" in the same font is `1`. In font `ncenB08`, "A" has an offset of `-1`
