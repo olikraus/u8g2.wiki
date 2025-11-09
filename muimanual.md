@@ -458,7 +458,7 @@ The function `mui.leaveForm` will close the current form.
 The "LV" button (`mui_u8g2_btn_exit_wm_fi` MUIF) will call `mui.leaveForm` to close the current form and the complete menu system.
 As a result, `mui.isFormActive()` will return false.
 However: The content on the display is not modified and probably still displays the last form. It is the responsibility of the user code to clear the display.
-This could be done by checking whether the form is inactive after handling oll the user events:
+This could be done by checking whether the form is inactive after handling all the user events:
 
 ``` C++
 void loop(void) {
