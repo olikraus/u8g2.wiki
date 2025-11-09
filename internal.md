@@ -249,7 +249,8 @@ This will update U8g2 and add the new constructors for the display
 ## PDF Generation
 
 ```
-pandoc -f gfm fntlistall.md -t latex -o /data/kraus/git/u8g2/doc/u8g2fntlistall.pdf
+sudo apt install texlive-latex-base texlive-fonts-recommended texlive-latex-extra
+pandoc -f gfm fntlistallpic.md -t latex -o ~/git/u8g2/doc/u8g2fntlistallpic.pdf
 ```
 
 # Arduino IDE
