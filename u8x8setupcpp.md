@@ -2435,6 +2435,24 @@ depending on your display).
 | U8X8_ST75256_WO256X128_HW_I2C([reset [, clk, data]]) |
 | U8X8_ST75256_WO256X128_2ND_HW_I2C([reset]) |
 
+## ST75256 128X128
+| Controller "st75256", Display "128x128" |
+|---|
+| U8X8_ST75256_128X128_4W_SW_SPI(clk, data, cs, dc [, reset]) |
+| U8X8_ST75256_128X128_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75256_128X128_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST75256_128X128_3W_SW_SPI(clk, data, cs [, reset]) |
+| U8X8_ST75256_128X128_3W_HW_SPI(cs [, reset]) |
+| U8X8_ST75256_128X128_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST75256_128X128_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST75256 128X128
+| Controller "st75256", Display "128x128" |
+|---|
+| U8X8_ST75256_128X128_SW_I2C(clk,  data [,  reset]) |
+| U8X8_ST75256_128X128_HW_I2C([reset [, clk, data]]) |
+| U8X8_ST75256_128X128_2ND_HW_I2C([reset]) |
+
 ## ST75256 JLX256160
 | Controller "st75256", Display "jlx256160" |
 |---|

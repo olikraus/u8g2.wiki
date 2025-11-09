@@ -3957,6 +3957,24 @@ Controller "st7305", Display "200X200"
  * u8g2_Setup_st7305_200x200_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
  * u8g2_Setup_st7305_200x200_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
 
+## ST7305 168X384
+Controller "st7305", Display "168X384"  
+ * u8g2_Setup_st7305_168x384_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_168x384_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_168x384_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_168x384_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_168x384_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_168x384_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_168x384_1(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st7305_168x384_2(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st7305_168x384_f(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st7305_168x384_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st7305_168x384_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st7305_168x384_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st7305_168x384_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_st7305_168x384_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_st7305_168x384_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+
 ## ST7586S S028HN118A
 Controller "st7586s", Display "s028hn118a"  
  * u8g2_Setup_st7586s_s028hn118a_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
@@ -4190,6 +4208,36 @@ Controller "st75256", Display "wo256x128"
  * u8g2_Setup_st75256_i2c_wo256x128_1(u8g2, rotation, uC specific, uC specific)
  * u8g2_Setup_st75256_i2c_wo256x128_2(u8g2, rotation, uC specific, uC specific)
  * u8g2_Setup_st75256_i2c_wo256x128_f(u8g2, rotation, uC specific, uC specific)
+
+## ST75256 128X128
+Controller "st75256", Display "128x128"  
+ * u8g2_Setup_st75256_128x128_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st75256_128x128_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st75256_128x128_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st75256_128x128_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st75256_128x128_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st75256_128x128_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st75256_128x128_1(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st75256_128x128_2(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st75256_128x128_f(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st75256_128x128_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st75256_128x128_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st75256_128x128_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st75256_128x128_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_st75256_128x128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_st75256_128x128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+
+## ST75256 128X128
+Controller "st75256", Display "128x128"  
+ * u8g2_Setup_st75256_i2c_128x128_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific)
+ * u8g2_Setup_st75256_i2c_128x128_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific)
+ * u8g2_Setup_st75256_i2c_128x128_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific)
+ * u8g2_Setup_st75256_i2c_128x128_1(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st75256_i2c_128x128_2(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st75256_i2c_128x128_f(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st75256_i2c_128x128_1(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st75256_i2c_128x128_2(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st75256_i2c_128x128_f(u8g2, rotation, uC specific, uC specific)
 
 ## ST75256 JLX256160
 Controller "st75256", Display "jlx256160"  
@@ -4616,6 +4664,12 @@ Controller "t6963", Display "128x128"
  * u8g2_Setup_t6963_128x128_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
  * u8g2_Setup_t6963_128x128_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
  * u8g2_Setup_t6963_128x128_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+
+## T6963 128X160
+Controller "t6963", Display "128x160"  
+ * u8g2_Setup_t6963_128x160_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_t6963_128x160_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_t6963_128x160_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
 
 ## SSD1320 160X32
 Controller "ssd1320", Display "160x32"  
