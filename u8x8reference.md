@@ -445,7 +445,7 @@ This procedure will write text or the content of numeric variables to the curren
 Note: UTF-8 will not work with print(). This function can print variable values and supports the F() macro.
   * **Arguments:** See link.
   * **Returns:** -
-  * **See also:** [print](u8x8reference#print) [home](u8x8reference#home) [clear](u8x8reference#clear) [setCursor](u8x8reference#setcursor) [setFont](u8x8reference#setfont)
+  * **See also:** [print](u8x8reference#print) [home](u8x8reference#home) [clear](u8x8reference#clear) [setCursor](u8x8reference#setcursor) [setFont](u8x8reference#setfont) [Issue 519](https://github.com/olikraus/u8g2/issues/519)
   * **Example:**
 ```
 u8x8.setFont(u8x8_font_amstrad_cpc_extended_r);
