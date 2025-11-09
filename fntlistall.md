@@ -12,4 +12,6 @@ Other font pages:
  * [Font Groups](fntgrp)
  * [Icon and Symbol Fonts](fnticons)
  * [List of all font names](fntlistallplain)
+ * [PDF: List of all fonts](https://github.com/olikraus/u8g2/blob/master/doc/u8g2fntlistallpic.pdf)
+ 
 
