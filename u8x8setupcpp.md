@@ -167,6 +167,7 @@
     * [UC1611 IDS4073](#uc1611-ids4073)
     * [UC1611 IDS4073](#uc1611-ids4073)
     * [ST7511 AVD_320X240](#st7511-avd_320x240)
+    * [ST7511 640X320](#st7511-640x320)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
     * [ST7528 ERC16064](#st7528-erc16064)
@@ -1833,6 +1834,17 @@ depending on your display).
 | U8X8_ST7511_AVD_320X240_3W_HW_SPI(cs [, reset]) |
 | U8X8_ST7511_AVD_320X240_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_ST7511_AVD_320X240_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## ST7511 640X320
+| Controller "st7511", Display "640x320" |
+|---|
+| U8X8_ST7511_640X320_4W_SW_SPI(clk, data, cs, dc [, reset]) |
+| U8X8_ST7511_640X320_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7511_640X320_2ND_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_ST7511_640X320_3W_SW_SPI(clk, data, cs [, reset]) |
+| U8X8_ST7511_640X320_3W_HW_SPI(cs [, reset]) |
+| U8X8_ST7511_640X320_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+| U8X8_ST7511_640X320_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 
 ## ST7528 NHD_C160100
 | Controller "st7528", Display "nhd_c160100" |

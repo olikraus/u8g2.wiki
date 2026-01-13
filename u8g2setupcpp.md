@@ -202,6 +202,7 @@
     * [UC1611 IDS4073](#uc1611-ids4073)
     * [UC1611 IDS4073](#uc1611-ids4073)
     * [ST7511 AVD_320X240](#st7511-avd_320x240)
+    * [ST7511 640X320](#st7511-640x320)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
     * [ST7528 ERC16064](#st7528-erc16064)
@@ -3698,6 +3699,30 @@ Controller "st7511", Display "avd_320x240"
  * U8G2_ST7511_AVD_320X240_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
  * U8G2_ST7511_AVD_320X240_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
  * U8G2_ST7511_AVD_320X240_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+
+## ST7511 640X320
+Controller "st7511", Display "640x320"  
+ * U8G2_ST7511_640X320_1_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_ST7511_640X320_2_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_ST7511_640X320_F_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_ST7511_640X320_1_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7511_640X320_2_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7511_640X320_F_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7511_640X320_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7511_640X320_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7511_640X320_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7511_640X320_1_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_ST7511_640X320_2_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_ST7511_640X320_F_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_ST7511_640X320_1_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_ST7511_640X320_2_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_ST7511_640X320_F_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_ST7511_640X320_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7511_640X320_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7511_640X320_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7511_640X320_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7511_640X320_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7511_640X320_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
 
 ## ST7528 NHD_C160100
 Controller "st7528", Display "nhd_c160100"  

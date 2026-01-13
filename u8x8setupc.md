@@ -164,6 +164,7 @@
     * [UC1611 IDS4073](#uc1611-ids4073)
     * [UC1611 IDS4073](#uc1611-ids4073)
     * [ST7511 AVD_320X240](#st7511-avd_320x240)
+    * [ST7511 640X320](#st7511-640x320)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
     * [ST7528 ERC16064](#st7528-erc16064)
@@ -1561,6 +1562,15 @@
 | u8x8_Setup(u8x8, u8x8_d_st7511_avd_320x240, u8x8_cad_011, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7511_avd_320x240, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_st7511_avd_320x240, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
+
+## ST7511 640X320
+| Controller "st7511", Display "640x320" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_st7511_640x320, u8x8_cad_011, u8x8_byte_4wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7511_640x320, u8x8_cad_011, u8x8_byte_3wire_sw_spi, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7511_640x320, u8x8_cad_011, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7511_640x320, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_st7511_640x320, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
 
 ## ST7528 NHD_C160100
 | Controller "st7528", Display "nhd_c160100" |
