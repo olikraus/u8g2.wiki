@@ -411,6 +411,9 @@ uint8_t u8x8_byte_i2c(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int, void *arg_ptr)
 The startup sequence for U8g2 with plain C code is described 
 [here](https://github.com/olikraus/u8g2/wiki/u8g2setupc#introduction).
 
+A complete example how to use your custom functions within Arduino Framework is available with 
+the code for the [I2C Parallel Interface Board 
+(I2CLCDBoard)](https://github.com/olikraus/u8g2/tree/dbd338af5d57b219e48ea1ffdb97c4153668676c/sys/arduino/u8g2_page_buffer/I2CLCDBoard).
 
 # System specific U8g2 ports
 
