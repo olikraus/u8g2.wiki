@@ -198,6 +198,7 @@
     * [UC1611 CG160160](#uc1611-cg160160)
     * [UC1611 IDS4073](#uc1611-ids4073)
     * [UC1611 IDS4073](#uc1611-ids4073)
+    * [UC1698 160X160](#uc1698-160x160)
     * [ST7511 AVD_320X240](#st7511-avd_320x240)
     * [ST7511 640X320](#st7511-640x320)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
@@ -3055,6 +3056,24 @@ Controller "uc1611", Display "ids4073"
  * u8g2_Setup_uc1611_i2c_ids4073_1(u8g2, rotation, uC specific, uC specific)
  * u8g2_Setup_uc1611_i2c_ids4073_2(u8g2, rotation, uC specific, uC specific)
  * u8g2_Setup_uc1611_i2c_ids4073_f(u8g2, rotation, uC specific, uC specific)
+
+## UC1698 160X160
+Controller "uc1698", Display "160x160"  
+ * u8g2_Setup_uc1698_160x160_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_uc1698_160x160_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_uc1698_160x160_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_uc1698_160x160_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_uc1698_160x160_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_uc1698_160x160_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_uc1698_160x160_1(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_uc1698_160x160_2(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_uc1698_160x160_f(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_uc1698_160x160_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_uc1698_160x160_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_uc1698_160x160_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_uc1698_160x160_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_uc1698_160x160_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_uc1698_160x160_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
 
 ## ST7511 AVD_320X240
 Controller "st7511", Display "avd_320x240"  
