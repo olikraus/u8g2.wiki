@@ -272,6 +272,8 @@
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SSD1322 ZJY_256X64](#ssd1322-zjy_256x64)
     * [SSD1322 NHD_128X64](#ssd1322-nhd_128x64)
+    * [SSD1362Z 256X64_OEL1M0033WE](#ssd1362z-256x64_oel1m0033we)
+    * [SSD1362Z 256X64_OEL1M0033WE](#ssd1362z-256x64_oel1m0033we)
     * [SSD1362 256X64](#ssd1362-256x64)
     * [SSD1362 256X64](#ssd1362-256x64)
     * [SSD1362 206X36](#ssd1362-206x36)
@@ -2791,6 +2793,20 @@ depending on your display).
 | U8X8_SSD1322_NHD_128X64_3W_HW_SPI(cs [, reset]) |
 | U8X8_SSD1322_NHD_128X64_6800(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
 | U8X8_SSD1322_NHD_128X64_8080(d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset]) |
+
+## SSD1362Z 256X64_OEL1M0033WE
+| Controller "ssd1362z", Display "256x64_OEL1M0033WE" |
+|---|
+| U8X8_SSD1362Z_256X64_OEL1M0033WE_4W_SW_SPI(clk, data, cs, dc [, reset]) |
+| U8X8_SSD1362Z_256X64_OEL1M0033WE_4W_HW_SPI(cs, dc [, reset]) |
+| U8X8_SSD1362Z_256X64_OEL1M0033WE_2ND_4W_HW_SPI(cs, dc [, reset]) |
+
+## SSD1362Z 256X64_OEL1M0033WE
+| Controller "ssd1362z", Display "256x64_OEL1M0033WE" |
+|---|
+| U8X8_SSD1362Z_256X64_OEL1M0033WE_SW_I2C(clk,  data [,  reset]) |
+| U8X8_SSD1362Z_256X64_OEL1M0033WE_HW_I2C([reset [, clk, data]]) |
+| U8X8_SSD1362Z_256X64_OEL1M0033WE_2ND_HW_I2C([reset]) |
 
 ## SSD1362 256X64
 | Controller "ssd1362", Display "256x64" |

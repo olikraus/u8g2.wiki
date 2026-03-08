@@ -269,6 +269,8 @@
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SSD1322 ZJY_256X64](#ssd1322-zjy_256x64)
     * [SSD1322 NHD_128X64](#ssd1322-nhd_128x64)
+    * [SSD1362Z 256X64_OEL1M0033WE](#ssd1362z-256x64_oel1m0033we)
+    * [SSD1362Z 256X64_OEL1M0033WE](#ssd1362z-256x64_oel1m0033we)
     * [SSD1362 256X64](#ssd1362-256x64)
     * [SSD1362 256X64](#ssd1362-256x64)
     * [SSD1362 206X36](#ssd1362-206x36)
@@ -2393,6 +2395,18 @@
 | u8x8_Setup(u8x8, u8x8_d_ssd1322_nhd_128x64, u8x8_cad_011, uc specific, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_ssd1322_nhd_128x64, u8x8_cad_011, u8x8_byte_8bit_6800mode, uC specific) |
 | u8x8_Setup(u8x8, u8x8_d_ssd1322_nhd_128x64, u8x8_cad_011, u8x8_byte_8bit_8080mode, uC specific) |
+
+## SSD1362Z 256X64_OEL1M0033WE
+| Controller "ssd1362z", Display "256x64_OEL1M0033WE" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_ssd1362z_256x64_oel1m0033we, u8x8_cad_001, u8x8_byte_4wire_sw_spi, uC specific) |
+
+## SSD1362Z 256X64_OEL1M0033WE
+| Controller "ssd1362z", Display "256x64_OEL1M0033WE" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_ssd1362z_256x64_oel1m0033we, u8x8_cad_ssd13xx_fast_i2c, u8x8_byte_sw_i2c, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1362z_256x64_oel1m0033we, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
+| u8x8_Setup(u8x8, u8x8_d_ssd1362z_256x64_oel1m0033we, u8x8_cad_ssd13xx_fast_i2c, uc specific, uC specific) |
 
 ## SSD1362 256X64
 | Controller "ssd1362", Display "256x64" |

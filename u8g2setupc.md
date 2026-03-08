@@ -260,6 +260,7 @@
     * [ST7305 122X250](#st7305-122x250)
     * [ST7305 200X200](#st7305-200x200)
     * [ST7305 168X384](#st7305-168x384)
+    * [ST7305 300X400](#st7305-300x400)
     * [ST7586S S028HN118A](#st7586s-s028hn118a)
     * [ST7586S JLX384160](#st7586s-jlx384160)
     * [ST7586S ERC240160](#st7586s-erc240160)
@@ -329,6 +330,8 @@
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SSD1322 ZJY_256X64](#ssd1322-zjy_256x64)
     * [SSD1322 NHD_128X64](#ssd1322-nhd_128x64)
+    * [SSD1362Z 256X64_OEL1M0033WE](#ssd1362z-256x64_oel1m0033we)
+    * [SSD1362Z 256X64_OEL1M0033WE](#ssd1362z-256x64_oel1m0033we)
     * [SSD1362 256X64](#ssd1362-256x64)
     * [SSD1362 256X64](#ssd1362-256x64)
     * [SSD1362 206X36](#ssd1362-206x36)
@@ -4017,6 +4020,24 @@ Controller "st7305", Display "168X384"
  * u8g2_Setup_st7305_168x384_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
  * u8g2_Setup_st7305_168x384_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
 
+## ST7305 300X400
+Controller "st7305", Display "300X400"  
+ * u8g2_Setup_st7305_300x400_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_300x400_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_300x400_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_300x400_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_300x400_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_300x400_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st7305_300x400_1(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st7305_300x400_2(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st7305_300x400_f(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st7305_300x400_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st7305_300x400_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st7305_300x400_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st7305_300x400_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_st7305_300x400_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_st7305_300x400_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+
 ## ST7586S S028HN118A
 Controller "st7586s", Display "s028hn118a"  
  * u8g2_Setup_st7586s_s028hn118a_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
@@ -4886,6 +4907,24 @@ Controller "ssd1322", Display "nhd_128x64"
  * u8g2_Setup_ssd1322_nhd_128x64_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
  * u8g2_Setup_ssd1322_nhd_128x64_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
  * u8g2_Setup_ssd1322_nhd_128x64_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+
+## SSD1362Z 256X64_OEL1M0033WE
+Controller "ssd1362z", Display "256x64_OEL1M0033WE"  
+ * u8g2_Setup_ssd1362z_256x64_oel1m0033we_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_ssd1362z_256x64_oel1m0033we_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_ssd1362z_256x64_oel1m0033we_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+
+## SSD1362Z 256X64_OEL1M0033WE
+Controller "ssd1362z", Display "256x64_OEL1M0033WE"  
+ * u8g2_Setup_ssd1362z_i2c_256x64_oel1m0033we_1(u8g2, rotation, u8x8_byte_sw_i2c, uC specific)
+ * u8g2_Setup_ssd1362z_i2c_256x64_oel1m0033we_2(u8g2, rotation, u8x8_byte_sw_i2c, uC specific)
+ * u8g2_Setup_ssd1362z_i2c_256x64_oel1m0033we_f(u8g2, rotation, u8x8_byte_sw_i2c, uC specific)
+ * u8g2_Setup_ssd1362z_i2c_256x64_oel1m0033we_1(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_ssd1362z_i2c_256x64_oel1m0033we_2(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_ssd1362z_i2c_256x64_oel1m0033we_f(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_ssd1362z_i2c_256x64_oel1m0033we_1(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_ssd1362z_i2c_256x64_oel1m0033we_2(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_ssd1362z_i2c_256x64_oel1m0033we_f(u8g2, rotation, uC specific, uC specific)
 
 ## SSD1362 256X64
 Controller "ssd1362", Display "256x64"  

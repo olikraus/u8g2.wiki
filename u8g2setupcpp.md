@@ -263,6 +263,7 @@
     * [ST7305 122X250](#st7305-122x250)
     * [ST7305 200X200](#st7305-200x200)
     * [ST7305 168X384](#st7305-168x384)
+    * [ST7305 300X400](#st7305-300x400)
     * [ST7586S S028HN118A](#st7586s-s028hn118a)
     * [ST7586S JLX384160](#st7586s-jlx384160)
     * [ST7586S ERC240160](#st7586s-erc240160)
@@ -332,6 +333,8 @@
     * [SSD1322 NHD_256X64](#ssd1322-nhd_256x64)
     * [SSD1322 ZJY_256X64](#ssd1322-zjy_256x64)
     * [SSD1322 NHD_128X64](#ssd1322-nhd_128x64)
+    * [SSD1362Z 256X64_OEL1M0033WE](#ssd1362z-256x64_oel1m0033we)
+    * [SSD1362Z 256X64_OEL1M0033WE](#ssd1362z-256x64_oel1m0033we)
     * [SSD1362 256X64](#ssd1362-256x64)
     * [SSD1362 256X64](#ssd1362-256x64)
     * [SSD1362 206X36](#ssd1362-206x36)
@@ -4889,6 +4892,30 @@ Controller "st7305", Display "168X384"
  * U8G2_ST7305_168X384_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
  * U8G2_ST7305_168X384_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
 
+## ST7305 300X400
+Controller "st7305", Display "300X400"  
+ * U8G2_ST7305_300X400_1_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_ST7305_300X400_2_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_ST7305_300X400_F_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_ST7305_300X400_1_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_300X400_2_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_300X400_F_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_300X400_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_300X400_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_300X400_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7305_300X400_1_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_ST7305_300X400_2_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_ST7305_300X400_F_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_ST7305_300X400_1_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_ST7305_300X400_2_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_ST7305_300X400_F_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_ST7305_300X400_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7305_300X400_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7305_300X400_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7305_300X400_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7305_300X400_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7305_300X400_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+
 ## ST7586S S028HN118A
 Controller "st7586s", Display "s028hn118a"  
  * U8G2_ST7586S_S028HN118A_1_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
@@ -5962,6 +5989,30 @@ Controller "ssd1322", Display "nhd_128x64"
  * U8G2_SSD1322_NHD_128X64_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
  * U8G2_SSD1322_NHD_128X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
  * U8G2_SSD1322_NHD_128X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+
+## SSD1362Z 256X64_OEL1M0033WE
+Controller "ssd1362z", Display "256x64_OEL1M0033WE"  
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_1_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_2_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_F_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_1_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_2_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_F_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+
+## SSD1362Z 256X64_OEL1M0033WE
+Controller "ssd1362z", Display "256x64_OEL1M0033WE"  
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_1_SW_I2C(rotation, clk,  data [,  reset])
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_2_SW_I2C(rotation, clk,  data [,  reset])
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_F_SW_I2C(rotation, clk,  data [,  reset])
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_1_HW_I2C(rotation, [reset [, clk, data]])
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_2_HW_I2C(rotation, [reset [, clk, data]])
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_F_HW_I2C(rotation, [reset [, clk, data]])
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_1_2ND_HW_I2C(rotation, [reset])
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_2_2ND_HW_I2C(rotation, [reset])
+ * U8G2_SSD1362Z_256X64_OEL1M0033WE_F_2ND_HW_I2C(rotation, [reset])
 
 ## SSD1362 256X64
 Controller "ssd1362", Display "256x64"  
