@@ -265,6 +265,7 @@
     * [ST7586S JLX384160](#st7586s-jlx384160)
     * [ST7586S ERC240160](#st7586s-erc240160)
     * [ST7586S YMC240160](#st7586s-ymc240160)
+    * [ST7586S PE24064](#st7586s-pe24064)
     * [ST7586S JLX320160](#st7586s-jlx320160)
     * [ST7586S MD240128](#st7586s-md240128)
     * [ST7588 JLX12864](#st7588-jlx12864)
@@ -4085,6 +4086,24 @@ Controller "st7586s", Display "ymc240160"
  * u8g2_Setup_st7586s_ymc240160_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
  * u8g2_Setup_st7586s_ymc240160_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
  * u8g2_Setup_st7586s_ymc240160_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+
+## ST7586S PE24064
+Controller "st7586s", Display "pe24064"  
+ * u8g2_Setup_st7586s_pe24064_1(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st7586s_pe24064_2(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st7586s_pe24064_f(u8g2, rotation, u8x8_byte_4wire_sw_spi, uC specific)
+ * u8g2_Setup_st7586s_pe24064_1(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st7586s_pe24064_2(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st7586s_pe24064_f(u8g2, rotation, u8x8_byte_3wire_sw_spi, uC specific)
+ * u8g2_Setup_st7586s_pe24064_1(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st7586s_pe24064_2(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st7586s_pe24064_f(u8g2, rotation, uC specific, uC specific)
+ * u8g2_Setup_st7586s_pe24064_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st7586s_pe24064_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st7586s_pe24064_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_st7586s_pe24064_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_st7586s_pe24064_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_st7586s_pe24064_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
 
 ## ST7586S JLX320160
 Controller "st7586s", Display "jlx320160"  

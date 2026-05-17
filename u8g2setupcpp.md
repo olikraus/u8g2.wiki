@@ -268,6 +268,7 @@
     * [ST7586S JLX384160](#st7586s-jlx384160)
     * [ST7586S ERC240160](#st7586s-erc240160)
     * [ST7586S YMC240160](#st7586s-ymc240160)
+    * [ST7586S PE24064](#st7586s-pe24064)
     * [ST7586S JLX320160](#st7586s-jlx320160)
     * [ST7586S MD240128](#st7586s-md240128)
     * [ST7588 JLX12864](#st7588-jlx12864)
@@ -4987,6 +4988,30 @@ Controller "st7586s", Display "ymc240160"
  * U8G2_ST7586S_YMC240160_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
  * U8G2_ST7586S_YMC240160_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
  * U8G2_ST7586S_YMC240160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+
+## ST7586S PE24064
+Controller "st7586s", Display "pe24064"  
+ * U8G2_ST7586S_PE24064_1_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_ST7586S_PE24064_2_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_ST7586S_PE24064_F_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_ST7586S_PE24064_1_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7586S_PE24064_2_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7586S_PE24064_F_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7586S_PE24064_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7586S_PE24064_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7586S_PE24064_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_ST7586S_PE24064_1_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_ST7586S_PE24064_2_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_ST7586S_PE24064_F_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_ST7586S_PE24064_1_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_ST7586S_PE24064_2_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_ST7586S_PE24064_F_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_ST7586S_PE24064_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7586S_PE24064_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7586S_PE24064_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7586S_PE24064_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7586S_PE24064_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_ST7586S_PE24064_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
 
 ## ST7586S JLX320160
 Controller "st7586s", Display "jlx320160"  
