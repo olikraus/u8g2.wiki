@@ -354,6 +354,8 @@
     * [RA8835 NHD_240X128](#ra8835-nhd_240x128)
     * [RA8835 320X240](#ra8835-320x240)
     * [SED1330 320X200](#sed1330-320x200)
+    * [RA8835 320X160](#ra8835-320x160)
+    * [SED1330 320X160](#sed1330-320x160)
     * [MAX7219 64X8](#max7219-64x8)
     * [MAX7219 32X8](#max7219-32x8)
     * [MAX7219 8X8](#max7219-8x8)
@@ -6308,6 +6310,24 @@ Controller "sed1330", Display "320x200"
  * U8G2_SED1330_320X200_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
  * U8G2_SED1330_320X200_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
  * U8G2_SED1330_320X200_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+
+## RA8835 320X160
+Controller "ra8835", Display "320x160"  
+ * U8G2_RA8835_320X160_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_RA8835_320X160_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_RA8835_320X160_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_RA8835_320X160_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_RA8835_320X160_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_RA8835_320X160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+
+## SED1330 320X160
+Controller "sed1330", Display "320x160"  
+ * U8G2_SED1330_320X160_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_SED1330_320X160_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_SED1330_320X160_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_SED1330_320X160_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_SED1330_320X160_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_SED1330_320X160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
 
 ## MAX7219 64X8
 Controller "max7219", Display "64x8"  

@@ -351,6 +351,8 @@
     * [RA8835 NHD_240X128](#ra8835-nhd_240x128)
     * [RA8835 320X240](#ra8835-320x240)
     * [SED1330 320X200](#sed1330-320x200)
+    * [RA8835 320X160](#ra8835-320x160)
+    * [SED1330 320X160](#sed1330-320x160)
     * [MAX7219 64X8](#max7219-64x8)
     * [MAX7219 32X8](#max7219-32x8)
     * [MAX7219 8X8](#max7219-8x8)
@@ -5160,6 +5162,24 @@ Controller "sed1330", Display "320x200"
  * u8g2_Setup_sed1330_320x200_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
  * u8g2_Setup_sed1330_320x200_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
  * u8g2_Setup_sed1330_320x200_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+
+## RA8835 320X160
+Controller "ra8835", Display "320x160"  
+ * u8g2_Setup_ra8835_320x160_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_ra8835_320x160_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_ra8835_320x160_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_ra8835_320x160_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_ra8835_320x160_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_ra8835_320x160_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+
+## SED1330 320X160
+Controller "sed1330", Display "320x160"  
+ * u8g2_Setup_sed1330_320x160_1(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_sed1330_320x160_2(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_sed1330_320x160_f(u8g2, rotation, u8x8_byte_8bit_6800mode, uC specific)
+ * u8g2_Setup_sed1330_320x160_1(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_sed1330_320x160_2(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
+ * u8g2_Setup_sed1330_320x160_f(u8g2, rotation, u8x8_byte_8bit_8080mode, uC specific)
 
 ## MAX7219 64X8
 Controller "max7219", Display "64x8"  
