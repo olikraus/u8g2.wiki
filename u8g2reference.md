@@ -796,11 +796,14 @@ The `X2` variant will double the size of the UTF8 sting but will ignore the font
     * `u8g2`: A pointer to the u8g2 structure.
     * `x`, `y`: Position of the first character on the display.
     * `s`:  UTF-8 encoded text.
-  * **Returns:** Width of the string. 
+  * **Returns:** The length of the string in pixel after which the next string should start. 
   * **Note 1:** This drawing function depends on the current [font mode](u8g2reference#setfontmode) and [drawing color](u8g2reference#setdrawcolor).
   * **Note 2:** Use the [print](u8g2reference#print) function to print the value of a numeric variable.
   * **Note 3:** The reference `x`/`y` position of the string can be modified and defaults to the lower left corner, see [setFontPosBaseline](u8g2reference#setfontposbaseline).
   * **Note 4:** There might be a horizontal offset (-1 or +1 pixel), which is defined as part of the glyphs. See [getXOffsetUTF8()](u8g2reference#getxoffsetglyph) for more details.
+  * **Note 5:** There is a difference between the return value for this function and [getUTF8Width](u8g2reference#getutf8width): This function returns the delta, 
+    which needs to be added to `x` to find the next x position, where the next char should start. [getUTF8Width](u8g2reference#getutf8width) instead will return the total whidth of the
+    string to draw a bounding box around it.
   * **See also:** [setFont](u8g2reference#setfont) [drawStr](u8g2reference#drawstr) [print](u8g2reference#print) [getXOffsetUTF8](u8g2reference#getxoffsetglyph)
   * **Example:**
 ```
