@@ -93,6 +93,14 @@
 
 ![fntpic/u8g2_font_tiny5_t_all_short.png](fntpic/u8g2_font_tiny5_t_all_short.png) u8g2_font_tiny5_t_all  [U8glib](fntgrpu8g)
 
+![fntpic/u8g2_font_tiny5duo_tf_short.png](fntpic/u8g2_font_tiny5duo_tf_short.png) u8g2_font_tiny5duo_tf  [U8glib](fntgrpu8g)
+
+![fntpic/u8g2_font_tiny5duo_tr_short.png](fntpic/u8g2_font_tiny5duo_tr_short.png) u8g2_font_tiny5duo_tr  [U8glib](fntgrpu8g)
+
+![fntpic/u8g2_font_tiny5duo_te_short.png](fntpic/u8g2_font_tiny5duo_te_short.png) u8g2_font_tiny5duo_te  [U8glib](fntgrpu8g)
+
+![fntpic/u8g2_font_tiny5duo_t_all_short.png](fntpic/u8g2_font_tiny5duo_t_all_short.png) u8g2_font_tiny5duo_t_all  [U8glib](fntgrpu8g)
+
 ![fntpic/u8g2_font_04b_03b_tr_short.png](fntpic/u8g2_font_04b_03b_tr_short.png) u8g2_font_04b_03b_tr  [U8glib](fntgrpu8g)
 
 ![fntpic/u8g2_font_04b_03_tr_short.png](fntpic/u8g2_font_04b_03_tr_short.png) u8g2_font_04b_03_tr  [U8glib](fntgrpu8g)

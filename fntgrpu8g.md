@@ -22,6 +22,7 @@
     * [7_Seg_33x19](#7_seg_33x19)
     * [7_Seg_41x21](#7_seg_41x21)
     * [tiny5](#tiny5)
+    * [tiny5duo](#tiny5duo)
     * [04b_03b](#04b_03b)
     * [04b_03](#04b_03)
 
@@ -122,6 +123,13 @@ tiny5 : Contributed via issues https://github.com/olikraus/u8g2/issues/2185 http
 ![fntpic/u8g2_font_tiny5_te.png](fntpic/u8g2_font_tiny5_te.png)
 
 ![fntpic/u8g2_font_tiny5_t_all.png](fntpic/u8g2_font_tiny5_t_all.png)
+
+## tiny5duo
+![fntpic/u8g2_font_tiny5duo_tf.png](fntpic/u8g2_font_tiny5duo_tf.png)
+![fntpic/u8g2_font_tiny5duo_tr.png](fntpic/u8g2_font_tiny5duo_tr.png)
+![fntpic/u8g2_font_tiny5duo_te.png](fntpic/u8g2_font_tiny5duo_te.png)
+
+![fntpic/u8g2_font_tiny5duo_t_all.png](fntpic/u8g2_font_tiny5duo_t_all.png)
 
 ## 04b_03b
 ![fntpic/u8g2_font_04b_03b_tr.png](fntpic/u8g2_font_04b_03b_tr.png)
