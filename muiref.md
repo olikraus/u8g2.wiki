@@ -433,9 +433,17 @@ so that the **FDS Macro*** `MUI_XYAT` field can be used within **FDS**.
     
     When selected, stop the menu system. The current form and cursor position is stored and
     MUI can be reactivated with [restoreForm](#restoreForm).
+    
  * **MUIF Macro:** ([fi](muiref#mui-callback-display-style))
     * `MUIF_VARIABLE("XX",&exit_code,mui_u8g2_btn_exit_wm_fi)`: Close the menu system, when selected. An exit code is stored in variable `exit_code` (`unit8_t`).    
     * `MUIF_BUTTON("XX", mui_u8g2_btn_exit_wm_fi)`: Can be used if the exit code is not required. 
+    * `MUIF_BUTTON("XX", mui_u8g2_btn_exit_wm_if)` 
+    * `MUIF_BUTTON("XX", mui_u8g2_btn_exit_w2_fi)` 
+    * `MUIF_BUTTON("XX", mui_u8g2_btn_exit_w2_if)` 
+    * `MUIF_BUTTON("XX", mui_u8g2_btn_exit_w1_pi)` 
+    * `MUIF_BUTTON("XX", mui_u8g2_btn_exit_w1_fi)` 
+
+
  * **FDS Macro:** 
  
     * `MUI_XYAT("XX", x, y, exit_code, "Text")`: Draw the bottom at position x,y on the form. 
