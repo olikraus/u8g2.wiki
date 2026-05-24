@@ -307,6 +307,7 @@
     * [IST7920 128X128](#ist7920-128x128)
     * [SBN1661 122X32](#sbn1661-122x32)
     * [SED1520 122X32](#sed1520-122x32)
+    * [SBN1661 80X32](#sbn1661-80x32)
     * [KS0108 128X64](#ks0108-128x64)
     * [KS0108 ERM19264](#ks0108-erm19264)
     * [T7932 150X32](#t7932-150x32)
@@ -5686,6 +5687,12 @@ Controller "sed1520", Display "122x32"
  * U8G2_SED1520_122X32_1(rotation, d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, reset)
  * U8G2_SED1520_122X32_2(rotation, d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, reset)
  * U8G2_SED1520_122X32_F(rotation, d0, d1, d2, d3, d4, d5, d6, d7, dc, e1, e2, reset)
+
+## SBN1661 80X32
+Controller "sbn1661", Display "80x32"  
+ * U8G2_SBN1661_80X32_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_SBN1661_80X32_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_SBN1661_80X32_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
 
 ## KS0108 128X64
 Controller "ks0108", Display "128x64"  

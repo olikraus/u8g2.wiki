@@ -675,7 +675,7 @@ Pinout for the above 122x32 LCD (from left to right):
 | Pin | Description |
 |---|---|
 | 1 | VDD, +5V |
-| 2 | VSS; 0V |
+| 2 | VSS, 0V |
 | 3 | V0, Var Pot | 
 | 4 | Reset |
 | 5 | Enable Trigger 1 |

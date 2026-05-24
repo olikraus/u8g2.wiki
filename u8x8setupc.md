@@ -255,6 +255,7 @@
     * [IST7920 128X128](#ist7920-128x128)
     * [SBN1661 122X32](#sbn1661-122x32)
     * [SED1520 122X32](#sed1520-122x32)
+    * [SBN1661 80X32](#sbn1661-80x32)
     * [KS0108 128X64](#ks0108-128x64)
     * [KS0108 ERM19264](#ks0108-erm19264)
     * [T7932 150X32](#t7932-150x32)
@@ -2287,6 +2288,11 @@
 | Controller "sed1520", Display "122x32" |
 |---|
 | u8x8_Setup(u8x8, u8x8_d_sed1520_122x32, u8x8_cad_001, u8x8_byte_sed1520, uC specific) |
+
+## SBN1661 80X32
+| Controller "sbn1661", Display "80x32" |
+|---|
+| u8x8_Setup(u8x8, u8x8_d_sbn1661_80x32, u8x8_cad_001, u8x8_byte_8bit_6800mode, uC specific) |
 
 ## KS0108 128X64
 | Controller "ks0108", Display "128x64" |
