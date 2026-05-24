@@ -664,11 +664,28 @@ The SED1520 has a 8 bit parallel interface. U8g2 will configure this display in
 
 U8x8 and hardware flip are not supported.
 
+The constructor for SED1520 and SBN1661 are identical.
 
 ```
 U8G2_SED1520_122X32_1 u8g2(U8G2_R0, 8, 9, 10, 11, 4, 5, 6, 7, /*dc=*/ A0, /*e1=*/ A3, /*e2=*/ A2, /* reset=*/  A4);
 ```
 
+Pinout for the above 122x32 LCD (from left to right):
+
+| Pin | Description |
+|---|---|
+| 1 | VDD, +5V |
+| 2 | VSS; 0V |
+| 3 | V0, Var Pot | 
+| 4 | Reset |
+| 5 | Enable Trigger 1 |
+| 6 | Enable Trigger 2 |
+| 7 | Read/Write |
+| 8 | A0, High: Data, Low: Command
+| 9-16 | D0..D7 |
+| 17 | BLA, 5V for backlight |
+| 18 | BLK, 0V for backlight |
+ 
 
 # 28 May 2017: MAX7219 32x8 LED Matrix
 
