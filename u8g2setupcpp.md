@@ -202,6 +202,7 @@
     * [UC1611 IDS4073](#uc1611-ids4073)
     * [UC1611 IDS4073](#uc1611-ids4073)
     * [UC1698 160X160](#uc1698-160x160)
+    * [UC1698 240X64](#uc1698-240x64)
     * [ST7511 AVD_320X240](#st7511-avd_320x240)
     * [ST7511 640X320](#st7511-640x320)
     * [ST7528 NHD_C160100](#st7528-nhd_c160100)
@@ -3707,6 +3708,30 @@ Controller "uc1698", Display "160x160"
  * U8G2_UC1698_160X160_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
  * U8G2_UC1698_160X160_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
  * U8G2_UC1698_160X160_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+
+## UC1698 240X64
+Controller "uc1698", Display "240x64"  
+ * U8G2_UC1698_240X64_1_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_UC1698_240X64_2_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_UC1698_240X64_F_4W_SW_SPI(rotation, clk, data, cs, dc [, reset])
+ * U8G2_UC1698_240X64_1_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_UC1698_240X64_2_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_UC1698_240X64_F_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_UC1698_240X64_1_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_UC1698_240X64_2_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_UC1698_240X64_F_2ND_4W_HW_SPI(rotation, cs, dc [, reset])
+ * U8G2_UC1698_240X64_1_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_UC1698_240X64_2_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_UC1698_240X64_F_3W_SW_SPI(rotation, clk, data, cs [, reset])
+ * U8G2_UC1698_240X64_1_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_UC1698_240X64_2_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_UC1698_240X64_F_3W_HW_SPI(rotation, cs [, reset])
+ * U8G2_UC1698_240X64_1_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_UC1698_240X64_2_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_UC1698_240X64_F_6800(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_UC1698_240X64_1_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_UC1698_240X64_2_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
+ * U8G2_UC1698_240X64_F_8080(rotation, d0, d1, d2, d3, d4, d5, d6, d7, enable, cs, dc [, reset])
 
 ## ST7511 AVD_320X240
 Controller "st7511", Display "avd_320x240"  
