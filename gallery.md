@@ -1,6 +1,9 @@
 
 [tocstart]: # (toc start)
 
+  * [26 May 2026: UC1698 240x64 LCD](#26-may-2026-uc1698-240x64-lcd)
+  * [26 May 2026: SBN1661 160x32 LCD](#26-may-2026-sbn1661-160x32-lcd)
+  * [26 May 2026: ST7305 300x400 LCD](#26-may-2026-st7305-300x400-lcd)
   * [18 Sep 2024: ST7302 122x250 LCD](#18-sep-2024-st7302-122x250-lcd)
   * [29 Aug 2024: SSD1363 256x128 OLED](#29-aug-2024-ssd1363-256x128-oled)
   * [27 Aug 2024: ST75161 JLX160160](#27-aug-2024-st75161-jlx160160)
@@ -72,6 +75,59 @@
   * [3 Dec 2015: SSD1306 Test board](#3-dec-2015-ssd1306-test-board)
 
 [tocend]: # (toc end)
+
+# 26 May 2026: UC1698 240x64 LCD
+
+![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st7302.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/UC1698_240x64.jpg)
+
+The UC1698 is little bit complicated to handle, which reduces the performance.
+Reset line is not required for this display. Configuration in the above picture is 4W SPI,
+which requires changing a solder bridge. See here for more 
+details: https://github.com/olikraus/u8g2/issues/2777
+
+LCD looks much better in reality, above picture is not that good.
+
+```
+U8G2_UC1698_240X64_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8); 
+```
+
+Available in u8g2 v2.37.
+
+
+# 26 May 2026: SBN1661 160x32 LCD
+
+![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st7302.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/SBN1661_160x32.jpg)
+
+This display contains two display 80x32 controller. This means the application
+needs two u8g2 objects to write to the complete screen. The display comes with
+a proper voltage generator so that contrast adjustment only requires an extra var pot.
+LCD looks much better in reality, above picture is not that good.
+
+Example code is here: https://github.com/olikraus/u8g2/tree/master/sys/arduino/u8g2_page_buffer/160x32_issue2776
+
+Details: https://github.com/olikraus/u8g2/issues/2776
+
+
+```
+SBN1661_80X32_1_6800 u8g2(U8G2_R0, 11, 10, 9, 8, 7, 6, 5, 4, /*enable=*/ 2, /*cs=*/ A1, /*dc=*/ 13, /*reset=*/ 3); 
+```
+
+Available in u8g2 v2.37.
+
+
+# 26 May 2026: ST7305 300x400 LCD
+
+![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/st7302.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/ST7305_300x400.jpg)
+
+Still a small display with a very high resolution. No backlight.
+
+Available in u8g2 v2.36.
+
+```
+U8G2_ST7305_300X400_1_4W_HW_SPI u8g2(U8G2_R0, /* cs=*/ 10, /* dc=*/ 9, /* reset=*/ 8);
+```
+
+
 
 # 18 Sep 2024: ST7302 122x250 LCD
 
