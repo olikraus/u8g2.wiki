@@ -557,6 +557,7 @@ the color index 1 will set a pixel.
     * `w`:  Width of the frame.
     * `h`:  Height of the frame.
   * **Returns:**
+  * **Note:** Use `u8g2.drawFrame(0, 0, u8g2.getDisplayWidth(), u8g2.getDisplayHeight());` to draw a frame at the border of the display.
   * **See also:** [drawBox](u8g2reference#drawbox) [setDrawColor](u8g2reference#setdrawcolor) [getStrWidth](u8g2reference#getstrwidth)
   * **Example 1:** [getStrWidth](u8g2reference#getstrwidth) includes an example for drawing a frame around a string.
   * **Example 2:**
