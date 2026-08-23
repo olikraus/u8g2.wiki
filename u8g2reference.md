@@ -47,6 +47,7 @@
     * [home](#home)
     * [initDisplay](#initdisplay)
     * [initInterface](#initinterface)
+    * [isGlyph](#isglyph)
     * [nextPage](#nextpage)
     * [print](#print)
     * [sendBuffer](#sendbuffer)
@@ -1200,6 +1201,7 @@ void U8G2::home(void)
   * **Returns:** -
   * **See also:** [print](u8g2reference#print) [clear](u8g2reference#clear)
 
+
 ## initDisplay
   * **C++/Arduino Prototype:**
 ```
@@ -1248,6 +1250,23 @@ void u8g2_InitInterface(u8g2_t *u8g2);
   else
     u8g2.initInterface();        // assume that the display already works
 ```
+
+## isGlyph
+  * **C++/Arduino Prototype:**
+```
+void U8G2::isGlyph(unsigned encoding)
+```
+  * **C Prototype:**
+```
+uint8_t u8g2_IsGlyph(u8g2_t *u8g2, uint16_t encoding);
+```
+  * **Description:** Check, whether the gylph with the given unicode encoding exists in the current font.
+  * **Arguments:**
+    * `u8g2`: A pointer to the u8g2 structure.
+    * `encoding`: A 16 bit number with unicode encoding.
+  * **Returns:** 0, if the glyph with the given unicode encoding doesn't exist in the current font.
+  * **See also:** [setFont](u8g2reference#setFont)
+
 
 ## nextPage
   * **C++/Arduino Prototype:**
